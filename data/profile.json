@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:30:26.460Z",
+  "generatedAt": "2026-11-30T15:40:18.074Z",
   "profile": {
     "login": "Soham-o",
     "name": "Soham Panda",
@@ -10,7 +10,7 @@
     "location": "India",
     "company": "",
     "twitter": "",
-    "followers": 50,
+    "followers": 49,
     "following": 31,
     "publicRepos": 23,
     "publicGists": 0,
@@ -21,7 +21,7 @@
     "stars": 1,
     "forks": 0,
     "releases": 0,
-    "followers": 50,
+    "followers": 49,
     "contributionsLastYear": 287,
     "languages": [
       {
@@ -1533,17 +1533,17 @@
       {
         "nameWithOwner": "openclaw/openclaw",
         "url": "https://github.com/openclaw/openclaw",
-        "stars": 395446
+        "stars": 395462
       },
       {
         "nameWithOwner": "heilcheng/awesome-agent-skills",
         "url": "https://github.com/heilcheng/awesome-agent-skills",
-        "stars": 6445
+        "stars": 6446
       },
       {
         "nameWithOwner": "1jehuang/jcode",
         "url": "https://github.com/1jehuang/jcode",
-        "stars": 22161
+        "stars": 22174
       },
       {
         "nameWithOwner": "AOSSIE-Org/LibrEd",
@@ -1553,7 +1553,7 @@
       {
         "nameWithOwner": "hermes-labs-ai/lintlang",
         "url": "https://github.com/hermes-labs-ai/lintlang",
-        "stars": 148
+        "stars": 147
       },
       {
         "nameWithOwner": "RogueAlg0/taken",
