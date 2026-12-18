@@ -1,8 +1,8 @@
 {
-  "lastSuccessAt": "2026-12-18T13:59:24.122Z",
-  "lastPublishedAt": "2026-12-18T13:59:24.122Z",
-  "contentHash": "bb5482671acc9023a0bec4b346e654a2174c7abdb81a9da004b303c05e9c6e08",
-  "mode": "incremental",
+  "lastSuccessAt": "2026-12-18T18:59:46.996Z",
+  "lastPublishedAt": "2026-12-18T18:59:46.996Z",
+  "contentHash": "acdb7490526f5d6542136e627d333d44b4688caeccc9fe942506e8d0f3510e19",
+  "mode": "full",
   "authenticated": true,
   "repoCount": 14,
   "components": {
@@ -12,10 +12,10 @@
   },
   "warnings": [],
   "staleAfterHours": 36,
-  "apiRequests": 18,
+  "apiRequests": 70,
   "rateLimit": {
     "limit": 5000,
-    "remaining": 4998,
-    "resetAt": "2026-12-18T14:59:24.000Z"
+    "remaining": 4972,
+    "resetAt": "2026-12-18T19:59:47.000Z"
   }
 }
