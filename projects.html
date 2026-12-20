@@ -645,11 +645,84 @@
         <!-- github-sync:projects:end -->
 
         <!-- ══════════════════════════════════════════
-             NOT ON PUBLIC GITHUB: Mybuddy (its repository is private, so it
-             can't be placed in GitHub order; make it public and it will be
-             listed above automatically — then delete this card)
+             NOT ON PUBLIC GITHUB: finished projects whose repositories are
+             private (Neural Times, Career Agent, AKOS, PULSE, AI OS for VS Code,
+             Mybuddy). Hand-written, outside the github-sync markers, so the
+             automatic sync never changes them. If one becomes public it will
+             also appear above automatically — then delete its card here.
         ══════════════════════════════════════════ -->
         <div class="projects-grid sync-offgithub">
+
+            <div class="col-6">
+                <article class="small-project">
+                    <div class="card-bg"></div>
+                    <div class="sp-content">
+                        <span class="fp-type">AI · News Intelligence</span>
+                        <div class="fp-title"><h2>The Neural Times</h2></div>
+                        <p class="fp-desc">An AI-news site styled like a printed broadsheet. Scheduled jobs collect stories from arXiv, Hacker News, GitHub trending and RSS feeds; a pipeline deduplicates, clusters and scores them, with optional LLM summaries. It has section filters, full-text search, a daily research digest and an MCP server for querying the story archive. Runs on Cloudflare Workers with a Postgres database.</p>
+                        <div class="tech-tags"><span class="tech-tag">Next.js</span><span class="tech-tag">TypeScript</span><span class="tech-tag">Cloudflare Workers</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">Cron pipelines</span><span class="tech-tag">MCP</span></div>
+                        <div class="fp-links">
+                            <a href="https://neural-times.sohamisonline56.workers.dev" class="btn-visit" target="_blank" rel="noopener">Live Site</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col-6">
+                <article class="small-project">
+                    <div class="card-bg"></div>
+                    <div class="sp-content">
+                        <span class="fp-type">AI & Automation · Career Workflow</span>
+                        <div class="fp-title"><h2>Career Agent</h2></div>
+                        <p class="fp-desc">Combines my InternPilot, paos and autonomous-career-agent projects. It collects listings from several job boards, scores each one for likely scams before matching, ranks the rest against a profile, tailors a resume for approved roles, tracks applications and sends a daily digest by Telegram or email.</p>
+                        <div class="tech-tags"><span class="tech-tag">Python</span><span class="tech-tag">FastAPI</span><span class="tech-tag">Next.js</span><span class="tech-tag">Celery</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">LLM matching</span><span class="tech-tag">Telegram API</span></div>
+                        <div class="fp-links">
+                            <span class="btn-visit" aria-disabled="true">Source repository is private</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col-6">
+                <article class="small-project">
+                    <div class="card-bg"></div>
+                    <div class="sp-content">
+                        <span class="fp-type">AI · Knowledge Management</span>
+                        <div class="fp-title"><h2>AKOS — AI Knowledge OS</h2></div>
+                        <p class="fp-desc">A knowledge system built on an Obsidian vault. It parses notes and links into a knowledge graph, adds hybrid TF-IDF/BM25 search and retrieval for an assistant, and re-indexes automatically when files change. It has a FastAPI backend, live WebSocket updates and a Next.js dashboard. Its README lists what is still a stub.</p>
+                        <div class="tech-tags"><span class="tech-tag">Python</span><span class="tech-tag">FastAPI</span><span class="tech-tag">RAG</span><span class="tech-tag">Knowledge graph</span><span class="tech-tag">watchdog</span><span class="tech-tag">Next.js</span></div>
+                        <div class="fp-links">
+                            <span class="btn-visit" aria-disabled="true">Source repository is private</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col-6">
+                <article class="small-project">
+                    <div class="card-bg"></div>
+                    <div class="sp-content">
+                        <span class="fp-type">AI · Healthcare Research Prototype</span>
+                        <div class="fp-title"><h2>PULSE — Diagnosis Assistant</h2></div>
+                        <p class="fp-desc">A research prototype for low-connectivity clinics. It runs a Gemma model on the same machine, grounds answers in WHO guidelines through retrieval (ChromaDB), and returns a ranked differential with an uncertainty level and one clarifying question. It is not a medical device and has not been clinically validated.</p>
+                        <div class="tech-tags"><span class="tech-tag">Python</span><span class="tech-tag">Ollama / Gemma</span><span class="tech-tag">RAG</span><span class="tech-tag">ChromaDB</span><span class="tech-tag">React</span></div>
+                        <div class="fp-links">
+                            <span class="btn-visit" aria-disabled="true">Source repository is private</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col-6">
+                <article class="small-project">
+                    <div class="card-bg"></div>
+                    <div class="sp-content">
+                        <span class="fp-type">Developer Tools · VS Code Extension</span>
+                        <div class="fp-title"><h2>AI OS for VS Code</h2></div>
+                        <p class="fp-desc">A VS Code extension that sends coding jobs to my self-hosted AI orchestrator and shows the results, including proposed fixes in VS Code's diff view and approval prompts. It pins the server's certificate and stores the API key in VS Code's encrypted storage.</p>
+                        <div class="tech-tags"><span class="tech-tag">TypeScript</span><span class="tech-tag">VS Code API</span><span class="tech-tag">HTTPS cert pinning</span><span class="tech-tag">Agents</span></div>
+                        <div class="fp-links">
+                            <span class="btn-visit" aria-disabled="true">Source repository is private</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
 <div class="col-6">
                 <article class="small-project">
                     <div class="card-bg"></div>
