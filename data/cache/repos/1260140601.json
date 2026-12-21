@@ -2,17 +2,17 @@
   "id": 1260140601,
   "name": "autonomous-driving-system",
   "processorVersion": 5,
-  "pushedAt": "2026-12-21T05:44:10Z",
+  "pushedAt": "2026-12-21T06:23:14Z",
   "updatedAt": "2026-06-05T07:41:37Z",
   "defaultBranch": "main",
-  "fetchedAt": "2026-12-21T05:51:37.541Z",
+  "fetchedAt": "2026-12-21T06:23:31.677Z",
   "details": {
     "readme": {
       "path": "README.md",
-      "sha": "78a7f778e1f01b26b8723e00f66dd338c3c001b7",
+      "sha": "328174789d07539f8bc41119674f9f5a85408e93",
       "htmlUrl": "https://github.com/Soham-o/autonomous-driving-system/blob/main/README.md",
       "title": "🚗 End-to-End Autonomous Driving System",
-      "overviewHtml": "<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&amp;logo=python\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/PyTorch-2.1+-EE4C2C?style=for-the-badge&amp;logo=pytorch\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/CARLA-0.9.15+-00B5E2?style=for-the-badge\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/YOLOv11-Ultralytics-purple?style=for-the-badge\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/Stable--Baselines3-PPO-green?style=for-the-badge\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&amp;logo=streamlit\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n</p>\n\n<blockquote>\n<p><strong>Industry-grade autonomous vehicle simulation system</strong> integrating\ndeep-learning perception, rule-based + RL decision making, classical\npath planning, PID vehicle control, and a real-time Streamlit dashboard.\nBuilt as an AI/Autonomous Systems internship capstone portfolio project.</p>\n</blockquote>\n<hr />",
+      "overviewHtml": "<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&amp;logo=python\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/PyTorch-2.1+-EE4C2C?style=for-the-badge&amp;logo=pytorch\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/CARLA-0.9.15+-00B5E2?style=for-the-badge\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/YOLOv11-Ultralytics-purple?style=for-the-badge\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/Stable--Baselines3-PPO-green?style=for-the-badge\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&amp;logo=streamlit\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n</p>\n\n<blockquote>\n<p><strong>A student-built autonomous driving simulation project</strong> integrating\ndeep-learning perception, rule-based + RL decision making, classical\npath planning, PID vehicle control, and a real-time Streamlit dashboard.\nBuilt as an AI/Autonomous Systems internship capstone portfolio project.</p>\n</blockquote>\n<hr />",
       "sections": [
         {
           "id": "readme--table-of-contents",
@@ -24,7 +24,7 @@
           "id": "readme--project-overview",
           "title": "🎯 Project Overview",
           "kind": "about",
-          "html": "<h2 id=\"readme--project-overview\">🎯 Project Overview</h2>\n<p>This project implements a <strong>complete, modular autonomous driving pipeline</strong>\ncapable of:</p>\n<table>\n<thead>\n<tr>\n<th>Capability</th>\n<th>Implementation</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Lane detection</td>\n<td>Hough Transform + temporal smoothing</td>\n</tr>\n<tr>\n<td>Object detection</td>\n<td>YOLOv11 (Ultralytics) + ByteTracker</td>\n</tr>\n<tr>\n<td>Traffic sign recognition</td>\n<td>YOLO + fine-grained CNN classifier</td>\n</tr>\n<tr>\n<td>Depth estimation</td>\n<td>Intel MiDaS (DPT_Large)</td>\n</tr>\n<tr>\n<td>Driving decisions</td>\n<td>Rule-based FSM + Behaviour Planner</td>\n</tr>\n<tr>\n<td>Global path planning</td>\n<td>A* search on occupancy grid</td>\n</tr>\n<tr>\n<td>Local path planning</td>\n<td>Pure Pursuit + potential fields</td>\n</tr>\n<tr>\n<td>Vehicle control</td>\n<td>PID + Stanley controller + AEB</td>\n</tr>\n<tr>\n<td>End-to-end RL driving</td>\n<td>PPO (Stable-Baselines3)</td>\n</tr>\n<tr>\n<td>Simulation</td>\n<td>CARLA 0.9.15+ (5 scenarios)</td>\n</tr>\n<tr>\n<td>Monitoring</td>\n<td>Streamlit real-time dashboard</td>\n</tr>\n</tbody></table>\n<hr />"
+          "html": "<h2 id=\"readme--project-overview\">🎯 Project Overview</h2>\n<p>This project implements a <strong>modular autonomous driving pipeline</strong> with code for:</p>\n<table>\n<thead>\n<tr>\n<th>Capability</th>\n<th>Implementation</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Lane detection</td>\n<td>Hough Transform + temporal smoothing</td>\n</tr>\n<tr>\n<td>Object detection</td>\n<td>YOLOv11 (Ultralytics) + ByteTracker</td>\n</tr>\n<tr>\n<td>Traffic sign recognition</td>\n<td>YOLO + fine-grained CNN classifier</td>\n</tr>\n<tr>\n<td>Depth estimation</td>\n<td>Intel MiDaS (DPT_Large)</td>\n</tr>\n<tr>\n<td>Driving decisions</td>\n<td>Rule-based FSM + Behaviour Planner</td>\n</tr>\n<tr>\n<td>Global path planning</td>\n<td>A* search on occupancy grid</td>\n</tr>\n<tr>\n<td>Local path planning</td>\n<td>Pure Pursuit + potential fields</td>\n</tr>\n<tr>\n<td>Vehicle control</td>\n<td>PID + Stanley controller + AEB</td>\n</tr>\n<tr>\n<td>End-to-end RL driving</td>\n<td>PPO (Stable-Baselines3)</td>\n</tr>\n<tr>\n<td>Simulation</td>\n<td>CARLA 0.9.15+ (5 scenarios)</td>\n</tr>\n<tr>\n<td>Monitoring</td>\n<td>Streamlit real-time dashboard</td>\n</tr>\n</tbody></table>\n<hr />"
         },
         {
           "id": "readme--system-architecture",
@@ -78,7 +78,7 @@
           "id": "readme--evaluation-metrics",
           "title": "📈 Evaluation Metrics",
           "kind": "other",
-          "html": "<h2 id=\"readme--evaluation-metrics\">📈 Evaluation Metrics</h2>\n<table>\n<thead>\n<tr>\n<th>Metric</th>\n<th>Formula</th>\n<th>Target</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Collision Rate</strong></td>\n<td>Collisions / episode</td>\n<td>&lt; 0.1</td>\n</tr>\n<tr>\n<td><strong>Lane Keeping Accuracy</strong></td>\n<td>Steps within 0.5m / total steps</td>\n<td>&gt; 85%</td>\n</tr>\n<tr>\n<td><strong>Success Rate</strong></td>\n<td>Episodes without collision &amp; &gt; 80% route</td>\n<td>&gt; 70%</td>\n</tr>\n<tr>\n<td><strong>Route Completion</strong></td>\n<td>Steps completed / max steps</td>\n<td>&gt; 80%</td>\n</tr>\n<tr>\n<td><strong>Average Speed</strong></td>\n<td>Mean speed (km/h) during episode</td>\n<td>≈ cruise target</td>\n</tr>\n<tr>\n<td><strong>Inference Latency</strong></td>\n<td>Per-module forward pass (ms)</td>\n<td>&lt; 50ms/frame</td>\n</tr>\n<tr>\n<td><strong>Detection mAP</strong></td>\n<td>YOLO <a href=\"mailto:mAP@0.5\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">mAP@0.5</a> on test set</td>\n<td>&gt; 0.75</td>\n</tr>\n</tbody></table>\n<hr />"
+          "html": "<h2 id=\"readme--evaluation-metrics\">📈 Evaluation Metrics</h2>\n<blockquote>\n<p>These are target values for the evaluation script, not measured results.\nNo trained weights or benchmark results are published in this repository yet.</p>\n</blockquote>\n<table>\n<thead>\n<tr>\n<th>Metric</th>\n<th>Formula</th>\n<th>Target</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Collision Rate</strong></td>\n<td>Collisions / episode</td>\n<td>&lt; 0.1</td>\n</tr>\n<tr>\n<td><strong>Lane Keeping Accuracy</strong></td>\n<td>Steps within 0.5m / total steps</td>\n<td>&gt; 85%</td>\n</tr>\n<tr>\n<td><strong>Success Rate</strong></td>\n<td>Episodes without collision &amp; &gt; 80% route</td>\n<td>&gt; 70%</td>\n</tr>\n<tr>\n<td><strong>Route Completion</strong></td>\n<td>Steps completed / max steps</td>\n<td>&gt; 80%</td>\n</tr>\n<tr>\n<td><strong>Average Speed</strong></td>\n<td>Mean speed (km/h) during episode</td>\n<td>≈ cruise target</td>\n</tr>\n<tr>\n<td><strong>Inference Latency</strong></td>\n<td>Per-module forward pass (ms)</td>\n<td>&lt; 50ms/frame</td>\n</tr>\n<tr>\n<td><strong>Detection mAP</strong></td>\n<td>YOLO <a href=\"mailto:mAP@0.5\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">mAP@0.5</a> on test set</td>\n<td>&gt; 0.75</td>\n</tr>\n</tbody></table>\n<hr />"
         },
         {
           "id": "readme--project-structure",
@@ -109,12 +109,12 @@
       "firstImage": null,
       "demoLinks": [],
       "highlights": {
-        "overview": "Industry-grade autonomous vehicle simulation system integrating deep-learning perception, rule-based + RL decision making, classical path planning, PID vehicle control, and a real-time Streamlit dashboard.",
+        "overview": "A student-built autonomous driving simulation project integrating deep-learning perception, rule-based + RL decision making, classical path planning, PID vehicle control, and a real-time Streamlit dashboard.",
         "problem": "",
         "features": []
       },
-      "excerpt": "Industry-grade autonomous vehicle simulation system integrating deep-learning perception, rule-based + RL decision making, classical path planning, PID vehicle control, and a real-time Streamlit dashboard.",
-      "summary": "Industry-grade autonomous vehicle simulation system integrating deep-learning perception, rule-based + RL decision making, classical path planning, PID vehicle control, and a real-time Streamlit dashboard.",
+      "excerpt": "A student-built autonomous driving simulation project integrating deep-learning perception, rule-based + RL decision making, classical path planning, PID vehicle control, and a real-time Streamlit dashboard.",
+      "summary": "A student-built autonomous driving simulation project integrating deep-learning perception, rule-based + RL decision making, classical path planning, PID vehicle control, and a real-time Streamlit dashboard.",
       "summaryFrom": "overview",
       "tagline": "",
       "truncated": false

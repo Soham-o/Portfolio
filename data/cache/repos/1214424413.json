@@ -2,14 +2,14 @@
   "id": 1214424413,
   "name": "kinesis_prototype",
   "processorVersion": 5,
-  "pushedAt": "2026-12-21T05:44:07Z",
+  "pushedAt": "2026-12-21T06:23:11Z",
   "updatedAt": "2026-04-19T19:02:37Z",
   "defaultBranch": "main",
-  "fetchedAt": "2026-12-21T05:51:37.541Z",
+  "fetchedAt": "2026-12-21T06:23:31.677Z",
   "details": {
     "readme": {
       "path": "README.md",
-      "sha": "bb4672ce0fbb0aaa81a9736121e66d768acad53f",
+      "sha": "179c5edc149d1199bd6eeea45e8ffb4aaaee395d",
       "htmlUrl": "https://github.com/Soham-o/kinesis_prototype/blob/main/README.md",
       "title": "Kinesis: Biometric Crowd Orchestration System",
       "overviewHtml": "",
@@ -18,13 +18,13 @@
           "id": "readme-overview",
           "title": "Overview",
           "kind": "about",
-          "html": "<h2 id=\"readme-overview\">Overview</h2>\n<p>Kinesis is an AI-driven system that simulates and manages crowd behavior in large-scale stadium environments using real-time data, predictive modeling, and intelligent intervention.</p>"
+          "html": "<h2 id=\"readme-overview\">Overview</h2>\n<p>Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.</p>"
         },
         {
           "id": "readme-features",
           "title": "Features",
           "kind": "features",
-          "html": "<h2 id=\"readme-features\">Features</h2>\n<ul>\n<li>Real-time crowd simulation (agent-based)</li>\n<li>AI risk detection (density + velocity + panic)</li>\n<li>Biometric zone monitoring (heart rate simulation)</li>\n<li>GenAI Command Interface (natural language control)</li>\n<li>AI ON/OFF comparison (baseline vs optimized)</li>\n<li>Live visualization (heatmap, flow, predictions)</li>\n</ul>"
+          "html": "<h2 id=\"readme-features\">Features</h2>\n<ul>\n<li>Real-time crowd simulation (agent-based)</li>\n<li>Rule-based risk scoring (density + velocity + panic)</li>\n<li>Simulated heart-rate signal per zone</li>\n<li>Text command console (keyword matching; no language model yet, Gemini is a planned upgrade)</li>\n<li>Interventions ON/OFF comparison (baseline vs optimized)</li>\n<li>Live visualization (heatmap, flow, predictions)</li>\n</ul>"
         },
         {
           "id": "readme-tech-stack",
@@ -43,19 +43,19 @@
       "firstImage": null,
       "demoLinks": [],
       "highlights": {
-        "overview": "Kinesis is an AI-driven system that simulates and manages crowd behavior in large-scale stadium environments using real-time data, predictive modeling, and intelligent intervention.",
+        "overview": "Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.",
         "problem": "",
         "features": [
           "Real-time crowd simulation (agent-based)",
-          "AI risk detection (density + velocity + panic)",
-          "Biometric zone monitoring (heart rate simulation)",
-          "GenAI Command Interface (natural language control)",
-          "AI ON/OFF comparison (baseline vs optimized)",
+          "Rule-based risk scoring (density + velocity + panic)",
+          "Simulated heart-rate signal per zone",
+          "Text command console (keyword matching; no language model yet, Gemini is a planned upgrade)",
+          "Interventions ON/OFF comparison (baseline vs optimized)",
           "Live visualization (heatmap, flow, predictions)"
         ]
       },
-      "excerpt": "Kinesis is an AI-driven system that simulates and manages crowd behavior in large-scale stadium environments using real-time data, predictive modeling, and intelligent intervention.",
-      "summary": "Kinesis is an AI-driven system that simulates and manages crowd behavior in large-scale stadium environments using real-time data, predictive modeling, and intelligent intervention.",
+      "excerpt": "Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.",
+      "summary": "Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.",
       "summaryFrom": "Overview",
       "tagline": "",
       "truncated": false

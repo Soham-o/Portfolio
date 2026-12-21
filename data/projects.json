@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:51:37.541Z",
+  "generatedAt": "2026-12-21T06:23:31.677Z",
   "username": "Soham-o",
   "projects": [
     {
@@ -38,7 +38,7 @@
       "stars": 0,
       "forks": 0,
       "watchers": 0,
-      "openIssues": 1,
+      "openIssues": 0,
       "hasIssues": true,
       "archived": false,
       "isTemplate": false,
@@ -46,11 +46,11 @@
       "defaultBranch": "main",
       "createdAt": "2026-06-05T07:38:04Z",
       "updatedAt": "2026-06-05T07:41:37Z",
-      "pushedAt": "2026-12-21T05:44:10Z",
+      "pushedAt": "2026-12-21T06:23:14Z",
       "homepage": "",
       "demo": null,
       "image": {
-        "url": "https://opengraph.githubassets.com/a9e65b0a58258e5e/Soham-o/autonomous-driving-system",
+        "url": "https://opengraph.githubassets.com/17f7a3e9096f8bad/Soham-o/autonomous-driving-system",
         "source": "social"
       },
       "releases": [],
@@ -59,7 +59,7 @@
       "readme": {
         "path": "README.md",
         "htmlUrl": "https://github.com/Soham-o/autonomous-driving-system/blob/main/README.md",
-        "overviewHtml": "<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&amp;logo=python\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/PyTorch-2.1+-EE4C2C?style=for-the-badge&amp;logo=pytorch\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/CARLA-0.9.15+-00B5E2?style=for-the-badge\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/YOLOv11-Ultralytics-purple?style=for-the-badge\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/Stable--Baselines3-PPO-green?style=for-the-badge\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&amp;logo=streamlit\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n</p>\n\n<blockquote>\n<p><strong>Industry-grade autonomous vehicle simulation system</strong> integrating\ndeep-learning perception, rule-based + RL decision making, classical\npath planning, PID vehicle control, and a real-time Streamlit dashboard.\nBuilt as an AI/Autonomous Systems internship capstone portfolio project.</p>\n</blockquote>\n<hr />",
+        "overviewHtml": "<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&amp;logo=python\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/PyTorch-2.1+-EE4C2C?style=for-the-badge&amp;logo=pytorch\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/CARLA-0.9.15+-00B5E2?style=for-the-badge\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/YOLOv11-Ultralytics-purple?style=for-the-badge\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/Stable--Baselines3-PPO-green?style=for-the-badge\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <img src=\"https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&amp;logo=streamlit\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n</p>\n\n<blockquote>\n<p><strong>A student-built autonomous driving simulation project</strong> integrating\ndeep-learning perception, rule-based + RL decision making, classical\npath planning, PID vehicle control, and a real-time Streamlit dashboard.\nBuilt as an AI/Autonomous Systems internship capstone portfolio project.</p>\n</blockquote>\n<hr />",
         "sections": [
           {
             "id": "readme--table-of-contents",
@@ -71,7 +71,7 @@
             "id": "readme--project-overview",
             "title": "🎯 Project Overview",
             "kind": "about",
-            "html": "<h2 id=\"readme--project-overview\">🎯 Project Overview</h2>\n<p>This project implements a <strong>complete, modular autonomous driving pipeline</strong>\ncapable of:</p>\n<table>\n<thead>\n<tr>\n<th>Capability</th>\n<th>Implementation</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Lane detection</td>\n<td>Hough Transform + temporal smoothing</td>\n</tr>\n<tr>\n<td>Object detection</td>\n<td>YOLOv11 (Ultralytics) + ByteTracker</td>\n</tr>\n<tr>\n<td>Traffic sign recognition</td>\n<td>YOLO + fine-grained CNN classifier</td>\n</tr>\n<tr>\n<td>Depth estimation</td>\n<td>Intel MiDaS (DPT_Large)</td>\n</tr>\n<tr>\n<td>Driving decisions</td>\n<td>Rule-based FSM + Behaviour Planner</td>\n</tr>\n<tr>\n<td>Global path planning</td>\n<td>A* search on occupancy grid</td>\n</tr>\n<tr>\n<td>Local path planning</td>\n<td>Pure Pursuit + potential fields</td>\n</tr>\n<tr>\n<td>Vehicle control</td>\n<td>PID + Stanley controller + AEB</td>\n</tr>\n<tr>\n<td>End-to-end RL driving</td>\n<td>PPO (Stable-Baselines3)</td>\n</tr>\n<tr>\n<td>Simulation</td>\n<td>CARLA 0.9.15+ (5 scenarios)</td>\n</tr>\n<tr>\n<td>Monitoring</td>\n<td>Streamlit real-time dashboard</td>\n</tr>\n</tbody></table>\n<hr />"
+            "html": "<h2 id=\"readme--project-overview\">🎯 Project Overview</h2>\n<p>This project implements a <strong>modular autonomous driving pipeline</strong> with code for:</p>\n<table>\n<thead>\n<tr>\n<th>Capability</th>\n<th>Implementation</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Lane detection</td>\n<td>Hough Transform + temporal smoothing</td>\n</tr>\n<tr>\n<td>Object detection</td>\n<td>YOLOv11 (Ultralytics) + ByteTracker</td>\n</tr>\n<tr>\n<td>Traffic sign recognition</td>\n<td>YOLO + fine-grained CNN classifier</td>\n</tr>\n<tr>\n<td>Depth estimation</td>\n<td>Intel MiDaS (DPT_Large)</td>\n</tr>\n<tr>\n<td>Driving decisions</td>\n<td>Rule-based FSM + Behaviour Planner</td>\n</tr>\n<tr>\n<td>Global path planning</td>\n<td>A* search on occupancy grid</td>\n</tr>\n<tr>\n<td>Local path planning</td>\n<td>Pure Pursuit + potential fields</td>\n</tr>\n<tr>\n<td>Vehicle control</td>\n<td>PID + Stanley controller + AEB</td>\n</tr>\n<tr>\n<td>End-to-end RL driving</td>\n<td>PPO (Stable-Baselines3)</td>\n</tr>\n<tr>\n<td>Simulation</td>\n<td>CARLA 0.9.15+ (5 scenarios)</td>\n</tr>\n<tr>\n<td>Monitoring</td>\n<td>Streamlit real-time dashboard</td>\n</tr>\n</tbody></table>\n<hr />"
           },
           {
             "id": "readme--system-architecture",
@@ -125,7 +125,7 @@
             "id": "readme--evaluation-metrics",
             "title": "📈 Evaluation Metrics",
             "kind": "other",
-            "html": "<h2 id=\"readme--evaluation-metrics\">📈 Evaluation Metrics</h2>\n<table>\n<thead>\n<tr>\n<th>Metric</th>\n<th>Formula</th>\n<th>Target</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Collision Rate</strong></td>\n<td>Collisions / episode</td>\n<td>&lt; 0.1</td>\n</tr>\n<tr>\n<td><strong>Lane Keeping Accuracy</strong></td>\n<td>Steps within 0.5m / total steps</td>\n<td>&gt; 85%</td>\n</tr>\n<tr>\n<td><strong>Success Rate</strong></td>\n<td>Episodes without collision &amp; &gt; 80% route</td>\n<td>&gt; 70%</td>\n</tr>\n<tr>\n<td><strong>Route Completion</strong></td>\n<td>Steps completed / max steps</td>\n<td>&gt; 80%</td>\n</tr>\n<tr>\n<td><strong>Average Speed</strong></td>\n<td>Mean speed (km/h) during episode</td>\n<td>≈ cruise target</td>\n</tr>\n<tr>\n<td><strong>Inference Latency</strong></td>\n<td>Per-module forward pass (ms)</td>\n<td>&lt; 50ms/frame</td>\n</tr>\n<tr>\n<td><strong>Detection mAP</strong></td>\n<td>YOLO <a href=\"mailto:mAP@0.5\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">mAP@0.5</a> on test set</td>\n<td>&gt; 0.75</td>\n</tr>\n</tbody></table>\n<hr />"
+            "html": "<h2 id=\"readme--evaluation-metrics\">📈 Evaluation Metrics</h2>\n<blockquote>\n<p>These are target values for the evaluation script, not measured results.\nNo trained weights or benchmark results are published in this repository yet.</p>\n</blockquote>\n<table>\n<thead>\n<tr>\n<th>Metric</th>\n<th>Formula</th>\n<th>Target</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Collision Rate</strong></td>\n<td>Collisions / episode</td>\n<td>&lt; 0.1</td>\n</tr>\n<tr>\n<td><strong>Lane Keeping Accuracy</strong></td>\n<td>Steps within 0.5m / total steps</td>\n<td>&gt; 85%</td>\n</tr>\n<tr>\n<td><strong>Success Rate</strong></td>\n<td>Episodes without collision &amp; &gt; 80% route</td>\n<td>&gt; 70%</td>\n</tr>\n<tr>\n<td><strong>Route Completion</strong></td>\n<td>Steps completed / max steps</td>\n<td>&gt; 80%</td>\n</tr>\n<tr>\n<td><strong>Average Speed</strong></td>\n<td>Mean speed (km/h) during episode</td>\n<td>≈ cruise target</td>\n</tr>\n<tr>\n<td><strong>Inference Latency</strong></td>\n<td>Per-module forward pass (ms)</td>\n<td>&lt; 50ms/frame</td>\n</tr>\n<tr>\n<td><strong>Detection mAP</strong></td>\n<td>YOLO <a href=\"mailto:mAP@0.5\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">mAP@0.5</a> on test set</td>\n<td>&gt; 0.75</td>\n</tr>\n</tbody></table>\n<hr />"
           },
           {
             "id": "readme--project-structure",
@@ -153,14 +153,14 @@
           }
         ],
         "highlights": {
-          "overview": "Industry-grade autonomous vehicle simulation system integrating deep-learning perception, rule-based + RL decision making, classical path planning, PID vehicle control, and a real-time Streamlit dashboard.",
+          "overview": "A student-built autonomous driving simulation project integrating deep-learning perception, rule-based + RL decision making, classical path planning, PID vehicle control, and a real-time Streamlit dashboard.",
           "problem": "",
           "features": []
         },
-        "excerpt": "Industry-grade autonomous vehicle simulation system integrating deep-learning perception, rule-based + RL decision making, classical path planning, PID vehicle control, and a real-time Streamlit dashboard.",
+        "excerpt": "A student-built autonomous driving simulation project integrating deep-learning perception, rule-based + RL decision making, classical path planning, PID vehicle control, and a real-time Streamlit dashboard.",
         "truncated": false,
         "demoLinks": [],
-        "summary": "Industry-grade autonomous vehicle simulation system integrating deep-learning perception, rule-based + RL decision making, classical path planning, PID vehicle control, and a real-time Streamlit dashboard.",
+        "summary": "A student-built autonomous driving simulation project integrating deep-learning perception, rule-based + RL decision making, classical path planning, PID vehicle control, and a real-time Streamlit dashboard.",
         "summaryFrom": "overview",
         "tagline": "",
         "images": []
@@ -219,7 +219,7 @@
       "stars": 0,
       "forks": 0,
       "watchers": 0,
-      "openIssues": 1,
+      "openIssues": 0,
       "hasIssues": true,
       "archived": false,
       "isTemplate": false,
@@ -227,14 +227,14 @@
       "defaultBranch": "main",
       "createdAt": "2026-04-18T15:01:04Z",
       "updatedAt": "2026-04-19T19:02:37Z",
-      "pushedAt": "2026-12-21T05:44:07Z",
+      "pushedAt": "2026-12-21T06:23:11Z",
       "homepage": "https://kinesisprototype-jseg3lt8dtaoghgwebzra7.streamlit.app/",
       "demo": {
         "url": "https://kinesisprototype-jseg3lt8dtaoghgwebzra7.streamlit.app/",
         "source": "homepage"
       },
       "image": {
-        "url": "https://opengraph.githubassets.com/c0aa2315cbe39590/Soham-o/kinesis_prototype",
+        "url": "https://opengraph.githubassets.com/4e12d5ed47f3a0a9/Soham-o/kinesis_prototype",
         "source": "social"
       },
       "releases": [],
@@ -249,13 +249,13 @@
             "id": "readme-overview",
             "title": "Overview",
             "kind": "about",
-            "html": "<h2 id=\"readme-overview\">Overview</h2>\n<p>Kinesis is an AI-driven system that simulates and manages crowd behavior in large-scale stadium environments using real-time data, predictive modeling, and intelligent intervention.</p>"
+            "html": "<h2 id=\"readme-overview\">Overview</h2>\n<p>Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.</p>"
           },
           {
             "id": "readme-features",
             "title": "Features",
             "kind": "features",
-            "html": "<h2 id=\"readme-features\">Features</h2>\n<ul>\n<li>Real-time crowd simulation (agent-based)</li>\n<li>AI risk detection (density + velocity + panic)</li>\n<li>Biometric zone monitoring (heart rate simulation)</li>\n<li>GenAI Command Interface (natural language control)</li>\n<li>AI ON/OFF comparison (baseline vs optimized)</li>\n<li>Live visualization (heatmap, flow, predictions)</li>\n</ul>"
+            "html": "<h2 id=\"readme-features\">Features</h2>\n<ul>\n<li>Real-time crowd simulation (agent-based)</li>\n<li>Rule-based risk scoring (density + velocity + panic)</li>\n<li>Simulated heart-rate signal per zone</li>\n<li>Text command console (keyword matching; no language model yet, Gemini is a planned upgrade)</li>\n<li>Interventions ON/OFF comparison (baseline vs optimized)</li>\n<li>Live visualization (heatmap, flow, predictions)</li>\n</ul>"
           },
           {
             "id": "readme-tech-stack",
@@ -271,21 +271,21 @@
           }
         ],
         "highlights": {
-          "overview": "Kinesis is an AI-driven system that simulates and manages crowd behavior in large-scale stadium environments using real-time data, predictive modeling, and intelligent intervention.",
+          "overview": "Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.",
           "problem": "",
           "features": [
             "Real-time crowd simulation (agent-based)",
-            "AI risk detection (density + velocity + panic)",
-            "Biometric zone monitoring (heart rate simulation)",
-            "GenAI Command Interface (natural language control)",
-            "AI ON/OFF comparison (baseline vs optimized)",
+            "Rule-based risk scoring (density + velocity + panic)",
+            "Simulated heart-rate signal per zone",
+            "Text command console (keyword matching; no language model yet, Gemini is a planned upgrade)",
+            "Interventions ON/OFF comparison (baseline vs optimized)",
             "Live visualization (heatmap, flow, predictions)"
           ]
         },
-        "excerpt": "Kinesis is an AI-driven system that simulates and manages crowd behavior in large-scale stadium environments using real-time data, predictive modeling, and intelligent intervention.",
+        "excerpt": "Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.",
         "truncated": false,
         "demoLinks": [],
-        "summary": "Kinesis is an AI-driven system that simulates and manages crowd behavior in large-scale stadium environments using real-time data, predictive modeling, and intelligent intervention.",
+        "summary": "Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.",
         "summaryFrom": "Overview",
         "tagline": "",
         "images": []
@@ -1562,8 +1562,8 @@
       "owner": "Soham-o",
       "url": "https://github.com/Soham-o/Movie_Recommender_System",
       "description": "A movie recommendation system built using Python and Streamlit library.",
-      "summary": "A content-based movie recommender using TF-IDF features and cosine similarity, with a Streamlit interface and the TMDB 5000 dataset.",
-      "summaryText": "A content-based movie recommender using TF-IDF features and cosine similarity, with a Streamlit interface and the TMDB 5000 dataset.",
+      "summary": "A content-based movie recommender using bag-of-words features and cosine similarity, with a Streamlit interface and the TMDB 5000 dataset.",
+      "summaryText": "A content-based movie recommender using bag-of-words features and cosine similarity, with a Streamlit interface and the TMDB 5000 dataset.",
       "summarySource": "override",
       "category": "ML · Recommender System",
       "featured": false,
