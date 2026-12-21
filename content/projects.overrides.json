@@ -25,7 +25,7 @@
     "Movie_Recommender_System": {
       "category": "ML · Recommender System",
       "image": "Image-Doc/p4.png",
-      "summary": "A content-based movie recommender using TF-IDF features and cosine similarity, with a Streamlit interface and the TMDB 5000 dataset."
+      "summary": "A content-based movie recommender using bag-of-words features and cosine similarity, with a Streamlit interface and the TMDB 5000 dataset."
     },
     "Mybuddy": {
       "curated": true,
