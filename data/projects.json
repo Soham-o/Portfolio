@@ -1,7 +1,928 @@
 {
-  "generatedAt": "2026-12-23T00:32:35.895Z",
+  "generatedAt": "2026-12-23T07:21:01.185Z",
   "username": "Soham-o",
   "projects": [
+    {
+      "id": 1214424413,
+      "slug": "kinesis-prototype",
+      "name": "kinesis_prototype",
+      "displayName": "Kinesis Prototype",
+      "fullName": "Soham-o/kinesis_prototype",
+      "owner": "Soham-o",
+      "url": "https://github.com/Soham-o/kinesis_prototype",
+      "description": "Kinesis is an AI-driven system that predicts and manages crowd behavior in real time using simulation, biometrics, and natural language control.",
+      "summary": "A Streamlit prototype for exploring crowd-behavior scenarios through simulation and data-driven scoring. See the repository README for the exact inputs and limitations.",
+      "summaryText": "A Streamlit prototype for exploring crowd-behavior scenarios through simulation and data-driven scoring. See the repository README for the exact inputs and limitations.",
+      "summarySource": "override",
+      "category": "",
+      "featured": false,
+      "curated": false,
+      "autonomous": false,
+      "order": null,
+      "topics": [],
+      "language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 23978,
+          "pct": 100
+        }
+      ],
+      "tech": [
+        {
+          "name": "Python",
+          "source": "language"
+        },
+        {
+          "name": "Streamlit",
+          "source": "manifest"
+        },
+        {
+          "name": "NumPy",
+          "source": "manifest"
+        },
+        {
+          "name": "Matplotlib",
+          "source": "manifest"
+        },
+        {
+          "name": "SciPy",
+          "source": "manifest"
+        }
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 1,
+      "hasIssues": true,
+      "archived": false,
+      "isTemplate": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "createdAt": "2026-04-18T15:01:04Z",
+      "updatedAt": "2026-04-19T19:02:37Z",
+      "pushedAt": "2026-12-23T04:40:48Z",
+      "homepage": "https://kinesisprototype-jseg3lt8dtaoghgwebzra7.streamlit.app/",
+      "demo": {
+        "url": "https://kinesisprototype-jseg3lt8dtaoghgwebzra7.streamlit.app/",
+        "source": "homepage"
+      },
+      "image": {
+        "url": "https://opengraph.githubassets.com/75bcc846a0fb5ac8/Soham-o/kinesis_prototype",
+        "source": "social"
+      },
+      "releases": [],
+      "latestRelease": null,
+      "readmeStatus": "ok",
+      "readme": {
+        "path": "README.md",
+        "htmlUrl": "https://github.com/Soham-o/kinesis_prototype/blob/main/README.md",
+        "overviewHtml": "",
+        "sections": [
+          {
+            "id": "readme-overview",
+            "title": "Overview",
+            "kind": "about",
+            "html": "<h2 id=\"readme-overview\">Overview</h2>\n<p>Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.</p>"
+          },
+          {
+            "id": "readme-features",
+            "title": "Features",
+            "kind": "features",
+            "html": "<h2 id=\"readme-features\">Features</h2>\n<ul>\n<li>Real-time crowd simulation (agent-based)</li>\n<li>Rule-based risk scoring (density + velocity + panic)</li>\n<li>Simulated heart-rate signal per zone</li>\n<li>Text command console (keyword matching; no language model yet, Gemini is a planned upgrade)</li>\n<li>Interventions ON/OFF comparison (baseline vs optimized)</li>\n<li>Live visualization (heatmap, flow, predictions)</li>\n</ul>"
+          },
+          {
+            "id": "readme-tech-stack",
+            "title": "Tech Stack",
+            "kind": "stack",
+            "html": "<h2 id=\"readme-tech-stack\">Tech Stack</h2>\n<ul>\n<li>Python</li>\n<li>Streamlit</li>\n<li>NumPy</li>\n<li>Matplotlib</li>\n</ul>"
+          },
+          {
+            "id": "readme-how-to-run",
+            "title": "How to Run",
+            "kind": "usage",
+            "html": "<h2 id=\"readme-how-to-run\">How to Run</h2>\n<pre><code class=\"language-bash\">pip install -r requirements.txt\nstreamlit run main.py\n</code></pre>"
+          }
+        ],
+        "highlights": {
+          "overview": "Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.",
+          "problem": "",
+          "features": [
+            "Real-time crowd simulation (agent-based)",
+            "Rule-based risk scoring (density + velocity + panic)",
+            "Simulated heart-rate signal per zone",
+            "Text command console (keyword matching; no language model yet, Gemini is a planned upgrade)",
+            "Interventions ON/OFF comparison (baseline vs optimized)",
+            "Live visualization (heatmap, flow, predictions)"
+          ]
+        },
+        "excerpt": "Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.",
+        "truncated": false,
+        "demoLinks": [],
+        "summary": "Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.",
+        "summaryFrom": "Overview",
+        "tagline": "",
+        "images": []
+      },
+      "nameHistory": []
+    },
+    {
+      "id": 1273992234,
+      "slug": "calmreader",
+      "name": "CalmReader",
+      "displayName": "CalmReader",
+      "fullName": "Soham-o/CalmReader",
+      "owner": "Soham-o",
+      "url": "https://github.com/Soham-o/CalmReader",
+      "description": "",
+      "summary": "A reading-focused web app with text and article import, a focus mode that dims surrounding paragraphs, guided questions, and a reflection archive.",
+      "summaryText": "A reading-focused web app with text and article import, a focus mode that dims surrounding paragraphs, guided questions, and a reflection archive.",
+      "summarySource": "override",
+      "category": "",
+      "featured": false,
+      "curated": false,
+      "autonomous": false,
+      "order": null,
+      "topics": [],
+      "language": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "bytes": 81257,
+          "pct": 99.6
+        },
+        {
+          "name": "HTML",
+          "bytes": 297,
+          "pct": 0.4
+        }
+      ],
+      "tech": [
+        {
+          "name": "JavaScript",
+          "source": "language"
+        },
+        {
+          "name": "React",
+          "source": "manifest"
+        },
+        {
+          "name": "Vite",
+          "source": "manifest"
+        }
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 1,
+      "hasIssues": true,
+      "archived": false,
+      "isTemplate": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "createdAt": "2026-06-19T04:44:06Z",
+      "updatedAt": "2026-06-19T14:55:16Z",
+      "pushedAt": "2026-12-23T04:40:45Z",
+      "homepage": "https://calm-reader-delta.vercel.app/",
+      "demo": {
+        "url": "https://calm-reader-delta.vercel.app/",
+        "source": "homepage"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/import.png",
+        "source": "readme"
+      },
+      "releases": [],
+      "latestRelease": null,
+      "readmeStatus": "ok",
+      "readme": {
+        "path": "README.md",
+        "htmlUrl": "https://github.com/Soham-o/CalmReader/blob/main/README.md",
+        "overviewHtml": "<div align=\"center\">\n\n<p><strong>Read deeply. Think clearly. Remember what matters.</strong></p>\n<p><em>A frictionless, e-ink-inspired reading environment built for comprehension — not consumption.</em></p>\n<p><a href=\"https://github.com/Soham-o/CalmReader/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/License-MIT-6B7A5E.svg?style=flat-square\" alt=\"License: MIT\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a>\n<a href=\"https://react.dev/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/Built%20with-React-61DAFB.svg?style=flat-square&amp;logo=react&amp;logoColor=white\" alt=\"Built with React\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a>\n<a href=\"https://vitejs.dev/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/Vite-646CFF.svg?style=flat-square&amp;logo=vite&amp;logoColor=white\" alt=\"Vite\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a>\n<a href=\"https://github.com/Soham-o/CalmReader/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/PRs-welcome-B5774A.svg?style=flat-square\" alt=\"PRs Welcome\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a>\n<a href=\"#readme-philosophy\"><img src=\"https://img.shields.io/badge/Calm-Technology-8B8779.svg?style=flat-square\" alt=\"Calm Technology\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a></p>\n<p><a href=\"#readme-\">Live Demo</a> · <a href=\"https://github.com/Soham-o/CalmReader/blob/main/issues\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Report a Bug</a> · <a href=\"https://github.com/Soham-o/CalmReader/blob/main/issues\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Request a Feature</a> · <a href=\"#readme-roadmap\">Roadmap</a></p>\n<hr />\n</div>\n\n<blockquote>\n<p>Most reading tools are built to keep you reading <em>more</em>. CalmReader is built to help you understand <em>better</em> — one passage at a time, without notifications, streaks, or noise.</p>\n</blockquote>\n<hr />",
+        "sections": [
+          {
+            "id": "readme-table-of-contents",
+            "title": "Table of Contents",
+            "kind": "other",
+            "html": "<h2 id=\"readme-table-of-contents\">Table of Contents</h2>\n<ul>\n<li><a href=\"#readme-why-calmreader\">Why CalmReader</a></li>\n<li><a href=\"#readme-philosophy\">Philosophy</a></li>\n<li><a href=\"#readme-features\">Features</a></li>\n<li><a href=\"#readme-screenshots\">Screenshots</a></li>\n<li><a href=\"#readme-getting-started\">Getting Started</a></li>\n<li><a href=\"#readme-local-development\">Local Development</a></li>\n<li><a href=\"#readme-project-structure\">Project Structure</a></li>\n<li><a href=\"#readme-roadmap\">Roadmap</a></li>\n<li><a href=\"#readme-contributing\">Contributing</a></li>\n<li><a href=\"#readme-license\">License</a></li>\n</ul>\n<hr />"
+          },
+          {
+            "id": "readme-why-calmreader",
+            "title": "Why CalmReader",
+            "kind": "problem",
+            "html": "<h2 id=\"readme-why-calmreader\">Why CalmReader</h2>\n<p>Most reading software optimizes for one metric: time on screen. The result is an environment filled with progress bars, streaks, recommendation feeds, and pop-up encouragement — tools designed to retain your attention, not support your comprehension.</p>\n<p>The neuroscience tells a different story. Comprehension depends on working memory — a small, effortful workspace that holds ideas in active relation to each other. Every interruption taxes that workspace. Distraction isn't a minor annoyance; it's the mechanism by which understanding fails to form.</p>\n<p>CalmReader is the antithesis of that design pattern. It is a page built like a well-made notebook: it loads your text, gets out of the way, and trusts you to read slowly. When you encounter a hard concept, it surfaces a definition — inline, quietly — without sending you down a browser tab rabbit hole. When you finish a section, it asks one good question instead of offering a five-star rating prompt.</p>\n<p>It does not want you to keep using it. It wants you to finish reading.</p>\n<hr />"
+          },
+          {
+            "id": "readme-philosophy",
+            "title": "Philosophy",
+            "kind": "other",
+            "html": "<h2 id=\"readme-philosophy\">Philosophy</h2>\n<p>CalmReader is grounded in <a href=\"https://calmtech.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Calm Technology</a> principles articulated by Mark Weiser and John Seely Brown: technology should require only as much attention as it deserves, communicate information at the periphery rather than the center, and amplify the best of human capability.</p>\n<p>In practice, this means:</p>\n<ul>\n<li><strong>No feeds or discovery.</strong> You bring the text. CalmReader reads it with you.</li>\n<li><strong>No streaks, no badges, no gamification.</strong> Reading is intrinsically worth doing.</li>\n<li><strong>No notifications, ever.</strong> The page is silent unless you ask it something.</li>\n<li><strong>No tracking.</strong> Your reflections live locally, on your device, under your control.</li>\n<li><strong>Deep learning over content consumption.</strong> The goal is one idea truly understood, not thirty articles skimmed.</li>\n</ul>\n<hr />"
+          },
+          {
+            "id": "readme-features",
+            "title": "Features",
+            "kind": "features",
+            "html": "<h2 id=\"readme-features\">Features</h2>\n<h3 id=\"readme-import-anything\">Import Anything</h3>\n<p>Bring your own content. Paste raw text directly, upload a <code>.txt</code> or <code>.md</code> file, or pull in any article via URL using the Jina Reader proxy. No account required. No content library. Just your text.</p>\n<h3 id=\"readme-flow-focus\">Flow Focus</h3>\n<p>As you read, paragraphs outside your current position softly dim — reducing visual noise and keeping your working memory focused on one idea at a time. Enable it when you want it. Disable it when you don't.</p>\n<h3 id=\"readme-socratic-margin\">Socratic Margin</h3>\n<p>CalmReader doesn't summarize — it questions. When you tap a paragraph, a context-aware prompt appears in the margin: <em>\"Does the conclusion necessarily follow?\"</em> or <em>\"What would someone who disagrees say?\"</em> These aren't generic questions. They're selected based on what the paragraph is doing — making a causal claim, citing evidence, or issuing a value judgment.</p>\n<p>Your answer goes into the <strong>Wisdom Ledger</strong>. Not the AI's summary. Yours.</p>\n<h3 id=\"readme-x-ray-clarification\">X-Ray Clarification</h3>\n<p>Forty-plus academic and conceptual terms are quietly annotated beneath the surface. Tap a term — <em>neuroplasticity</em>, <em>heuristic</em>, <em>externality</em> — and its definition expands inline. Reading continues. You never leave the page.</p>\n<h3 id=\"readme-wisdom-ledger\">Wisdom Ledger</h3>\n<p>A running log of insights you've written during a session. Every entry is authored by you, not generated. The ledger is searchable, exportable, and stored locally.</p>\n<h3 id=\"readme-reflection-archive\">Reflection Archive</h3>\n<p>Every insight and Pause Point response is saved across sessions in <code>localStorage</code>/<code>IndexedDB</code>. Search your own thinking across every text you've ever read in CalmReader: type a concept and find the thought you had about it three months ago.</p>\n<h3 id=\"readme-pause-points\">Pause Points</h3>\n<p>Every six paragraphs, a quiet interstitial appears: <em>\"Without looking back — what do you remember?\"</em> A small text field invites active recall, which cognitive science identifies as one of the most reliable mechanisms for long-term retention. Not a quiz. Not a score. A question.</p>\n<h3 id=\"readme-e-ink-inspired-design\">E-ink Inspired Design</h3>\n<p>Warm paper tones (<code>#F9F6F0</code>), generous line height, and two typefaces chosen for reading: <strong>Literata</strong> for body text and <strong>Atkinson Hyperlegible</strong> for UI — a typeface designed by the Braille Institute to maximize legibility for readers with low vision.</p>\n<hr />"
+          },
+          {
+            "id": "readme-screenshots",
+            "title": "Screenshots",
+            "kind": "demo",
+            "html": "<h2 id=\"readme-screenshots\">Screenshots</h2>\n<blockquote>\n<p>Screenshots coming soon. In the meantime, try the <a href=\"#readme-\">live demo</a>.</p>\n</blockquote>\n<table>\n<thead>\n<tr>\n<th align=\"center\">Import Screen</th>\n<th align=\"center\">Reading View</th>\n<th align=\"center\">Socratic Margin</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"center\"><img src=\"https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/import.png\" alt=\"Import\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></td>\n<td align=\"center\"><img src=\"https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/reading.png\" alt=\"Reading\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></td>\n<td align=\"center\"><img src=\"https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/socratic.png\" alt=\"Socratic\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th align=\"center\">Wisdom Ledger</th>\n<th align=\"center\">Reflection Archive</th>\n<th align=\"center\">Mobile View</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"center\"><img src=\"https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/ledger.png\" alt=\"Ledger\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></td>\n<td align=\"center\"><img src=\"https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/archive.png\" alt=\"Archive\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></td>\n<td align=\"center\"><img src=\"https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/mobile.png\" alt=\"Mobile\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></td>\n</tr>\n</tbody></table>\n<hr />"
+          },
+          {
+            "id": "readme-getting-started",
+            "title": "Getting Started",
+            "kind": "setup",
+            "html": "<h2 id=\"readme-getting-started\">Getting Started</h2>\n<h3 id=\"readme-prerequisites\">Prerequisites</h3>\n<ul>\n<li><a href=\"https://nodejs.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Node.js</a> v18 or higher</li>\n<li><a href=\"https://pnpm.io/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">pnpm</a> (recommended) or npm</li>\n</ul>\n<h3 id=\"readme-quick-start\">Quick Start</h3>\n<pre><code class=\"language-bash\"># Clone the repository\ngit clone https://github.com/yourusername/calmreader.git\ncd calmreader\n\n# Install dependencies\npnpm install\n\n# Start the development server\npnpm dev\n</code></pre>\n<p>Open <a href=\"http://localhost:5173/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">http://localhost:5173</a> and paste any text to begin.</p>\n<h3 id=\"readme-build-for-production\">Build for Production</h3>\n<pre><code class=\"language-bash\">pnpm build\npnpm preview\n</code></pre>\n<p>The production build outputs to <code>dist/</code> and is deployable to any static host (Vercel, Netlify, Cloudflare Pages).</p>\n<hr />"
+          },
+          {
+            "id": "readme-local-development",
+            "title": "Local Development",
+            "kind": "other",
+            "html": "<h2 id=\"readme-local-development\">Local Development</h2>\n<h3 id=\"readme-environment\">Environment</h3>\n<p>CalmReader has no backend and requires no environment variables for local development. Everything runs in the browser.</p>\n<pre><code class=\"language-bash\"># Development server with hot module replacement\npnpm dev\n\n# Type checking (if using TypeScript migration branch)\npnpm typecheck\n\n# Lint\npnpm lint\n\n# Run all checks before committing\npnpm check\n</code></pre>\n<h3 id=\"readme-storage\">Storage</h3>\n<p>CalmReader uses two storage mechanisms:</p>\n<table>\n<thead>\n<tr>\n<th>Scope</th>\n<th>Mechanism</th>\n<th>Purpose</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Session insights</td>\n<td><code>useState</code></td>\n<td>Current reading session only</td>\n</tr>\n<tr>\n<td>Reflection archive</td>\n<td><code>localStorage</code></td>\n<td>Persists across sessions, searched globally</td>\n</tr>\n</tbody></table>\n<p>The storage layer is abstracted behind a simple adapter interface, designed for future migration to <code>IndexedDB</code> (larger archives) or native SQLite (desktop/mobile). See <a href=\"#readme-project-structure\"><code>packages/core/src/storage/</code></a> for details.</p>\n<h3 id=\"readme-url-import\">URL Import</h3>\n<p>The URL import feature proxies requests through <a href=\"https://r.jina.ai/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Jina Reader</a> (<code>https://r.jina.ai/{url}</code>). No API key is required. This makes no requests unless you explicitly use the Link tab — and it is the only network call CalmReader ever makes after the initial page load.</p>\n<hr />"
+          },
+          {
+            "id": "readme-project-structure",
+            "title": "Project Structure",
+            "kind": "other",
+            "html": "<h2 id=\"readme-project-structure\">Project Structure</h2>\n<pre><code>calmreader/\n├── src/\n│   ├── CalmReader.jsx          # Root component — all reading UI\n│   ├── main.jsx                # React entry point\n│   ├── storage/\n│   │   ├── adapter.ts          # StorageAdapter interface\n│   │   ├── idb.ts              # IndexedDB implementation\n│   │   └── index.ts            # Platform detection, exports adapter\n│   ├── lib/\n│   │   ├── parser.js           # parseImportedText, buildSegments\n│   │   ├── prompts.js          # SOCRATIC_BANK, getPromptForParagraph\n│   │   └── terms.js            # TERM_DICTIONARY (X-Ray definitions)\n│   └── assets/\n│       └── fonts/              # Bundled Literata + Atkinson Hyperlegible\n│\n├── public/\n│   ├── manifest.json           # PWA manifest\n│   └── sw.js                   # Service worker (offline support)\n│\n├── docs/\n│   └── screenshots/            # README images\n│\n├── index.html\n├── vite.config.js\n├── package.json\n└── README.md\n</code></pre>\n<h3 id=\"readme-key-design-decisions\">Key Design Decisions</h3>\n<p><strong>Single-file component architecture.</strong> <code>CalmReader.jsx</code> is intentionally large. This is not technical debt — it is a deliberate reflection of the product's philosophy. One text. One session. One file. Splitting it into twenty micro-components would add navigation overhead with no user benefit.</p>\n<p><strong>No state management library.</strong> CalmReader uses only <code>useState</code>, <code>useEffect</code>, <code>useMemo</code>, and <code>useRef</code>. The state surface is small enough that Redux or Zustand would be ceremony, not architecture.</p>\n<p><strong>No UI component library.</strong> Every visual element is hand-crafted with inline styles. This keeps the design system tight, makes the palette explicit, and means there are no Tailwind or MUI overrides to fight against.</p>\n<hr />"
+          },
+          {
+            "id": "readme-roadmap",
+            "title": "Roadmap",
+            "kind": "meta",
+            "html": "<h2 id=\"readme-roadmap\">Roadmap</h2>\n<p>CalmReader is being developed with the principles of the deployment strategy already in mind. Each platform phase shares the same core — no parallel codebases.</p>\n<h3 id=\"readme-now--v10\">Now — v1.0</h3>\n<ul>\n<li><input type=\"checkbox\" disabled checked /> Paste, file upload, URL import</li>\n<li><input type=\"checkbox\" disabled checked /> Flow Focus (Deep Focus mode)</li>\n<li><input type=\"checkbox\" disabled checked /> Socratic Margin with user-written insights</li>\n<li><input type=\"checkbox\" disabled checked /> X-Ray Clarification</li>\n<li><input type=\"checkbox\" disabled checked /> Wisdom Ledger with search</li>\n<li><input type=\"checkbox\" disabled checked /> Reflection Archive (localStorage-backed)</li>\n<li><input type=\"checkbox\" disabled checked /> Active recall Pause Points</li>\n<li><input type=\"checkbox\" disabled checked /> E-ink-inspired typography system</li>\n<li><input type=\"checkbox\" disabled checked /> PWA manifest</li>\n</ul>\n<h3 id=\"readme-next--v11\">Next — v1.1</h3>\n<ul>\n<li><input type=\"checkbox\" disabled /> Full offline support via service worker</li>\n<li><input type=\"checkbox\" disabled /> IndexedDB migration for larger archives</li>\n<li><input type=\"checkbox\" disabled /> Export archive as Markdown or JSON</li>\n<li><input type=\"checkbox\" disabled /> Custom term definitions (bring your own X-Ray glossary)</li>\n<li><input type=\"checkbox\" disabled /> Dark mode (ink-on-black, not blue-dark)</li>\n</ul>\n<h3 id=\"readme-later--v20\">Later — v2.0</h3>\n<ul>\n<li><input type=\"checkbox\" disabled /> Chrome / Edge extension with one-click \"Read in CalmReader\"</li>\n<li><input type=\"checkbox\" disabled /> Tauri desktop app (Windows, Mac, Linux) — ~8MB, launches in under 1s</li>\n<li><input type=\"checkbox\" disabled /> Android app via Capacitor</li>\n<li><input type=\"checkbox\" disabled /> iOS app via Capacitor</li>\n<li><input type=\"checkbox\" disabled /> Cross-device sync (optional, end-to-end encrypted, self-hostable)</li>\n</ul>\n<h3 id=\"readme-someday--v30\">Someday — v3.0</h3>\n<ul>\n<li><input type=\"checkbox\" disabled /> Expandable X-Ray glossary (domain-specific dictionaries)</li>\n<li><input type=\"checkbox\" disabled /> Spaced repetition surfacing from Reflection Archive</li>\n<li><input type=\"checkbox\" disabled /> Reading session statistics (time, recall score) — opt-in, local only</li>\n<li><input type=\"checkbox\" disabled /> Collaborative margin notes (book clubs)</li>\n</ul>\n<hr />"
+          },
+          {
+            "id": "readme-contributing",
+            "title": "Contributing",
+            "kind": "meta",
+            "html": "<h2 id=\"readme-contributing\">Contributing</h2>\n<p>Contributions are welcome. CalmReader is a small, focused project — please keep that spirit in mind when proposing changes.</p>\n<h3 id=\"readme-before-you-open-a-pr\">Before You Open a PR</h3>\n<ul>\n<li>Read the <a href=\"#readme-philosophy\">Philosophy</a> section. Features that add friction, gamification, or distraction will not be merged — even if they're well-implemented.</li>\n<li>Open an issue first for anything beyond a small bug fix. Discuss the shape of the change before writing code.</li>\n<li>Prefer editing existing files over adding new ones. Prefer simpler over more abstract.</li>\n</ul>\n<h3 id=\"readme-development-workflow\">Development Workflow</h3>\n<pre><code class=\"language-bash\"># Fork the repository and clone your fork\ngit clone https://github.com/yourusername/calmreader.git\n\n# Create a feature branch\ngit checkout -b feature/your-feature-name\n\n# Make your changes, then run checks\npnpm check\n\n# Commit with a clear message\ngit commit -m \"feat: add custom glossary support for X-Ray terms\"\n\n# Push and open a pull request\ngit push origin feature/your-feature-name\n</code></pre>\n<h3 id=\"readme-what-we-welcome\">What We Welcome</h3>\n<ul>\n<li>Bug fixes</li>\n<li>Accessibility improvements</li>\n<li>New X-Ray term definitions (edit <code>src/lib/terms.js</code>)</li>\n<li>New Socratic prompts (edit <code>src/lib/prompts.js</code>)</li>\n<li>Performance improvements</li>\n<li>Documentation improvements</li>\n<li>Platform-specific shell work (extension, desktop, mobile)</li>\n</ul>\n<h3 id=\"readme-what-belongs-in-a-fork\">What Belongs in a Fork</h3>\n<ul>\n<li>Sync to a cloud service (unless privacy-preserving and opt-in)</li>\n<li>Social features (sharing, public profiles)</li>\n<li>AI-generated summaries or insights</li>\n<li>Gamification of any kind</li>\n</ul>\n<hr />"
+          },
+          {
+            "id": "readme-acknowledgements",
+            "title": "Acknowledgements",
+            "kind": "meta",
+            "html": "<h2 id=\"readme-acknowledgements\">Acknowledgements</h2>\n<p>CalmReader draws on ideas from people who thought seriously about attention, typography, and the design of quiet tools:</p>\n<ul>\n<li><strong>Mark Weiser &amp; John Seely Brown</strong> — <a href=\"https://calmtech.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Calm Technology</a> (1995)</li>\n<li><strong>The Braille Institute</strong> — <a href=\"https://brailleinstitute.org/freefont\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Atkinson Hyperlegible</a> typeface</li>\n<li><strong>Google Fonts / Type Together</strong> — <a href=\"https://fonts.google.com/specimen/Literata\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Literata</a> typeface</li>\n<li><strong>Amber Thomas</strong> and the Readwise team — for proving that serious reading tools have an audience</li>\n</ul>\n<hr />"
+          },
+          {
+            "id": "readme-license",
+            "title": "License",
+            "kind": "license",
+            "html": "<h2 id=\"readme-license\">License</h2>\n<p>MIT License — see <a href=\"https://github.com/Soham-o/CalmReader/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">LICENSE</a> for details.</p>\n<p>You are free to use, modify, and distribute CalmReader. If you build something with it, the only thing we'd ask is that you keep the spirit of the project intact: no dark patterns, no engagement optimization, no noise.</p>\n<hr />\n<div align=\"center\">\n\n<p><em>\"A page that disappears is the highest compliment a reading tool can receive.\"</em></p>\n<p><strong><a href=\"#readme-\">Try CalmReader →</a></strong></p>\n</div>"
+          }
+        ],
+        "highlights": {
+          "overview": "Most reading tools are built to keep you reading more. CalmReader is built to help you understand better — one passage at a time, without notifications, streaks, or noise.",
+          "problem": "Most reading software optimizes for one metric: time on screen. The result is an environment filled with progress bars, streaks, recommendation feeds, and pop-up encouragement — tools designed to retain your attention, not support your comprehension.",
+          "features": []
+        },
+        "excerpt": "Most reading tools are built to keep you reading more. CalmReader is built to help you understand better — one passage at a time, without notifications, streaks, or noise.",
+        "truncated": false,
+        "demoLinks": [],
+        "summary": "Most reading tools are built to keep you reading more. CalmReader is built to help you understand better — one passage at a time, without notifications, streaks, or noise.",
+        "summaryFrom": "overview",
+        "tagline": "Read deeply. Think clearly. Remember what matters.",
+        "images": [
+          "https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/import.png",
+          "https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/reading.png",
+          "https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/socratic.png",
+          "https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/ledger.png",
+          "https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/archive.png",
+          "https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/mobile.png"
+        ]
+      },
+      "nameHistory": []
+    },
+    {
+      "id": 1222658746,
+      "slug": "voteros",
+      "name": "voteros",
+      "displayName": "Voteros",
+      "fullName": "Soham-o/voteros",
+      "owner": "Soham-o",
+      "url": "https://github.com/Soham-o/voteros",
+      "description": "",
+      "summary": "An interactive civic-information project focused on explaining electoral processes and helping users explore election-related information.",
+      "summaryText": "An interactive civic-information project focused on explaining electoral processes and helping users explore election-related information.",
+      "summarySource": "override",
+      "category": "",
+      "featured": false,
+      "curated": false,
+      "autonomous": false,
+      "order": null,
+      "topics": [],
+      "language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 23989,
+          "pct": 98.7
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 184,
+          "pct": 0.8
+        },
+        {
+          "name": "CSS",
+          "bytes": 135,
+          "pct": 0.6
+        }
+      ],
+      "tech": [
+        {
+          "name": "Python",
+          "source": "language"
+        },
+        {
+          "name": "Streamlit",
+          "source": "manifest"
+        },
+        {
+          "name": "Matplotlib",
+          "source": "manifest"
+        },
+        {
+          "name": "NumPy",
+          "source": "manifest"
+        },
+        {
+          "name": "Gemini API",
+          "source": "manifest"
+        },
+        {
+          "name": "Docker",
+          "source": "file"
+        }
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 1,
+      "hasIssues": true,
+      "archived": false,
+      "isTemplate": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "createdAt": "2026-04-27T15:23:40Z",
+      "updatedAt": "2026-04-27T15:37:50Z",
+      "pushedAt": "2026-12-23T04:40:42Z",
+      "homepage": "",
+      "demo": null,
+      "image": {
+        "url": "https://via.placeholder.com/1200x300/0E1117/00FFFF?text=VoterOS:+The+Civic+Journey+Engine",
+        "source": "readme"
+      },
+      "releases": [],
+      "latestRelease": null,
+      "readmeStatus": "ok",
+      "readme": {
+        "path": "README.md",
+        "htmlUrl": "https://github.com/Soham-o/voteros/blob/main/README.md",
+        "overviewHtml": "<div align=\"center\">\n  \n  <img src=\"https://via.placeholder.com/1200x300/0E1117/00FFFF?text=VoterOS:+The+Civic+Journey+Engine\" alt=\"VoterOS Banner\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n\n  <h1>🗳️ VoterOS</h1>\n  <p><b>The Civic Journey Engine</b></p>\n  <p><em>\"Elections are not failing due to a lack of systems, but due to a lack of clarity.\"</em></p>\n\n<p>  <a href=\"https://ai.google.dev/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&amp;logo=google&amp;logoColor=white\" alt=\"Google Gemini\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a>\n  <a href=\"https://cloud.google.com/run\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/Google_Cloud_Run-4285F4?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=white\" alt=\"Google Cloud Run\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a>\n  <a href=\"https://streamlit.io/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white\" alt=\"Streamlit\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a>\n  <a href=\"https://python.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/Python_3.9+-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white\" alt=\"Python\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a></p>\n  <br />\n\n<p>  <strong><a href=\"#readme-\">Live Demo on Cloud Run</a> • <a href=\"#readme-\">Watch the Pitch Video</a> • <a href=\"#readme-\">Read the Docs</a></strong></p>\n</div>\n\n<hr />",
+        "sections": [
+          {
+            "id": "readme--the-vision",
+            "title": "🎯 The Vision",
+            "kind": "about",
+            "html": "<h2 id=\"readme--the-vision\">🎯 The Vision</h2>\n<p><strong>VoterOS</strong> is an interactive, AI-powered system designed to demystify the electoral process. It shifts civic engagement from reactive searching to <strong>proactive orchestration</strong>. By combining a predictive rules engine with <strong>Google Gemini’s</strong> natural language reasoning, VoterOS provides every citizen with a personalized, visual, and highly actionable voting roadmap.</p>\n<blockquote>\n<p><strong>Hackathon Alignment:</strong> We built an assistant that doesn't just answer questions, but helps users <em>understand</em> the election process, timelines, and steps through an interactive, visual, and easy-to-follow dashboard.</p>\n</blockquote>\n<hr />"
+          },
+          {
+            "id": "readme--why-voteros-is-not-a-chatbot",
+            "title": "🛑 Why VoterOS is NOT a Chatbot",
+            "kind": "problem",
+            "html": "<h2 id=\"readme--why-voteros-is-not-a-chatbot\">🛑 Why VoterOS is NOT a Chatbot</h2>\n<p>Standard AI chatbots fail in civic tech because they rely on the user to know what to ask. VoterOS flips the script:</p>\n<table>\n<thead>\n<tr>\n<th align=\"left\">Feature</th>\n<th align=\"left\">Standard Chatbot</th>\n<th align=\"left\">VoterOS 🚀</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"left\"><strong>Interaction Flow</strong></td>\n<td align=\"left\">Waits for the user to ask the right question</td>\n<td align=\"left\"><strong>Proactively guides</strong> the user to ensure critical steps aren't missed</td>\n</tr>\n<tr>\n<td align=\"left\"><strong>Data Delivery</strong></td>\n<td align=\"left\">Pastes links to heavy FAQ PDFs</td>\n<td align=\"left\">Distills rules into <strong>decision support</strong> (e.g., \"Submit Form 8\")</td>\n</tr>\n<tr>\n<td align=\"left\"><strong>Learning Style</strong></td>\n<td align=\"left\">Relies on walls of text</td>\n<td align=\"left\">Uses <strong>visual learning</strong> (progress bars, traffic curves, checklists)</td>\n</tr>\n</tbody></table>\n<hr />"
+          },
+          {
+            "id": "readme--core-features",
+            "title": "✨ Core Features",
+            "kind": "features",
+            "html": "<h2 id=\"readme--core-features\">✨ Core Features</h2>\n<h3 id=\"readme--1-the-scenario-simulator-what-if\">🧪 1. The Scenario Simulator (\"What if...?\")</h3>\n<p>The standout feature. Users can test edge cases in a safe, visual environment:</p>\n<ul>\n<li>📉 <strong>\"What if I miss the registration deadline?\"</strong> → Explains immediate disqualification.</li>\n<li>⏰ <strong>\"What if I go at 10 AM?\"</strong> → Triggers peak-hour congestion warnings &amp; suggests alternatives.</li>\n<li>🪪 <strong>\"What if I lost my EPIC card?\"</strong> → Highlights alternative verification paths without resetting progress.</li>\n</ul>\n<h3 id=\"readme--2-hybrid-ai-copilot-gemini-powered\">🧠 2. Hybrid AI Copilot (Gemini-Powered)</h3>\n<p>A conversational interface that feels human but acts systematically. It parses user intent, cross-references it with electoral rules, and guides the user forward.</p>\n<h3 id=\"readme--3-dynamic-voting-timeline\">🚇 3. Dynamic Voting Timeline</h3>\n<p>A visual flowchart (Subway Map) that maps the user's journey. It highlights the current step and visually branches when alternative paths (like Form 8 for relocation) are required.</p>\n<h3 id=\"readme--4-voter-readiness--confidence-engine\">📊 4. Voter Readiness &amp; Confidence Engine</h3>\n<p>A real-time progress metric (0-100%). The system explicitly flags missing requirements (e.g., <em>Address Verification Pending</em>) and provides the immediate next action.</p>\n<h3 id=\"readme--5-smart-form-recommender--id-builder\">📑 5. Smart Form Recommender &amp; ID Builder</h3>\n<p>Dynamically advises users on the exact documentation needed. Automatically detects if a user requires <strong>Form 6</strong> (New Voter), <strong>Form 8</strong> (Relocation), or <strong>Form 6A</strong> (Overseas Indian).</p>\n<h3 id=\"readme--6-crowd-prediction-engine\">📈 6. Crowd Prediction Engine</h3>\n<p>A predictive bimodal curve highlighting anticipated peak wait times at the polling booth, recommending personalized \"Green Zone\" voting windows.</p>\n<hr />"
+          },
+          {
+            "id": "readme--system-architecture",
+            "title": "🏗️ System Architecture",
+            "kind": "architecture",
+            "html": "<h2 id=\"readme--system-architecture\">🏗️ System Architecture</h2>\n<p>VoterOS utilizes a <strong>Hybrid Intelligence Architecture</strong> to guarantee enterprise-grade stability during critical civic events.</p>\n<pre><code class=\"language-mermaid\">graph TD;\n    A[User Input] --&gt; B[Streamlit UI];\n    B --&gt; C{Hybrid Engine};\n    C --&gt;|State &amp; Routing| D[Rule-Based Python Engine];\n    C --&gt;|Natural Conversation| E[Google Gemini Pro API];\n    D --&gt; F[Visual Dashboard Update];\n    E --&gt; G[Chat Copilot Update];\n</code></pre>\n<p>Rule-Based Decision Engine (llm_logic.py): Acts as the \"Safety Net.\" It strictly governs state updates (Progress, Milestones, Forms) to ensure the UI never hallucinates or crashes due to LLM unpredictability.</p>\n<p>Google Vertex AI / Gemini Integration: Acts as the \"Voice.\" It ingests the structured system context and generates natural, empathetic, and highly clear user-facing responses.</p>\n<p>Streamlit Frontend: A highly modular, responsive dashboard utilizing custom HTML/CSS for premium visual components.</p>\n<p>🔍 Sample Use Cases\n📍 The Relocation Scenario</p>\n<p>User: \"I just moved to a new city.\"</p>\n<p>VoterOS: Detects the constituency mismatch. Halts the standard timeline. Triggers an \"Alternate Path Activated\" alert. Instructs the user to submit Form 8 before attempting to vote.</p>\n<p>🪪 The Missing Document Scenario</p>\n<p>User: \"I don't have my Voter ID.\"</p>\n<p>VoterOS: Blocks the Readiness Score from reaching 100%. Generates a visual warning and lists approved alternative IDs (Aadhaar, Passport, PAN) required for the Presiding Officer.</p>\n<p>🛠️ Quick Start (Run Locally)\nPrerequisites: Python 3.9+ and a Google Gemini API Key.</p>\n<ol>\n<li>Clone the repository:</li>\n</ol>\n<p>Bash\ngit clone <a href=\"https://github.com/yourusername/voter_os_project.git\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://github.com/yourusername/voter_os_project.git</a>\ncd voter_os_project\n2. Install dependencies:</p>\n<p>Bash\npip install -r requirements.txt\n3. Configure API Keys:\nCreate a .streamlit/secrets.toml file in the root directory and add your Gemini key:</p>\n<p>Ini, TOML\nGEMINI_API_KEY = \"your_actual_api_key_here\"\n4. Run the application:</p>\n<p>Bash\nstreamlit run main.py\n☁️ Deployment\nVoterOS is containerized and deployed via Google Cloud Run for high availability and scalable performance during high-traffic election cycles.</p>\n<p><a href=\"https://voteros-app-805910938723.asia-south1.run.app/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">(See Dockerfile for containerization specifics).</a></p>"
+          }
+        ],
+        "highlights": {
+          "overview": "VoterOS is an interactive, AI-powered system designed to demystify the electoral process. It shifts civic engagement from reactive searching to proactive orchestration.",
+          "problem": "Standard AI chatbots fail in civic tech because they rely on the user to know what to ask. VoterOS flips the script:",
+          "features": [
+            "📉 \"What if I miss the registration deadline?\" → Explains immediate disqualification.",
+            "⏰ \"What if I go at 10 AM?\" → Triggers peak-hour congestion warnings & suggests alternatives.",
+            "🪪 \"What if I lost my EPIC card?\" → Highlights alternative verification paths without resetting progress."
+          ]
+        },
+        "excerpt": "VoterOS is an interactive, AI-powered system designed to demystify the electoral process. It shifts civic engagement from reactive searching to proactive orchestration.",
+        "truncated": false,
+        "demoLinks": [],
+        "summary": "VoterOS is an interactive, AI-powered system designed to demystify the electoral process. It shifts civic engagement from reactive searching to proactive orchestration.",
+        "summaryFrom": "🎯 The Vision",
+        "tagline": "The Civic Journey Engine",
+        "images": [
+          "https://via.placeholder.com/1200x300/0E1117/00FFFF?text=VoterOS:+The+Civic+Journey+Engine"
+        ]
+      },
+      "nameHistory": []
+    },
+    {
+      "id": 1147679907,
+      "slug": "mlmini-projects",
+      "name": "MLmini_Projects",
+      "displayName": "MLmini Projects",
+      "fullName": "Soham-o/MLmini_Projects",
+      "owner": "Soham-o",
+      "url": "https://github.com/Soham-o/MLmini_Projects",
+      "description": "",
+      "summary": "A collection of introductory machine-learning notebooks, including a California housing-price prediction exercise. See the README for the current project list.",
+      "summaryText": "A collection of introductory machine-learning notebooks, including a California housing-price prediction exercise. See the README for the current project list.",
+      "summarySource": "override",
+      "category": "",
+      "featured": false,
+      "curated": false,
+      "autonomous": false,
+      "order": null,
+      "topics": [],
+      "language": "Jupyter Notebook",
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "bytes": 13398,
+          "pct": 100
+        }
+      ],
+      "tech": [
+        {
+          "name": "Jupyter Notebook",
+          "source": "language"
+        }
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 1,
+      "hasIssues": true,
+      "archived": false,
+      "isTemplate": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "createdAt": "2026-02-02T04:35:16Z",
+      "updatedAt": "2026-02-02T04:55:29Z",
+      "pushedAt": "2026-12-23T04:40:38Z",
+      "homepage": "",
+      "demo": null,
+      "image": {
+        "url": "https://opengraph.githubassets.com/068a18504938eb0e/Soham-o/MLmini_Projects",
+        "source": "social"
+      },
+      "releases": [],
+      "latestRelease": null,
+      "readmeStatus": "ok",
+      "readme": {
+        "path": "README.md",
+        "htmlUrl": "https://github.com/Soham-o/MLmini_Projects/blob/main/README.md",
+        "overviewHtml": "<p>🏠 Project 1: California Housing Price Predictor (hpd.ipynb)\nA linear regression model designed to predict the median house value based on various geographical and demographic features. This project demonstrates how to handle mixed data types (numerical and categorical) within a single processing pipeline.</p>\n<p>🛠️ Key Technical Features\nData Handling: Implements a HousingModel class structure for modularity.</p>\n<p>Advanced Preprocessing: Uses ColumnTransformer to apply different transformations to specific subsets of features:</p>\n<p>Numerical Data: Median imputation for missing values followed by Standard Scaling.</p>\n<p>Categorical Data: One-Hot Encoding (with handle_unknown='ignore') for the ocean_proximity feature.</p>\n<p>Model: Linear Regression.</p>\n<p>📊 Performance\nThe model was evaluated on a 20% test split: | Metric | Value | | :--- | :--- | | RMSE | ~$70,059 | | R² Score | 0.6254 |</p>\n<p>📧 Project 2: Spam Mail Classifier (smd.ipynb)\nA Natural Language Processing (NLP) classifier capable of distinguishing between \"Spam\" and \"Ham\" (legitimate) emails. This project moves beyond simple structured data into text mining and probability-based classification.</p>\n<p>🛠️ Key Technical Features\nText Cleaning: Custom Regex implementation to remove non-alphabetic characters.</p>\n<p>NLP Pipeline:</p>\n<p>Tokenization &amp; Lowercasing.</p>\n<p>Stopword Removal: Utilizing NLTK's corpus to remove noise words.</p>\n<p>Stemming: Applied PorterStemmer to reduce words to their root form.</p>\n<p>Vectorization: transformed text data using TfidfVectorizer (Term Frequency-Inverse Document Frequency).</p>\n<p>Model: Multinomial Naive Bayes (MultinomialNB), chosen for its efficiency in high-dimensional text data.</p>\n<p>Stratification: Utilized stratified splitting to maintain class balance in the test set.</p>\n<p>📊 Performance\nThe model achieved high accuracy on the test dataset: | Metric | Value | | :--- | :--- | | Accuracy | 98.12% | | Precision (Class 0) | 1.00 | | Recall (Class 1) | 1.00 |</p>\n<p>💻 Installation &amp; Usage\nTo run these notebooks locally, ensure you have the required dependencies installed.</p>\n<ol>\n<li>Clone the Repository\nBash\ngit clone <a href=\"https://github.com/Soham-o/MLmini_Projects.git\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://github.com/yourusername/mini-ml-projects.git</a>\ncd MLmini_Projects</li>\n<li>Install Dependencies\nYou can install the necessary libraries using pip:</li>\n</ol>\n<p>Bash\npip install pandas numpy scikit-learn nltk matplotlib\n3. Run the Projects\nLaunch Jupyter Notebook to view and run the analysis:</p>\n<p>Bash\njupyter notebook\nOpen hpd.ipynb for the Housing Regression model.</p>\n<p>Open smd.ipynb for the Spam Classification model.</p>\n<p>📂 Repository Structure\nPlaintext\n├── hpd.ipynb        # Housing Price Prediction (Source Code)\n├── smd.ipynb        # Spam Mail Detection (Source Code)\n├── house.csv        # Dataset for Housing Project (Required)\n├── es_data.csv      # Dataset for Spam Project (Required)\n└── README.md        # Project Documentation\n🚀 Future Improvements\nHousing Model: Experiment with RandomForestRegressor or XGBoost to capture non-linear relationships and improve the R² score.</p>\n<p>Spam Model: Implement Deep Learning techniques (LSTM or BERT) to improve context understanding for edge cases where Naive Bayes might fail.</p>\n<p>Deployment: Wrap the models in a Flask/FastAPI backend for real-time inference.</p>",
+        "sections": [],
+        "highlights": {
+          "overview": "🏠 Project 1: California Housing Price Predictor (hpd.ipynb) A linear regression model designed to predict the median house value based on various geographical and demographic features.",
+          "problem": "",
+          "features": []
+        },
+        "excerpt": "🏠 Project 1: California Housing Price Predictor (hpd.ipynb) A linear regression model designed to predict the median house value based on various geographical and demographic features.",
+        "truncated": false,
+        "demoLinks": [],
+        "summary": "🏠 Project 1: California Housing Price Predictor (hpd.ipynb) A linear regression model designed to predict the median house value based on various geographical and demographic features.",
+        "summaryFrom": "overview",
+        "tagline": "",
+        "images": []
+      },
+      "nameHistory": []
+    },
+    {
+      "id": 1157662701,
+      "slug": "fake-news-detection",
+      "name": "Fake-News-Detection-",
+      "displayName": "Fake-News-Detection",
+      "fullName": "Soham-o/Fake-News-Detection-",
+      "owner": "Soham-o",
+      "url": "https://github.com/Soham-o/Fake-News-Detection-",
+      "description": "",
+      "summary": "A scikit-learn notebook that uses TF-IDF text features and Logistic Regression for fake-news classification.",
+      "summaryText": "A scikit-learn notebook that uses TF-IDF text features and Logistic Regression for fake-news classification.",
+      "summarySource": "override",
+      "category": "",
+      "featured": false,
+      "curated": false,
+      "autonomous": false,
+      "order": null,
+      "topics": [],
+      "language": "Jupyter Notebook",
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "bytes": 86623,
+          "pct": 100
+        }
+      ],
+      "tech": [
+        {
+          "name": "Jupyter Notebook",
+          "source": "language"
+        }
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 1,
+      "hasIssues": true,
+      "archived": false,
+      "isTemplate": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "createdAt": "2026-02-14T05:18:58Z",
+      "updatedAt": "2026-02-14T05:33:54Z",
+      "pushedAt": "2026-12-23T04:40:35Z",
+      "homepage": "",
+      "demo": null,
+      "image": {
+        "url": "https://opengraph.githubassets.com/46f23c812c4727db/Soham-o/Fake-News-Detection-",
+        "source": "social"
+      },
+      "releases": [],
+      "latestRelease": null,
+      "readmeStatus": "ok",
+      "readme": {
+        "path": "README.md",
+        "htmlUrl": "https://github.com/Soham-o/Fake-News-Detection-/blob/main/README.md",
+        "overviewHtml": "<p>A lightweight Machine Learning project to detect fake news articles using Scikit-Learn. This system uses <strong>TF-IDF (Term Frequency-Inverse Document Frequency)</strong> for feature extraction and <strong>Logistic Regression</strong> for classification, offering high accuracy with minimal computational cost.</p>",
+        "sections": [
+          {
+            "id": "readme--project-overview",
+            "title": "🚀 Project Overview",
+            "kind": "about",
+            "html": "<h2 id=\"readme--project-overview\">🚀 Project Overview</h2>\n<p>Misinformation is a growing problem in the digital age. This project builds a binary classifier to distinguish between:</p>\n<ul>\n<li><strong>Real News:</strong> Verified articles from legitimate sources.</li>\n<li><strong>Fake News:</strong> Fabricated stories intended to deceive.</li>\n</ul>"
+          },
+          {
+            "id": "readme--tech-stack",
+            "title": "🛠️ Tech Stack",
+            "kind": "stack",
+            "html": "<h2 id=\"readme--tech-stack\">🛠️ Tech Stack</h2>\n<ul>\n<li><strong>Python 3.x</strong></li>\n<li><strong>Pandas &amp; NumPy:</strong> For efficient data manipulation.</li>\n<li><strong>Scikit-Learn:</strong><ul>\n<li><code>TfidfVectorizer</code>: Converts text into numerical vectors based on word importance.</li>\n<li><code>LogisticRegression</code>: A robust linear model for binary classification.</li>\n<li><code>Pipeline</code>: Streamlines the training process.</li>\n</ul>\n</li>\n</ul>"
+          },
+          {
+            "id": "readme--dataset-structure",
+            "title": "📂 Dataset Structure",
+            "kind": "other",
+            "html": "<h2 id=\"readme--dataset-structure\">📂 Dataset Structure</h2>\n<p>The project expects two CSV files in the root directory:\n<a href=\"https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset</a></p>\n<p><em>Note: The dataset is typically sourced from the ISOT Fake News Dataset or Kaggle.</em></p>"
+          },
+          {
+            "id": "readme--installation",
+            "title": "⚙️ Installation",
+            "kind": "setup",
+            "html": "<h2 id=\"readme--installation\">⚙️ Installation</h2>\n<ol>\n<li><p><strong>Clone the repository</strong></p>\n<pre><code class=\"language-bash\">[git clone [https://github.com/Soham-o/fake-news-detection.git](https://github.com/Soham-o/fake-news-detection.git)\ncd fake-news-detection](https://github.com/Soham-o/Fake-News-Detection-.git)\n</code></pre>\n</li>\n<li><p><strong>Install Dependencies</strong>\nYou can install the required libraries using pip:</p>\n<pre><code class=\"language-bash\">pip install pandas numpy scikit-learn\n</code></pre>\n</li>\n</ol>"
+          },
+          {
+            "id": "readme--how-it-works",
+            "title": "🧠 How It Works",
+            "kind": "architecture",
+            "html": "<h2 id=\"readme--how-it-works\">🧠 How It Works</h2>\n<p>The code follows a clean 4-step pipeline:</p>\n<ol>\n<li><strong>Data Loading &amp; Cleaning:</strong><ul>\n<li>Loads the raw CSV files.</li>\n<li>Assigns labels (1 for True, 0 for Fake).</li>\n<li>Combines, shuffles, and removes duplicate entries to prevent data leakage.</li>\n</ul>\n</li>\n<li><strong>Preprocessing (TF-IDF):</strong><ul>\n<li>Converts raw text into a matrix of TF-IDF features.</li>\n<li>This statistically measures how important a word is to a document in the corpus.</li>\n</ul>\n</li>\n<li><strong>Model Training:</strong><ul>\n<li>The processed vectors are fed into a <strong>Logistic Regression</strong> classifier.</li>\n</ul>\n</li>\n<li><strong>Evaluation:</strong><ul>\n<li>Outputs the accuracy score and a detailed classification report (Precision, Recall, F1-Score).</li>\n</ul>\n</li>\n</ol>"
+          },
+          {
+            "id": "readme--usage",
+            "title": "🏃‍♂️ Usage",
+            "kind": "usage",
+            "html": "<h2 id=\"readme--usage\">🏃‍♂️ Usage</h2>\n<p>To run the project, simply execute the python script:</p>\n<pre><code class=\"language-bash\">python main.ipynb\n</code></pre>"
+          }
+        ],
+        "highlights": {
+          "overview": "A lightweight Machine Learning project to detect fake news articles using Scikit-Learn. This system uses TF-IDF (Term Frequency-Inverse Document Frequency) for feature extraction and Logistic Regression for classification, offering high accuracy with minimal computational cost.",
+          "problem": "",
+          "features": []
+        },
+        "excerpt": "A lightweight Machine Learning project to detect fake news articles using Scikit-Learn. This system uses TF-IDF (Term Frequency-Inverse Document Frequency) for feature extraction and Logistic Regression for…",
+        "truncated": false,
+        "demoLinks": [],
+        "summary": "A lightweight Machine Learning project to detect fake news articles using Scikit-Learn. This system uses TF-IDF (Term Frequency-Inverse Document Frequency) for feature extraction and Logistic Regression for classification, offering high accuracy with minimal computational cost.",
+        "summaryFrom": "overview",
+        "tagline": "",
+        "images": []
+      },
+      "nameHistory": []
+    },
+    {
+      "id": 1026537848,
+      "slug": "movie-recommender-system",
+      "name": "Movie_Recommender_System",
+      "displayName": "Movie Recommender System",
+      "fullName": "Soham-o/Movie_Recommender_System",
+      "owner": "Soham-o",
+      "url": "https://github.com/Soham-o/Movie_Recommender_System",
+      "description": "A movie recommendation system built using Python and Streamlit library.",
+      "summary": "A content-based movie recommender using bag-of-words features and cosine similarity, with a Streamlit interface and the TMDB 5000 dataset.",
+      "summaryText": "A content-based movie recommender using bag-of-words features and cosine similarity, with a Streamlit interface and the TMDB 5000 dataset.",
+      "summarySource": "override",
+      "category": "ML · Recommender System",
+      "featured": false,
+      "curated": false,
+      "autonomous": false,
+      "order": null,
+      "topics": [],
+      "language": "Jupyter Notebook",
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "bytes": 930646,
+          "pct": 99.8
+        },
+        {
+          "name": "Python",
+          "bytes": 1924,
+          "pct": 0.2
+        }
+      ],
+      "tech": [
+        {
+          "name": "Jupyter Notebook",
+          "source": "language"
+        }
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 1,
+      "hasIssues": true,
+      "archived": false,
+      "isTemplate": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "createdAt": "2025-07-26T05:00:34Z",
+      "updatedAt": "2026-02-15T05:16:34Z",
+      "pushedAt": "2026-12-23T04:40:31Z",
+      "homepage": "",
+      "demo": null,
+      "image": {
+        "url": "Image-Doc/p4.png",
+        "source": "override"
+      },
+      "releases": [],
+      "latestRelease": null,
+      "readmeStatus": "ok",
+      "readme": {
+        "path": "README.md",
+        "htmlUrl": "https://github.com/Soham-o/Movie_Recommender_System/blob/main/README.md",
+        "overviewHtml": "<div align=\"center\">\n\n  <img src=\"https://cdn-icons-png.flaticon.com/512/2503/2503508.png\" alt=\"logo\" width=\"100\" height=\"auto\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <h1>Movie Recommendation Engine</h1>\n  \n  <p>\n    A Content-Based Machine Learning System that recommends movies similar to your favorites.\n  </p>\n  \n  \n<p>\n  <a href=\"https://www.python.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n    <img src=\"https://img.shields.io/badge/Python-3.8+-blue.svg?style=for-the-badge&amp;logo=python&amp;logoColor=white\" alt=\"Python\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </a>\n  <a href=\"https://streamlit.io/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n    <img src=\"https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white\" alt=\"Streamlit\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </a>\n  <a href=\"https://scikit-learn.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n    <img src=\"https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&amp;logo=scikit-learn&amp;logoColor=white\" alt=\"Scikit Learn\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </a>\n  <a href=\"https://pandas.pydata.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n    <img src=\"https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white\" alt=\"Pandas\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </a>\n</p>\n\n<h4>\n    <a href=\"#readme--system-architecture\">View Architecture</a>\n  <span> · </span>\n    <a href=\"#readme--installation\">Installation</a>\n  <span> · </span>\n    <a href=\"#readme--demo\">View Demo</a>\n</h4>\n\n</div>\n\n<br />\n\n<hr />",
+        "sections": [
+          {
+            "id": "readme--overview",
+            "title": "📍 Overview",
+            "kind": "about",
+            "html": "<h2 id=\"readme--overview\">📍 Overview</h2>\n<p>This project is a <strong>Content-Based Recommendation System</strong> built using Python and Streamlit. It solves the problem of \"choice paralysis\" by analyzing metadata from the <strong>TMDB 5000 Movie Dataset</strong> to suggest movies that share narrative, thematic, or production similarities with a user's selection.</p>\n<h4 id=\"readme-key-features\">Key Features</h4>\n<table>\n<thead>\n<tr>\n<th align=\"left\">🚀 Performance</th>\n<th align=\"left\">🎨 UX/UI</th>\n<th align=\"left\">🔧 Engineering</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"left\"><strong>Instant Results:</strong> <br />Generates 5 recommendations in milliseconds using pre-computed similarity matrices.</td>\n<td align=\"left\"><strong>Visual Posters:</strong> <br />Fetches high-res movie posters dynamically via the TMDB API.</td>\n<td align=\"left\"><strong>Vectorization:</strong> <br />Uses <code>CountVectorizer</code> to convert text data into numerical vectors.</td>\n</tr>\n<tr>\n<td align=\"left\"><strong>Smart Filtering:</strong> <br />Filters based on a combined logic of Cast, Crew, Keywords, and Genres.</td>\n<td align=\"left\"><strong>Responsive Design:</strong> <br />Clean, mobile-friendly interface powered by Streamlit.</td>\n<td align=\"left\"><strong>Cosine Similarity:</strong> <br />Computes the geometric distance between movie vectors to find matches.</td>\n</tr>\n</tbody></table>\n<hr />"
+          },
+          {
+            "id": "readme--how-it-works",
+            "title": "🧠 How It Works",
+            "kind": "architecture",
+            "html": "<h2 id=\"readme--how-it-works\">🧠 How It Works</h2>\n<p>The engine uses <strong>Cosine Similarity</strong> to measure the distance between movies in a multi-dimensional space.</p>\n<ol>\n<li><strong>Data Cleaning:</strong> We merge the <code>Credits</code> and <code>Movies</code> datasets.</li>\n<li><strong>Feature Engineering:</strong> We create a unified <code>tags</code> column by concatenating:<ul>\n<li>Movie Overview</li>\n<li>Genres</li>\n<li>Keywords</li>\n<li>Top 3 Cast Members</li>\n<li>Director</li>\n</ul>\n</li>\n<li><strong>Vectorization:</strong> We remove stop words and apply stemming, then convert the text tags into 5000-dimensional vectors.</li>\n<li><strong>Similarity Metric:</strong> We calculate the cosine of the angle between vectors. A smaller angle implies higher similarity.</li>\n</ol>\n<p>$$\\text{Cosine Similarity}(A, B) = \\frac{A \\cdot B}{|A| |B|}$$</p>\n<hr />"
+          },
+          {
+            "id": "readme--system-architecture",
+            "title": "📐 System Architecture",
+            "kind": "architecture",
+            "html": "<h2 id=\"readme--system-architecture\">📐 System Architecture</h2>\n<p>Below is the high-level data flow pipeline, from raw CSV ingestion to frontend display.</p>\n<pre><code class=\"language-mermaid\">flowchart LR\n    subgraph Data Processing\n    A[Raw CSVs] --&gt;|Pandas| B(Data Cleaning)\n    B --&gt;|Feature Extraction| C{Tags Creation}\n    end\n\n    subgraph Model Building\n    C --&gt;|CountVectorizer| D[Vector Space]\n    D --&gt;|Cosine Similarity| E[Similarity Matrix]\n    E --&gt;|Pickle Dump| F[(Model Files)]\n    end\n\n    subgraph Frontend\n    G[User Input] --&gt;|Select Movie| H[Streamlit App]\n    H --&gt;|Load .pkl| F\n    H --&gt;|API Call| I[TMDB API]\n    I --&gt;|Return Poster| H\n    H --&gt;|Display| J[Recommendations]\n    end\n</code></pre>\n<p>├── movies_recommendation_system.ipynb  # Jupyter notebook for data training</p>\n<p>├── movies_rs.py                        # Main Streamlit application</p>\n<p>├── tmdb_5000_credits.csv               # Dataset 1: Credits</p>\n<p>├── tmdb_5000_movies.csv                # Dataset 2: Movies metadata</p>\n<p>├── movies.pkl                          # Processed dataframe (generated)</p>\n<p>├── similarity.pkl                      # Similarity matrix (generated)</p>\n<p>├── requirements.txt                    # List of dependencies</p>\n<p>└── README.md                           # Project documentation</p>\n<p>Installation &amp; Setup\nFollow these steps to set up the project locally.</p>\n<ol>\n<li>Clone the Repository\nBash\ngit clone <a href=\"https://github.com/Soham-o/Movie_Recommender_System.git\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://github.com/Soham-o/Movie_Recommender_System.git</a>.</li>\n</ol>\n<p>cd movie-recommender</p>\n<ol start=\"2\">\n<li><p>Install Dependencies\nBash\npip install -r requirements.txt</p>\n</li>\n<li><p>Generate the Models\nNote: Due to file size limits, the model files are not included in the repo. You must generate them.</p>\n</li>\n</ol>\n<p>Open movies_recommendation_system.ipynb in Jupyter Notebook.</p>\n<p>Run all cells.</p>\n<p>This will generate movies.pkl and similarity.pkl in your directory.</p>\n<ol start=\"4\">\n<li>Run the App\nBash\nstreamlit run movies_rs.py</li>\n</ol>\n<div align=\"center\">\n<p>\nBuilt with ❤️ using Python and Streamlit\n</p>\n<p>\n<a href=\"https://www.themoviedb.org/documentation/api\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TMDB API</a> •\n<a href=\"https://streamlit.io/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Streamlit Docs</a>\n</p>\n</div>\n\n\n<h4 id=\"readme-how-to-use-this\">How to use this:</h4>\n<ol>\n<li><strong>Create a file</strong> named <code>README.md</code> in your project folder.</li>\n<li><strong>Paste</strong> the code block above into that file.</li>\n<li><strong>Customize:</strong><ul>\n<li>Replace <code>https://github.com/Soham-o/movie-recommender.git</code> with your actual repo URL.</li>\n<li>If you have screenshots of your app running, replace the <code>https://via.placeholder.com...</code> links with the actual paths to your images.</li>\n<li>Move your <code>.pkl</code> files to a <code>models/</code> folder if you want to match the structure in the readme, or update the text to match your current flat file structure.</li>\n</ul>\n</li>\n</ol>"
+          }
+        ],
+        "highlights": {
+          "overview": "A Content-Based Machine Learning System that recommends movies similar to your favorites.",
+          "problem": "",
+          "features": []
+        },
+        "excerpt": "A Content-Based Machine Learning System that recommends movies similar to your favorites.",
+        "truncated": false,
+        "demoLinks": [],
+        "summary": "A Content-Based Machine Learning System that recommends movies similar to your favorites.",
+        "summaryFrom": "overview",
+        "tagline": "",
+        "images": [
+          "https://cdn-icons-png.flaticon.com/512/2503/2503508.png"
+        ]
+      },
+      "nameHistory": []
+    },
+    {
+      "id": 1031344132,
+      "slug": "spotify-songs-genre-segmentation",
+      "name": "Spotify_Songs_Genre_Segmentation",
+      "displayName": "Spotify Songs Genre Segmentation",
+      "fullName": "Soham-o/Spotify_Songs_Genre_Segmentation",
+      "owner": "Soham-o",
+      "url": "https://github.com/Soham-o/Spotify_Songs_Genre_Segmentation",
+      "description": "The project blends music and data science, offering an engaging way to apply machine learning in a real-world context. It’s perfect for data enthusiasts who want to work with tangible and relatable data while also exploring how algorithms interpret patterns in music.  Using Python Pandas, NumPy, Matplotlib, Seaborn ,Scikit-learn in Jupyter Notebook",
+      "summary": "A data-science notebook that explores audio features of Spotify tracks and groups songs using machine-learning techniques.",
+      "summaryText": "A data-science notebook that explores audio features of Spotify tracks and groups songs using machine-learning techniques.",
+      "summarySource": "override",
+      "category": "",
+      "featured": false,
+      "curated": false,
+      "autonomous": false,
+      "order": null,
+      "topics": [],
+      "language": "Jupyter Notebook",
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "bytes": 755349,
+          "pct": 100
+        }
+      ],
+      "tech": [
+        {
+          "name": "Jupyter Notebook",
+          "source": "language"
+        }
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 1,
+      "hasIssues": true,
+      "archived": false,
+      "isTemplate": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "createdAt": "2025-08-03T14:45:54Z",
+      "updatedAt": "2026-02-15T13:40:45Z",
+      "pushedAt": "2026-12-23T04:40:28Z",
+      "homepage": "",
+      "demo": null,
+      "image": {
+        "url": "https://storage.googleapis.com/pr-newsroom-wp/1/2018/11/Spotify_Logo_RGB_Green.png",
+        "source": "readme"
+      },
+      "releases": [],
+      "latestRelease": null,
+      "readmeStatus": "ok",
+      "readme": {
+        "path": "README.md",
+        "htmlUrl": "https://github.com/Soham-o/Spotify_Songs_Genre_Segmentation/blob/main/README.md",
+        "overviewHtml": "<div align=\"center\">\n\n  <img src=\"https://storage.googleapis.com/pr-newsroom-wp/1/2018/11/Spotify_Logo_RGB_Green.png\" alt=\"logo\" width=\"200\" height=\"auto\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <h1>Spotify Genre Segmentation &amp; Recommendation</h1>\n  \n  <p>\n    An Unsupervised Machine Learning project that clusters songs based on audio features and builds a recommendation engine.\n  </p>\n  \n  \n<p>\n  <a href=\"https://www.python.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n    <img src=\"https://img.shields.io/badge/Python-3.8+-blue.svg?style=for-the-badge&amp;logo=python&amp;logoColor=white\" alt=\"Python\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </a>\n  <a href=\"https://scikit-learn.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n    <img src=\"https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&amp;logo=scikit-learn&amp;logoColor=white\" alt=\"Scikit Learn\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </a>\n  <a href=\"https://seaborn.pydata.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n    <img src=\"https://img.shields.io/badge/Seaborn-Stats-blue?style=for-the-badge&amp;logo=pandas&amp;logoColor=white\" alt=\"Seaborn\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </a>\n</p>\n\n<h4>\n    <a href=\"#readme--system-architecture\">View Architecture</a>\n  <span> · </span>\n    <a href=\"#readme--installation\">Installation</a>\n  <span> · </span>\n    <a href=\"#readme--results\">View Results</a>\n</h4>\n\n</div>\n\n<br />\n\n<ul>\n<li><a href=\"#readme--overview\">📍 Overview</a></li>\n<li><a href=\"#readme--methodology\">🧠 Methodology</a></li>\n<li><a href=\"#readme--system-architecture\">📐 System Architecture</a></li>\n<li><a href=\"#readme--project-structure\">📂 Project Structure</a></li>\n<li><a href=\"#readme--installation--usage\">🚀 Installation &amp; Usage</a></li>\n<li><a href=\"#readme--visualizations\">📊 Visualizations</a></li>\n</ul>\n<hr />",
+        "sections": [
+          {
+            "id": "readme--overview",
+            "title": "📍 Overview",
+            "kind": "about",
+            "html": "<h2 id=\"readme--overview\">📍 Overview</h2>\n<p>This project analyzes a dataset of Spotify tracks to identify distinct clusters of songs based on their audio characteristics (e.g., danceability, energy, acousticness). </p>\n<p>By applying <strong>Principal Component Analysis (PCA)</strong> for dimensionality reduction and <strong>K-Means Clustering</strong>, we segment songs into groups. These clusters are then used to power a <strong>Content-Based Recommendation System</strong> that suggests songs mathematically similar to a user's input.</p>\n<h4 id=\"readme-key-features\">Key Features</h4>\n<table>\n<thead>\n<tr>\n<th align=\"left\">🔍 Exploratory Analysis</th>\n<th align=\"left\">🤖 Machine Learning</th>\n<th align=\"left\">🎵 Recommendation</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"left\"><strong>Correlation Heatmaps:</strong> <br />Identify relationships between audio features.</td>\n<td align=\"left\"><strong>PCA:</strong> <br />Reduces high-dimensional data for visualization.</td>\n<td align=\"left\"><strong>Cluster Matching:</strong> <br />Finds songs within the same geometric cluster.</td>\n</tr>\n<tr>\n<td align=\"left\"><strong>Distribution Plots:</strong> <br />Analyze the spread of genres and audio attributes.</td>\n<td align=\"left\"><strong>K-Means:</strong> <br />Segments songs into 5 distinct genre/style clusters.</td>\n<td align=\"left\"><strong>Similarity Check:</strong> <br />Filters recommendations based on feature proximity.</td>\n</tr>\n</tbody></table>\n<hr />"
+          },
+          {
+            "id": "readme--methodology",
+            "title": "🧠 Methodology",
+            "kind": "other",
+            "html": "<h2 id=\"readme--methodology\">🧠 Methodology</h2>\n<p>The project follows a standard Data Science pipeline:</p>\n<ol>\n<li><strong>Data Preprocessing:</strong> * Removal of duplicates and missing values.<ul>\n<li>Dropping non-numeric identifiers (<code>track_id</code>, <code>track_uri</code>, etc.).</li>\n</ul>\n</li>\n<li><strong>Feature Standardization:</strong> * Uses <code>StandardScaler</code> to normalize features (Mean=0, Std=1) so that high-magnitude features (like Loudness) don't dominate the distance calculations.</li>\n<li><strong>Dimensionality Reduction:</strong><ul>\n<li><strong>PCA (Principal Component Analysis)</strong> is applied to compress the 9 audio features into 2 primary components for visualization purposes.</li>\n</ul>\n</li>\n<li><strong>Clustering:</strong><ul>\n<li><strong>K-Means Algorithm</strong> groups the data into 5 clusters (<code>k=5</code>).</li>\n<li>$$\\text{Minimize } \\sum_{i=1}^{k} \\sum_{x \\in S_i} || x - \\mu_i ||^2$$</li>\n</ul>\n</li>\n</ol>\n<hr />"
+          },
+          {
+            "id": "readme--system-architecture",
+            "title": "📐 System Architecture",
+            "kind": "architecture",
+            "html": "<h2 id=\"readme--system-architecture\">📐 System Architecture</h2>\n<pre><code class=\"language-mermaid\">flowchart LR\n    subgraph Input\n    A[Raw Dataset] --&gt; B(Data Cleaning)\n    end\n\n    subgraph Feature Engineering\n    B --&gt; C[Feature Selection]\n    C --&gt;|Danceability, Energy, etc.| D[StandardScaler]\n    end\n\n    subgraph Modeling\n    D --&gt; E[PCA Reduction]\n    D --&gt; F[K-Means Clustering]\n    E --&gt; G[2D Visualization]\n    F --&gt; H[Cluster Labels]\n    end\n\n    subgraph Output\n    H --&gt; I{Recommendation Engine}\n    I --&gt;|Input Song| J[Output Top 5 Similar Songs]\n    end\n</code></pre>\n<p>Project Structure\nPlaintext</p>\n<p>├── spotify_analysis.ipynb      # Main Jupyter Notebook (or .py script) containing all logic</p>\n<p>├── spotify dataset.csv         # Source data (ensure this is in root)</p>\n<p>├── requirements.txt            # Python dependencies</p>\n<p>└── README.md                   # Project documentation</p>\n<p>Installation &amp; Usage</p>\n<ol>\n<li>Clone the Repository\nBash\ngit clone <a href=\"https://github.com/Soham-o/Spotify_Songs_Genre_Segmentation/blob/main/%5Bhttps%3A//github.com/your-username/spotify-genre-segmentation.git%5D(https%3A//github.com/Soham-o/Spotify_Songs_Genre_Segmentation.git)\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://github.com/your-username/spotify-genre-segmentation.git</a>\ncd spotify-genre-segmentation</li>\n<li>Install Dependencies\nBash\npip install -r requirements.txt</li>\n<li>Run the Analysis\nIf using the Python script:</li>\n</ol>\n<p>Bash\npython spotify_analysis.py\n4. Get Recommendations\nTo use the recommendation function inside the script/notebook:</p>\n<p>Python</p>"
+          },
+          {
+            "id": "readme-example-usage",
+            "title": "Example Usage",
+            "kind": "usage",
+            "html": "<h2 id=\"readme-example-usage\">Example Usage</h2>\n<p>rec = recommend_songs('Shape of You', df_final)\nprint(rec)\n📊 Visualizations\nThe script generates several key insights:</p>\n<p>Feature Distributions: Histograms showing the spread of Audio Features.</p>\n<p>Correlation Matrix: A heatmap displaying how features like Energy and Loudness are positively correlated, while Acousticness and Energy are negatively correlated.</p>\n<p>PCA Cluster Plot: A scatter plot visualizing how the K-Means algorithm has grouped the songs in 2D space.</p>\n<div align=\"center\">\n<p>\nBuilt with ❤️ using Python, Scikit-Learn, and Pandas\n</p>\n</div>"
+          }
+        ],
+        "highlights": {
+          "overview": "An Unsupervised Machine Learning project that clusters songs based on audio features and builds a recommendation engine.",
+          "problem": "",
+          "features": []
+        },
+        "excerpt": "An Unsupervised Machine Learning project that clusters songs based on audio features and builds a recommendation engine.",
+        "truncated": false,
+        "demoLinks": [],
+        "summary": "An Unsupervised Machine Learning project that clusters songs based on audio features and builds a recommendation engine.",
+        "summaryFrom": "overview",
+        "tagline": "",
+        "images": [
+          "https://storage.googleapis.com/pr-newsroom-wp/1/2018/11/Spotify_Logo_RGB_Green.png"
+        ]
+      },
+      "nameHistory": []
+    },
+    {
+      "id": 1068386786,
+      "slug": "task-manager",
+      "name": "Task_Manager",
+      "displayName": "Task Manager",
+      "fullName": "Soham-o/Task_Manager",
+      "owner": "Soham-o",
+      "url": "https://github.com/Soham-o/Task_Manager",
+      "description": "Turn your to-do list into a command center with My Tasks.  After a quick sign-up, your personal dashboard is ready for you to add, edit, and organize your tasks. The magic is in the perspective: get a clean summary with the List View, or map out your strategy on the visual Board View. Switch between them anytime to match your workflow.",
+      "summary": "A task-management web app with list and board views for adding, editing, and organizing tasks.",
+      "summaryText": "A task-management web app with list and board views for adding, editing, and organizing tasks.",
+      "summarySource": "override",
+      "category": "Productivity Tool",
+      "featured": false,
+      "curated": false,
+      "autonomous": false,
+      "order": null,
+      "topics": [],
+      "language": "HTML",
+      "languages": [
+        {
+          "name": "HTML",
+          "bytes": 22411,
+          "pct": 41.7
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 17511,
+          "pct": 32.5
+        },
+        {
+          "name": "CSS",
+          "bytes": 13883,
+          "pct": 25.8
+        }
+      ],
+      "tech": [
+        {
+          "name": "HTML",
+          "source": "language"
+        },
+        {
+          "name": "JavaScript",
+          "source": "language"
+        },
+        {
+          "name": "CSS",
+          "source": "language"
+        }
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 1,
+      "hasIssues": true,
+      "archived": false,
+      "isTemplate": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "createdAt": "2025-10-02T09:59:58Z",
+      "updatedAt": "2026-02-15T13:54:54Z",
+      "pushedAt": "2026-12-23T04:40:24Z",
+      "homepage": "",
+      "demo": null,
+      "image": {
+        "url": "Image-Doc/p1.png",
+        "source": "override"
+      },
+      "releases": [],
+      "latestRelease": null,
+      "readmeStatus": "ok",
+      "readme": {
+        "path": "README.md",
+        "htmlUrl": "https://github.com/Soham-o/Task_Manager/blob/main/README.md",
+        "overviewHtml": "<div align=\"center\">\n\n  <h1>\n    M Y _ T A S K S\n  </h1>\n\n  <p>\n    <em>A privacy-first, zero-latency task manager that lives entirely in your browser.</em>\n  </p>\n\n  <p>\n    <img src=\"https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n    <img src=\"https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n    <img src=\"https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n    <img src=\"https://img.shields.io/badge/Storage-Local_Only-lightgrey?style=for-the-badge&amp;logo=database&amp;logoColor=black\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </p>\n\n  <br />\n\n<p>  <a href=\"#readme--quick-start\"><strong>⚡ Quick Start</strong></a>\n  <span>  •  </span>\n  <a href=\"#readme--features\"><strong>✨ Features</strong></a>\n  <span>  •  </span>\n  <a href=\"#readme--under-the-hood\"><strong>🔧 Under the Hood</strong></a></p>\n</div>\n\n<br />",
+        "sections": [
+          {
+            "id": "readme--features",
+            "title": "✨ Features",
+            "kind": "features",
+            "html": "<h2 id=\"readme--features\">✨ Features</h2>\n<p>We stripped away the bloat. No servers. No cloud syncing lag. Just you and your productivity.</p>\n<table>\n<thead>\n<tr>\n<th align=\"left\">Feature</th>\n<th align=\"left\">Description</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"left\"><strong>🎨 Dual Views</strong></td>\n<td align=\"left\">Switch instantly between a standard <strong>List View</strong> and a Kanban-style <strong>Board View</strong> (Todo / Doing / Done).</td>\n</tr>\n<tr>\n<td align=\"left\"><strong>🔐 Local Auth</strong></td>\n<td align=\"left\">A simulated authentication system that keeps user data compartmentalized in <code>localStorage</code>.</td>\n</tr>\n<tr>\n<td align=\"left\"><strong>💾 Data Sovereignty</strong></td>\n<td align=\"left\">Your data never leaves your device. Export your tasks to <strong>CSV</strong> for backup, or Import them back in seconds.</td>\n</tr>\n<tr>\n<td align=\"left\"><strong>⚡ Zero Latency</strong></td>\n<td align=\"left\">Built with Vanilla JS. No frameworks, no loading spinners, no API wait times.</td>\n</tr>\n</tbody></table>\n<hr />"
+          },
+          {
+            "id": "readme--under-the-hood",
+            "title": "🔧 Under the Hood",
+            "kind": "architecture",
+            "html": "<h2 id=\"readme--under-the-hood\">🔧 Under the Hood</h2>\n<p>This project is a masterclass in <strong>Vanilla JavaScript</strong> state management.</p>\n<h3 id=\"readme-1-the-serverless-database\">1. The \"Serverless\" Database</h3>\n<p>Instead of a backend database, we utilize the browser's <code>localStorage</code> as a persistent data store.</p>\n<ul>\n<li><strong>User Data:</strong> Stored as JSON strings keyed by user email (e.g., <code>tasks_user@example.com</code>).</li>\n<li><strong>Session Management:</strong> The app checks for a <code>currentUser</code> object on load. If missing, it guards the route and redirects to <code>auth_page.html</code>.</li>\n</ul>\n<h3 id=\"readme-2-csv-importexport-engine\">2. CSV Import/Export Engine</h3>\n<p>The application includes a custom parser to handle data portability.</p>\n<pre><code class=\"language-javascript\">// From script.js\nescapeCSV(text) {\n    return text.replace(/\"/g, '\"\"'); // Handles escaped quotes automatically\n}\n</code></pre>\n<p>Quick Start\nSince this is a client-side only application, deployment is instant.</p>\n<p>Clone the Repo</p>\n<p>Bash\ngit clone <a href=\"https://github.com/Soham-o/Task_Manager/blob/main/%5Bhttps%3A//github.com/yourusername/my-tasks.git%5D(https%3A//github.com/Soham-o/Task_Manager.git)\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://github.com/yourusername/my-tasks.git</a>\nLaunch\nSimply double-click index.html to open it in your browser.</p>\n<p>Note: The app will automatically redirect you to auth_page.html if you aren't logged in.</p>\n<p>Create an Account</p>\n<p>Use any email/password (Data is stored locally on your machine).</p>\n<p>Start adding tasks!</p>\n<p>📂 Project Structure</p>\n<p>Plaintext\n.\n├── auth_page.html      # Login &amp; Signup interface</p>\n<p>├── index.html          # Main Task Dashboard (List &amp; Board views)</p>\n<p>├── script.js           # Core logic (Auth guard, CRUD operations, CSV handling)</p>\n<p>└── styles.css          # Custom styling (Protest Guerrilla font, Responsive grid)</p>\n<div align=\"center\">\n<sub>Built with Vanilla JS • No Frameworks Required</sub>\n</div>"
+          }
+        ],
+        "highlights": {
+          "overview": "We stripped away the bloat. No servers. No cloud syncing lag. Just you and your productivity.",
+          "problem": "",
+          "features": []
+        },
+        "excerpt": "We stripped away the bloat. No servers. No cloud syncing lag. Just you and your productivity.",
+        "truncated": false,
+        "demoLinks": [],
+        "summary": "We stripped away the bloat. No servers. No cloud syncing lag. Just you and your productivity.",
+        "summaryFrom": "✨ Features",
+        "tagline": "A privacy-first, zero-latency task manager that lives entirely in your browser.",
+        "images": []
+      },
+      "nameHistory": []
+    },
     {
       "id": 1260140601,
       "slug": "autonomous-driving-system",
@@ -162,131 +1083,6 @@
         "demoLinks": [],
         "summary": "A student-built autonomous driving simulation project integrating deep-learning perception, rule-based + RL decision making, classical path planning, PID vehicle control, and a real-time Streamlit dashboard.",
         "summaryFrom": "overview",
-        "tagline": "",
-        "images": []
-      },
-      "nameHistory": []
-    },
-    {
-      "id": 1214424413,
-      "slug": "kinesis-prototype",
-      "name": "kinesis_prototype",
-      "displayName": "Kinesis Prototype",
-      "fullName": "Soham-o/kinesis_prototype",
-      "owner": "Soham-o",
-      "url": "https://github.com/Soham-o/kinesis_prototype",
-      "description": "Kinesis is an AI-driven system that predicts and manages crowd behavior in real time using simulation, biometrics, and natural language control.",
-      "summary": "A Streamlit prototype for exploring crowd-behavior scenarios through simulation and data-driven scoring. See the repository README for the exact inputs and limitations.",
-      "summaryText": "A Streamlit prototype for exploring crowd-behavior scenarios through simulation and data-driven scoring. See the repository README for the exact inputs and limitations.",
-      "summarySource": "override",
-      "category": "",
-      "featured": false,
-      "curated": false,
-      "autonomous": false,
-      "order": null,
-      "topics": [],
-      "language": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 23978,
-          "pct": 100
-        }
-      ],
-      "tech": [
-        {
-          "name": "Python",
-          "source": "language"
-        },
-        {
-          "name": "Streamlit",
-          "source": "manifest"
-        },
-        {
-          "name": "NumPy",
-          "source": "manifest"
-        },
-        {
-          "name": "Matplotlib",
-          "source": "manifest"
-        },
-        {
-          "name": "SciPy",
-          "source": "manifest"
-        }
-      ],
-      "license": null,
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "hasIssues": true,
-      "archived": false,
-      "isTemplate": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "createdAt": "2026-04-18T15:01:04Z",
-      "updatedAt": "2026-04-19T19:02:37Z",
-      "pushedAt": "2026-12-21T06:23:11Z",
-      "homepage": "https://kinesisprototype-jseg3lt8dtaoghgwebzra7.streamlit.app/",
-      "demo": {
-        "url": "https://kinesisprototype-jseg3lt8dtaoghgwebzra7.streamlit.app/",
-        "source": "homepage"
-      },
-      "image": {
-        "url": "https://opengraph.githubassets.com/4e12d5ed47f3a0a9/Soham-o/kinesis_prototype",
-        "source": "social"
-      },
-      "releases": [],
-      "latestRelease": null,
-      "readmeStatus": "ok",
-      "readme": {
-        "path": "README.md",
-        "htmlUrl": "https://github.com/Soham-o/kinesis_prototype/blob/main/README.md",
-        "overviewHtml": "",
-        "sections": [
-          {
-            "id": "readme-overview",
-            "title": "Overview",
-            "kind": "about",
-            "html": "<h2 id=\"readme-overview\">Overview</h2>\n<p>Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.</p>"
-          },
-          {
-            "id": "readme-features",
-            "title": "Features",
-            "kind": "features",
-            "html": "<h2 id=\"readme-features\">Features</h2>\n<ul>\n<li>Real-time crowd simulation (agent-based)</li>\n<li>Rule-based risk scoring (density + velocity + panic)</li>\n<li>Simulated heart-rate signal per zone</li>\n<li>Text command console (keyword matching; no language model yet, Gemini is a planned upgrade)</li>\n<li>Interventions ON/OFF comparison (baseline vs optimized)</li>\n<li>Live visualization (heatmap, flow, predictions)</li>\n</ul>"
-          },
-          {
-            "id": "readme-tech-stack",
-            "title": "Tech Stack",
-            "kind": "stack",
-            "html": "<h2 id=\"readme-tech-stack\">Tech Stack</h2>\n<ul>\n<li>Python</li>\n<li>Streamlit</li>\n<li>NumPy</li>\n<li>Matplotlib</li>\n</ul>"
-          },
-          {
-            "id": "readme-how-to-run",
-            "title": "How to Run",
-            "kind": "usage",
-            "html": "<h2 id=\"readme-how-to-run\">How to Run</h2>\n<pre><code class=\"language-bash\">pip install -r requirements.txt\nstreamlit run main.py\n</code></pre>"
-          }
-        ],
-        "highlights": {
-          "overview": "Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.",
-          "problem": "",
-          "features": [
-            "Real-time crowd simulation (agent-based)",
-            "Rule-based risk scoring (density + velocity + panic)",
-            "Simulated heart-rate signal per zone",
-            "Text command console (keyword matching; no language model yet, Gemini is a planned upgrade)",
-            "Interventions ON/OFF comparison (baseline vs optimized)",
-            "Live visualization (heatmap, flow, predictions)"
-          ]
-        },
-        "excerpt": "Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.",
-        "truncated": false,
-        "demoLinks": [],
-        "summary": "Kinesis is a Streamlit prototype that simulates crowd behavior in a stadium and tests how interventions change crowding. It runs on simulated data (800 agents); it is not connected to live sensors.",
-        "summaryFrom": "Overview",
         "tagline": "",
         "images": []
       },
@@ -1039,802 +1835,6 @@
           "https://raw.githubusercontent.com/Soham-o/PersonaLearn/main/Screenshot%202026-01-18%20122834.png",
           "https://raw.githubusercontent.com/Soham-o/PersonaLearn/main/Screenshot%202026-01-18%20123003.png"
         ]
-      },
-      "nameHistory": []
-    },
-    {
-      "id": 1273992234,
-      "slug": "calmreader",
-      "name": "CalmReader",
-      "displayName": "CalmReader",
-      "fullName": "Soham-o/CalmReader",
-      "owner": "Soham-o",
-      "url": "https://github.com/Soham-o/CalmReader",
-      "description": "",
-      "summary": "A reading-focused web app with text and article import, a focus mode that dims surrounding paragraphs, guided questions, and a reflection archive.",
-      "summaryText": "A reading-focused web app with text and article import, a focus mode that dims surrounding paragraphs, guided questions, and a reflection archive.",
-      "summarySource": "override",
-      "category": "",
-      "featured": false,
-      "curated": false,
-      "autonomous": false,
-      "order": null,
-      "topics": [],
-      "language": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "bytes": 81257,
-          "pct": 99.6
-        },
-        {
-          "name": "HTML",
-          "bytes": 297,
-          "pct": 0.4
-        }
-      ],
-      "tech": [
-        {
-          "name": "JavaScript",
-          "source": "language"
-        },
-        {
-          "name": "React",
-          "source": "manifest"
-        },
-        {
-          "name": "Vite",
-          "source": "manifest"
-        }
-      ],
-      "license": null,
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "hasIssues": true,
-      "archived": false,
-      "isTemplate": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "createdAt": "2026-06-19T04:44:06Z",
-      "updatedAt": "2026-06-19T14:55:16Z",
-      "pushedAt": "2026-06-19T14:55:10Z",
-      "homepage": "https://calm-reader-delta.vercel.app/",
-      "demo": {
-        "url": "https://calm-reader-delta.vercel.app/",
-        "source": "homepage"
-      },
-      "image": {
-        "url": "https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/import.png",
-        "source": "readme"
-      },
-      "releases": [],
-      "latestRelease": null,
-      "readmeStatus": "ok",
-      "readme": {
-        "path": "README.md",
-        "htmlUrl": "https://github.com/Soham-o/CalmReader/blob/main/README.md",
-        "overviewHtml": "<div align=\"center\">\n\n<p><strong>Read deeply. Think clearly. Remember what matters.</strong></p>\n<p><em>A frictionless, e-ink-inspired reading environment built for comprehension — not consumption.</em></p>\n<p><a href=\"https://github.com/Soham-o/CalmReader/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/License-MIT-6B7A5E.svg?style=flat-square\" alt=\"License: MIT\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a>\n<a href=\"https://react.dev/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/Built%20with-React-61DAFB.svg?style=flat-square&amp;logo=react&amp;logoColor=white\" alt=\"Built with React\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a>\n<a href=\"https://vitejs.dev/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/Vite-646CFF.svg?style=flat-square&amp;logo=vite&amp;logoColor=white\" alt=\"Vite\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a>\n<a href=\"https://github.com/Soham-o/CalmReader/blob/main/CONTRIBUTING.md\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/PRs-welcome-B5774A.svg?style=flat-square\" alt=\"PRs Welcome\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a>\n<a href=\"#readme-philosophy\"><img src=\"https://img.shields.io/badge/Calm-Technology-8B8779.svg?style=flat-square\" alt=\"Calm Technology\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a></p>\n<p><a href=\"#readme-\">Live Demo</a> · <a href=\"https://github.com/Soham-o/CalmReader/blob/main/issues\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Report a Bug</a> · <a href=\"https://github.com/Soham-o/CalmReader/blob/main/issues\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Request a Feature</a> · <a href=\"#readme-roadmap\">Roadmap</a></p>\n<hr />\n</div>\n\n<blockquote>\n<p>Most reading tools are built to keep you reading <em>more</em>. CalmReader is built to help you understand <em>better</em> — one passage at a time, without notifications, streaks, or noise.</p>\n</blockquote>\n<hr />",
-        "sections": [
-          {
-            "id": "readme-table-of-contents",
-            "title": "Table of Contents",
-            "kind": "other",
-            "html": "<h2 id=\"readme-table-of-contents\">Table of Contents</h2>\n<ul>\n<li><a href=\"#readme-why-calmreader\">Why CalmReader</a></li>\n<li><a href=\"#readme-philosophy\">Philosophy</a></li>\n<li><a href=\"#readme-features\">Features</a></li>\n<li><a href=\"#readme-screenshots\">Screenshots</a></li>\n<li><a href=\"#readme-getting-started\">Getting Started</a></li>\n<li><a href=\"#readme-local-development\">Local Development</a></li>\n<li><a href=\"#readme-project-structure\">Project Structure</a></li>\n<li><a href=\"#readme-roadmap\">Roadmap</a></li>\n<li><a href=\"#readme-contributing\">Contributing</a></li>\n<li><a href=\"#readme-license\">License</a></li>\n</ul>\n<hr />"
-          },
-          {
-            "id": "readme-why-calmreader",
-            "title": "Why CalmReader",
-            "kind": "problem",
-            "html": "<h2 id=\"readme-why-calmreader\">Why CalmReader</h2>\n<p>Most reading software optimizes for one metric: time on screen. The result is an environment filled with progress bars, streaks, recommendation feeds, and pop-up encouragement — tools designed to retain your attention, not support your comprehension.</p>\n<p>The neuroscience tells a different story. Comprehension depends on working memory — a small, effortful workspace that holds ideas in active relation to each other. Every interruption taxes that workspace. Distraction isn't a minor annoyance; it's the mechanism by which understanding fails to form.</p>\n<p>CalmReader is the antithesis of that design pattern. It is a page built like a well-made notebook: it loads your text, gets out of the way, and trusts you to read slowly. When you encounter a hard concept, it surfaces a definition — inline, quietly — without sending you down a browser tab rabbit hole. When you finish a section, it asks one good question instead of offering a five-star rating prompt.</p>\n<p>It does not want you to keep using it. It wants you to finish reading.</p>\n<hr />"
-          },
-          {
-            "id": "readme-philosophy",
-            "title": "Philosophy",
-            "kind": "other",
-            "html": "<h2 id=\"readme-philosophy\">Philosophy</h2>\n<p>CalmReader is grounded in <a href=\"https://calmtech.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Calm Technology</a> principles articulated by Mark Weiser and John Seely Brown: technology should require only as much attention as it deserves, communicate information at the periphery rather than the center, and amplify the best of human capability.</p>\n<p>In practice, this means:</p>\n<ul>\n<li><strong>No feeds or discovery.</strong> You bring the text. CalmReader reads it with you.</li>\n<li><strong>No streaks, no badges, no gamification.</strong> Reading is intrinsically worth doing.</li>\n<li><strong>No notifications, ever.</strong> The page is silent unless you ask it something.</li>\n<li><strong>No tracking.</strong> Your reflections live locally, on your device, under your control.</li>\n<li><strong>Deep learning over content consumption.</strong> The goal is one idea truly understood, not thirty articles skimmed.</li>\n</ul>\n<hr />"
-          },
-          {
-            "id": "readme-features",
-            "title": "Features",
-            "kind": "features",
-            "html": "<h2 id=\"readme-features\">Features</h2>\n<h3 id=\"readme-import-anything\">Import Anything</h3>\n<p>Bring your own content. Paste raw text directly, upload a <code>.txt</code> or <code>.md</code> file, or pull in any article via URL using the Jina Reader proxy. No account required. No content library. Just your text.</p>\n<h3 id=\"readme-flow-focus\">Flow Focus</h3>\n<p>As you read, paragraphs outside your current position softly dim — reducing visual noise and keeping your working memory focused on one idea at a time. Enable it when you want it. Disable it when you don't.</p>\n<h3 id=\"readme-socratic-margin\">Socratic Margin</h3>\n<p>CalmReader doesn't summarize — it questions. When you tap a paragraph, a context-aware prompt appears in the margin: <em>\"Does the conclusion necessarily follow?\"</em> or <em>\"What would someone who disagrees say?\"</em> These aren't generic questions. They're selected based on what the paragraph is doing — making a causal claim, citing evidence, or issuing a value judgment.</p>\n<p>Your answer goes into the <strong>Wisdom Ledger</strong>. Not the AI's summary. Yours.</p>\n<h3 id=\"readme-x-ray-clarification\">X-Ray Clarification</h3>\n<p>Forty-plus academic and conceptual terms are quietly annotated beneath the surface. Tap a term — <em>neuroplasticity</em>, <em>heuristic</em>, <em>externality</em> — and its definition expands inline. Reading continues. You never leave the page.</p>\n<h3 id=\"readme-wisdom-ledger\">Wisdom Ledger</h3>\n<p>A running log of insights you've written during a session. Every entry is authored by you, not generated. The ledger is searchable, exportable, and stored locally.</p>\n<h3 id=\"readme-reflection-archive\">Reflection Archive</h3>\n<p>Every insight and Pause Point response is saved across sessions in <code>localStorage</code>/<code>IndexedDB</code>. Search your own thinking across every text you've ever read in CalmReader: type a concept and find the thought you had about it three months ago.</p>\n<h3 id=\"readme-pause-points\">Pause Points</h3>\n<p>Every six paragraphs, a quiet interstitial appears: <em>\"Without looking back — what do you remember?\"</em> A small text field invites active recall, which cognitive science identifies as one of the most reliable mechanisms for long-term retention. Not a quiz. Not a score. A question.</p>\n<h3 id=\"readme-e-ink-inspired-design\">E-ink Inspired Design</h3>\n<p>Warm paper tones (<code>#F9F6F0</code>), generous line height, and two typefaces chosen for reading: <strong>Literata</strong> for body text and <strong>Atkinson Hyperlegible</strong> for UI — a typeface designed by the Braille Institute to maximize legibility for readers with low vision.</p>\n<hr />"
-          },
-          {
-            "id": "readme-screenshots",
-            "title": "Screenshots",
-            "kind": "demo",
-            "html": "<h2 id=\"readme-screenshots\">Screenshots</h2>\n<blockquote>\n<p>Screenshots coming soon. In the meantime, try the <a href=\"#readme-\">live demo</a>.</p>\n</blockquote>\n<table>\n<thead>\n<tr>\n<th align=\"center\">Import Screen</th>\n<th align=\"center\">Reading View</th>\n<th align=\"center\">Socratic Margin</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"center\"><img src=\"https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/import.png\" alt=\"Import\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></td>\n<td align=\"center\"><img src=\"https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/reading.png\" alt=\"Reading\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></td>\n<td align=\"center\"><img src=\"https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/socratic.png\" alt=\"Socratic\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th align=\"center\">Wisdom Ledger</th>\n<th align=\"center\">Reflection Archive</th>\n<th align=\"center\">Mobile View</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"center\"><img src=\"https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/ledger.png\" alt=\"Ledger\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></td>\n<td align=\"center\"><img src=\"https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/archive.png\" alt=\"Archive\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></td>\n<td align=\"center\"><img src=\"https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/mobile.png\" alt=\"Mobile\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></td>\n</tr>\n</tbody></table>\n<hr />"
-          },
-          {
-            "id": "readme-getting-started",
-            "title": "Getting Started",
-            "kind": "setup",
-            "html": "<h2 id=\"readme-getting-started\">Getting Started</h2>\n<h3 id=\"readme-prerequisites\">Prerequisites</h3>\n<ul>\n<li><a href=\"https://nodejs.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Node.js</a> v18 or higher</li>\n<li><a href=\"https://pnpm.io/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">pnpm</a> (recommended) or npm</li>\n</ul>\n<h3 id=\"readme-quick-start\">Quick Start</h3>\n<pre><code class=\"language-bash\"># Clone the repository\ngit clone https://github.com/yourusername/calmreader.git\ncd calmreader\n\n# Install dependencies\npnpm install\n\n# Start the development server\npnpm dev\n</code></pre>\n<p>Open <a href=\"http://localhost:5173/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">http://localhost:5173</a> and paste any text to begin.</p>\n<h3 id=\"readme-build-for-production\">Build for Production</h3>\n<pre><code class=\"language-bash\">pnpm build\npnpm preview\n</code></pre>\n<p>The production build outputs to <code>dist/</code> and is deployable to any static host (Vercel, Netlify, Cloudflare Pages).</p>\n<hr />"
-          },
-          {
-            "id": "readme-local-development",
-            "title": "Local Development",
-            "kind": "other",
-            "html": "<h2 id=\"readme-local-development\">Local Development</h2>\n<h3 id=\"readme-environment\">Environment</h3>\n<p>CalmReader has no backend and requires no environment variables for local development. Everything runs in the browser.</p>\n<pre><code class=\"language-bash\"># Development server with hot module replacement\npnpm dev\n\n# Type checking (if using TypeScript migration branch)\npnpm typecheck\n\n# Lint\npnpm lint\n\n# Run all checks before committing\npnpm check\n</code></pre>\n<h3 id=\"readme-storage\">Storage</h3>\n<p>CalmReader uses two storage mechanisms:</p>\n<table>\n<thead>\n<tr>\n<th>Scope</th>\n<th>Mechanism</th>\n<th>Purpose</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Session insights</td>\n<td><code>useState</code></td>\n<td>Current reading session only</td>\n</tr>\n<tr>\n<td>Reflection archive</td>\n<td><code>localStorage</code></td>\n<td>Persists across sessions, searched globally</td>\n</tr>\n</tbody></table>\n<p>The storage layer is abstracted behind a simple adapter interface, designed for future migration to <code>IndexedDB</code> (larger archives) or native SQLite (desktop/mobile). See <a href=\"#readme-project-structure\"><code>packages/core/src/storage/</code></a> for details.</p>\n<h3 id=\"readme-url-import\">URL Import</h3>\n<p>The URL import feature proxies requests through <a href=\"https://r.jina.ai/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Jina Reader</a> (<code>https://r.jina.ai/{url}</code>). No API key is required. This makes no requests unless you explicitly use the Link tab — and it is the only network call CalmReader ever makes after the initial page load.</p>\n<hr />"
-          },
-          {
-            "id": "readme-project-structure",
-            "title": "Project Structure",
-            "kind": "other",
-            "html": "<h2 id=\"readme-project-structure\">Project Structure</h2>\n<pre><code>calmreader/\n├── src/\n│   ├── CalmReader.jsx          # Root component — all reading UI\n│   ├── main.jsx                # React entry point\n│   ├── storage/\n│   │   ├── adapter.ts          # StorageAdapter interface\n│   │   ├── idb.ts              # IndexedDB implementation\n│   │   └── index.ts            # Platform detection, exports adapter\n│   ├── lib/\n│   │   ├── parser.js           # parseImportedText, buildSegments\n│   │   ├── prompts.js          # SOCRATIC_BANK, getPromptForParagraph\n│   │   └── terms.js            # TERM_DICTIONARY (X-Ray definitions)\n│   └── assets/\n│       └── fonts/              # Bundled Literata + Atkinson Hyperlegible\n│\n├── public/\n│   ├── manifest.json           # PWA manifest\n│   └── sw.js                   # Service worker (offline support)\n│\n├── docs/\n│   └── screenshots/            # README images\n│\n├── index.html\n├── vite.config.js\n├── package.json\n└── README.md\n</code></pre>\n<h3 id=\"readme-key-design-decisions\">Key Design Decisions</h3>\n<p><strong>Single-file component architecture.</strong> <code>CalmReader.jsx</code> is intentionally large. This is not technical debt — it is a deliberate reflection of the product's philosophy. One text. One session. One file. Splitting it into twenty micro-components would add navigation overhead with no user benefit.</p>\n<p><strong>No state management library.</strong> CalmReader uses only <code>useState</code>, <code>useEffect</code>, <code>useMemo</code>, and <code>useRef</code>. The state surface is small enough that Redux or Zustand would be ceremony, not architecture.</p>\n<p><strong>No UI component library.</strong> Every visual element is hand-crafted with inline styles. This keeps the design system tight, makes the palette explicit, and means there are no Tailwind or MUI overrides to fight against.</p>\n<hr />"
-          },
-          {
-            "id": "readme-roadmap",
-            "title": "Roadmap",
-            "kind": "meta",
-            "html": "<h2 id=\"readme-roadmap\">Roadmap</h2>\n<p>CalmReader is being developed with the principles of the deployment strategy already in mind. Each platform phase shares the same core — no parallel codebases.</p>\n<h3 id=\"readme-now--v10\">Now — v1.0</h3>\n<ul>\n<li><input type=\"checkbox\" disabled checked /> Paste, file upload, URL import</li>\n<li><input type=\"checkbox\" disabled checked /> Flow Focus (Deep Focus mode)</li>\n<li><input type=\"checkbox\" disabled checked /> Socratic Margin with user-written insights</li>\n<li><input type=\"checkbox\" disabled checked /> X-Ray Clarification</li>\n<li><input type=\"checkbox\" disabled checked /> Wisdom Ledger with search</li>\n<li><input type=\"checkbox\" disabled checked /> Reflection Archive (localStorage-backed)</li>\n<li><input type=\"checkbox\" disabled checked /> Active recall Pause Points</li>\n<li><input type=\"checkbox\" disabled checked /> E-ink-inspired typography system</li>\n<li><input type=\"checkbox\" disabled checked /> PWA manifest</li>\n</ul>\n<h3 id=\"readme-next--v11\">Next — v1.1</h3>\n<ul>\n<li><input type=\"checkbox\" disabled /> Full offline support via service worker</li>\n<li><input type=\"checkbox\" disabled /> IndexedDB migration for larger archives</li>\n<li><input type=\"checkbox\" disabled /> Export archive as Markdown or JSON</li>\n<li><input type=\"checkbox\" disabled /> Custom term definitions (bring your own X-Ray glossary)</li>\n<li><input type=\"checkbox\" disabled /> Dark mode (ink-on-black, not blue-dark)</li>\n</ul>\n<h3 id=\"readme-later--v20\">Later — v2.0</h3>\n<ul>\n<li><input type=\"checkbox\" disabled /> Chrome / Edge extension with one-click \"Read in CalmReader\"</li>\n<li><input type=\"checkbox\" disabled /> Tauri desktop app (Windows, Mac, Linux) — ~8MB, launches in under 1s</li>\n<li><input type=\"checkbox\" disabled /> Android app via Capacitor</li>\n<li><input type=\"checkbox\" disabled /> iOS app via Capacitor</li>\n<li><input type=\"checkbox\" disabled /> Cross-device sync (optional, end-to-end encrypted, self-hostable)</li>\n</ul>\n<h3 id=\"readme-someday--v30\">Someday — v3.0</h3>\n<ul>\n<li><input type=\"checkbox\" disabled /> Expandable X-Ray glossary (domain-specific dictionaries)</li>\n<li><input type=\"checkbox\" disabled /> Spaced repetition surfacing from Reflection Archive</li>\n<li><input type=\"checkbox\" disabled /> Reading session statistics (time, recall score) — opt-in, local only</li>\n<li><input type=\"checkbox\" disabled /> Collaborative margin notes (book clubs)</li>\n</ul>\n<hr />"
-          },
-          {
-            "id": "readme-contributing",
-            "title": "Contributing",
-            "kind": "meta",
-            "html": "<h2 id=\"readme-contributing\">Contributing</h2>\n<p>Contributions are welcome. CalmReader is a small, focused project — please keep that spirit in mind when proposing changes.</p>\n<h3 id=\"readme-before-you-open-a-pr\">Before You Open a PR</h3>\n<ul>\n<li>Read the <a href=\"#readme-philosophy\">Philosophy</a> section. Features that add friction, gamification, or distraction will not be merged — even if they're well-implemented.</li>\n<li>Open an issue first for anything beyond a small bug fix. Discuss the shape of the change before writing code.</li>\n<li>Prefer editing existing files over adding new ones. Prefer simpler over more abstract.</li>\n</ul>\n<h3 id=\"readme-development-workflow\">Development Workflow</h3>\n<pre><code class=\"language-bash\"># Fork the repository and clone your fork\ngit clone https://github.com/yourusername/calmreader.git\n\n# Create a feature branch\ngit checkout -b feature/your-feature-name\n\n# Make your changes, then run checks\npnpm check\n\n# Commit with a clear message\ngit commit -m \"feat: add custom glossary support for X-Ray terms\"\n\n# Push and open a pull request\ngit push origin feature/your-feature-name\n</code></pre>\n<h3 id=\"readme-what-we-welcome\">What We Welcome</h3>\n<ul>\n<li>Bug fixes</li>\n<li>Accessibility improvements</li>\n<li>New X-Ray term definitions (edit <code>src/lib/terms.js</code>)</li>\n<li>New Socratic prompts (edit <code>src/lib/prompts.js</code>)</li>\n<li>Performance improvements</li>\n<li>Documentation improvements</li>\n<li>Platform-specific shell work (extension, desktop, mobile)</li>\n</ul>\n<h3 id=\"readme-what-belongs-in-a-fork\">What Belongs in a Fork</h3>\n<ul>\n<li>Sync to a cloud service (unless privacy-preserving and opt-in)</li>\n<li>Social features (sharing, public profiles)</li>\n<li>AI-generated summaries or insights</li>\n<li>Gamification of any kind</li>\n</ul>\n<hr />"
-          },
-          {
-            "id": "readme-acknowledgements",
-            "title": "Acknowledgements",
-            "kind": "meta",
-            "html": "<h2 id=\"readme-acknowledgements\">Acknowledgements</h2>\n<p>CalmReader draws on ideas from people who thought seriously about attention, typography, and the design of quiet tools:</p>\n<ul>\n<li><strong>Mark Weiser &amp; John Seely Brown</strong> — <a href=\"https://calmtech.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Calm Technology</a> (1995)</li>\n<li><strong>The Braille Institute</strong> — <a href=\"https://brailleinstitute.org/freefont\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Atkinson Hyperlegible</a> typeface</li>\n<li><strong>Google Fonts / Type Together</strong> — <a href=\"https://fonts.google.com/specimen/Literata\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Literata</a> typeface</li>\n<li><strong>Amber Thomas</strong> and the Readwise team — for proving that serious reading tools have an audience</li>\n</ul>\n<hr />"
-          },
-          {
-            "id": "readme-license",
-            "title": "License",
-            "kind": "license",
-            "html": "<h2 id=\"readme-license\">License</h2>\n<p>MIT License — see <a href=\"https://github.com/Soham-o/CalmReader/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">LICENSE</a> for details.</p>\n<p>You are free to use, modify, and distribute CalmReader. If you build something with it, the only thing we'd ask is that you keep the spirit of the project intact: no dark patterns, no engagement optimization, no noise.</p>\n<hr />\n<div align=\"center\">\n\n<p><em>\"A page that disappears is the highest compliment a reading tool can receive.\"</em></p>\n<p><strong><a href=\"#readme-\">Try CalmReader →</a></strong></p>\n</div>"
-          }
-        ],
-        "highlights": {
-          "overview": "Most reading tools are built to keep you reading more. CalmReader is built to help you understand better — one passage at a time, without notifications, streaks, or noise.",
-          "problem": "Most reading software optimizes for one metric: time on screen. The result is an environment filled with progress bars, streaks, recommendation feeds, and pop-up encouragement — tools designed to retain your attention, not support your comprehension.",
-          "features": []
-        },
-        "excerpt": "Most reading tools are built to keep you reading more. CalmReader is built to help you understand better — one passage at a time, without notifications, streaks, or noise.",
-        "truncated": false,
-        "demoLinks": [],
-        "summary": "Most reading tools are built to keep you reading more. CalmReader is built to help you understand better — one passage at a time, without notifications, streaks, or noise.",
-        "summaryFrom": "overview",
-        "tagline": "Read deeply. Think clearly. Remember what matters.",
-        "images": [
-          "https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/import.png",
-          "https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/reading.png",
-          "https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/socratic.png",
-          "https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/ledger.png",
-          "https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/archive.png",
-          "https://raw.githubusercontent.com/Soham-o/CalmReader/main/docs/screenshots/mobile.png"
-        ]
-      },
-      "nameHistory": []
-    },
-    {
-      "id": 1222658746,
-      "slug": "voteros",
-      "name": "voteros",
-      "displayName": "Voteros",
-      "fullName": "Soham-o/voteros",
-      "owner": "Soham-o",
-      "url": "https://github.com/Soham-o/voteros",
-      "description": "",
-      "summary": "An interactive civic-information project focused on explaining electoral processes and helping users explore election-related information.",
-      "summaryText": "An interactive civic-information project focused on explaining electoral processes and helping users explore election-related information.",
-      "summarySource": "override",
-      "category": "",
-      "featured": false,
-      "curated": false,
-      "autonomous": false,
-      "order": null,
-      "topics": [],
-      "language": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 23989,
-          "pct": 98.7
-        },
-        {
-          "name": "Dockerfile",
-          "bytes": 184,
-          "pct": 0.8
-        },
-        {
-          "name": "CSS",
-          "bytes": 135,
-          "pct": 0.6
-        }
-      ],
-      "tech": [
-        {
-          "name": "Python",
-          "source": "language"
-        },
-        {
-          "name": "Streamlit",
-          "source": "manifest"
-        },
-        {
-          "name": "Matplotlib",
-          "source": "manifest"
-        },
-        {
-          "name": "NumPy",
-          "source": "manifest"
-        },
-        {
-          "name": "Gemini API",
-          "source": "manifest"
-        },
-        {
-          "name": "Docker",
-          "source": "file"
-        }
-      ],
-      "license": null,
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "hasIssues": true,
-      "archived": false,
-      "isTemplate": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "createdAt": "2026-04-27T15:23:40Z",
-      "updatedAt": "2026-04-27T15:37:50Z",
-      "pushedAt": "2026-04-27T15:37:46Z",
-      "homepage": "",
-      "demo": null,
-      "image": {
-        "url": "https://via.placeholder.com/1200x300/0E1117/00FFFF?text=VoterOS:+The+Civic+Journey+Engine",
-        "source": "readme"
-      },
-      "releases": [],
-      "latestRelease": null,
-      "readmeStatus": "ok",
-      "readme": {
-        "path": "README.md",
-        "htmlUrl": "https://github.com/Soham-o/voteros/blob/main/README.md",
-        "overviewHtml": "<div align=\"center\">\n  \n  <img src=\"https://via.placeholder.com/1200x300/0E1117/00FFFF?text=VoterOS:+The+Civic+Journey+Engine\" alt=\"VoterOS Banner\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n\n  <h1>🗳️ VoterOS</h1>\n  <p><b>The Civic Journey Engine</b></p>\n  <p><em>\"Elections are not failing due to a lack of systems, but due to a lack of clarity.\"</em></p>\n\n<p>  <a href=\"https://ai.google.dev/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&amp;logo=google&amp;logoColor=white\" alt=\"Google Gemini\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a>\n  <a href=\"https://cloud.google.com/run\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/Google_Cloud_Run-4285F4?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=white\" alt=\"Google Cloud Run\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a>\n  <a href=\"https://streamlit.io/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white\" alt=\"Streamlit\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a>\n  <a href=\"https://python.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://img.shields.io/badge/Python_3.9+-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white\" alt=\"Python\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a></p>\n  <br />\n\n<p>  <strong><a href=\"#readme-\">Live Demo on Cloud Run</a> • <a href=\"#readme-\">Watch the Pitch Video</a> • <a href=\"#readme-\">Read the Docs</a></strong></p>\n</div>\n\n<hr />",
-        "sections": [
-          {
-            "id": "readme--the-vision",
-            "title": "🎯 The Vision",
-            "kind": "about",
-            "html": "<h2 id=\"readme--the-vision\">🎯 The Vision</h2>\n<p><strong>VoterOS</strong> is an interactive, AI-powered system designed to demystify the electoral process. It shifts civic engagement from reactive searching to <strong>proactive orchestration</strong>. By combining a predictive rules engine with <strong>Google Gemini’s</strong> natural language reasoning, VoterOS provides every citizen with a personalized, visual, and highly actionable voting roadmap.</p>\n<blockquote>\n<p><strong>Hackathon Alignment:</strong> We built an assistant that doesn't just answer questions, but helps users <em>understand</em> the election process, timelines, and steps through an interactive, visual, and easy-to-follow dashboard.</p>\n</blockquote>\n<hr />"
-          },
-          {
-            "id": "readme--why-voteros-is-not-a-chatbot",
-            "title": "🛑 Why VoterOS is NOT a Chatbot",
-            "kind": "problem",
-            "html": "<h2 id=\"readme--why-voteros-is-not-a-chatbot\">🛑 Why VoterOS is NOT a Chatbot</h2>\n<p>Standard AI chatbots fail in civic tech because they rely on the user to know what to ask. VoterOS flips the script:</p>\n<table>\n<thead>\n<tr>\n<th align=\"left\">Feature</th>\n<th align=\"left\">Standard Chatbot</th>\n<th align=\"left\">VoterOS 🚀</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"left\"><strong>Interaction Flow</strong></td>\n<td align=\"left\">Waits for the user to ask the right question</td>\n<td align=\"left\"><strong>Proactively guides</strong> the user to ensure critical steps aren't missed</td>\n</tr>\n<tr>\n<td align=\"left\"><strong>Data Delivery</strong></td>\n<td align=\"left\">Pastes links to heavy FAQ PDFs</td>\n<td align=\"left\">Distills rules into <strong>decision support</strong> (e.g., \"Submit Form 8\")</td>\n</tr>\n<tr>\n<td align=\"left\"><strong>Learning Style</strong></td>\n<td align=\"left\">Relies on walls of text</td>\n<td align=\"left\">Uses <strong>visual learning</strong> (progress bars, traffic curves, checklists)</td>\n</tr>\n</tbody></table>\n<hr />"
-          },
-          {
-            "id": "readme--core-features",
-            "title": "✨ Core Features",
-            "kind": "features",
-            "html": "<h2 id=\"readme--core-features\">✨ Core Features</h2>\n<h3 id=\"readme--1-the-scenario-simulator-what-if\">🧪 1. The Scenario Simulator (\"What if...?\")</h3>\n<p>The standout feature. Users can test edge cases in a safe, visual environment:</p>\n<ul>\n<li>📉 <strong>\"What if I miss the registration deadline?\"</strong> → Explains immediate disqualification.</li>\n<li>⏰ <strong>\"What if I go at 10 AM?\"</strong> → Triggers peak-hour congestion warnings &amp; suggests alternatives.</li>\n<li>🪪 <strong>\"What if I lost my EPIC card?\"</strong> → Highlights alternative verification paths without resetting progress.</li>\n</ul>\n<h3 id=\"readme--2-hybrid-ai-copilot-gemini-powered\">🧠 2. Hybrid AI Copilot (Gemini-Powered)</h3>\n<p>A conversational interface that feels human but acts systematically. It parses user intent, cross-references it with electoral rules, and guides the user forward.</p>\n<h3 id=\"readme--3-dynamic-voting-timeline\">🚇 3. Dynamic Voting Timeline</h3>\n<p>A visual flowchart (Subway Map) that maps the user's journey. It highlights the current step and visually branches when alternative paths (like Form 8 for relocation) are required.</p>\n<h3 id=\"readme--4-voter-readiness--confidence-engine\">📊 4. Voter Readiness &amp; Confidence Engine</h3>\n<p>A real-time progress metric (0-100%). The system explicitly flags missing requirements (e.g., <em>Address Verification Pending</em>) and provides the immediate next action.</p>\n<h3 id=\"readme--5-smart-form-recommender--id-builder\">📑 5. Smart Form Recommender &amp; ID Builder</h3>\n<p>Dynamically advises users on the exact documentation needed. Automatically detects if a user requires <strong>Form 6</strong> (New Voter), <strong>Form 8</strong> (Relocation), or <strong>Form 6A</strong> (Overseas Indian).</p>\n<h3 id=\"readme--6-crowd-prediction-engine\">📈 6. Crowd Prediction Engine</h3>\n<p>A predictive bimodal curve highlighting anticipated peak wait times at the polling booth, recommending personalized \"Green Zone\" voting windows.</p>\n<hr />"
-          },
-          {
-            "id": "readme--system-architecture",
-            "title": "🏗️ System Architecture",
-            "kind": "architecture",
-            "html": "<h2 id=\"readme--system-architecture\">🏗️ System Architecture</h2>\n<p>VoterOS utilizes a <strong>Hybrid Intelligence Architecture</strong> to guarantee enterprise-grade stability during critical civic events.</p>\n<pre><code class=\"language-mermaid\">graph TD;\n    A[User Input] --&gt; B[Streamlit UI];\n    B --&gt; C{Hybrid Engine};\n    C --&gt;|State &amp; Routing| D[Rule-Based Python Engine];\n    C --&gt;|Natural Conversation| E[Google Gemini Pro API];\n    D --&gt; F[Visual Dashboard Update];\n    E --&gt; G[Chat Copilot Update];\n</code></pre>\n<p>Rule-Based Decision Engine (llm_logic.py): Acts as the \"Safety Net.\" It strictly governs state updates (Progress, Milestones, Forms) to ensure the UI never hallucinates or crashes due to LLM unpredictability.</p>\n<p>Google Vertex AI / Gemini Integration: Acts as the \"Voice.\" It ingests the structured system context and generates natural, empathetic, and highly clear user-facing responses.</p>\n<p>Streamlit Frontend: A highly modular, responsive dashboard utilizing custom HTML/CSS for premium visual components.</p>\n<p>🔍 Sample Use Cases\n📍 The Relocation Scenario</p>\n<p>User: \"I just moved to a new city.\"</p>\n<p>VoterOS: Detects the constituency mismatch. Halts the standard timeline. Triggers an \"Alternate Path Activated\" alert. Instructs the user to submit Form 8 before attempting to vote.</p>\n<p>🪪 The Missing Document Scenario</p>\n<p>User: \"I don't have my Voter ID.\"</p>\n<p>VoterOS: Blocks the Readiness Score from reaching 100%. Generates a visual warning and lists approved alternative IDs (Aadhaar, Passport, PAN) required for the Presiding Officer.</p>\n<p>🛠️ Quick Start (Run Locally)\nPrerequisites: Python 3.9+ and a Google Gemini API Key.</p>\n<ol>\n<li>Clone the repository:</li>\n</ol>\n<p>Bash\ngit clone <a href=\"https://github.com/yourusername/voter_os_project.git\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://github.com/yourusername/voter_os_project.git</a>\ncd voter_os_project\n2. Install dependencies:</p>\n<p>Bash\npip install -r requirements.txt\n3. Configure API Keys:\nCreate a .streamlit/secrets.toml file in the root directory and add your Gemini key:</p>\n<p>Ini, TOML\nGEMINI_API_KEY = \"your_actual_api_key_here\"\n4. Run the application:</p>\n<p>Bash\nstreamlit run main.py\n☁️ Deployment\nVoterOS is containerized and deployed via Google Cloud Run for high availability and scalable performance during high-traffic election cycles.</p>\n<p><a href=\"https://voteros-app-805910938723.asia-south1.run.app/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">(See Dockerfile for containerization specifics).</a></p>"
-          }
-        ],
-        "highlights": {
-          "overview": "VoterOS is an interactive, AI-powered system designed to demystify the electoral process. It shifts civic engagement from reactive searching to proactive orchestration.",
-          "problem": "Standard AI chatbots fail in civic tech because they rely on the user to know what to ask. VoterOS flips the script:",
-          "features": [
-            "📉 \"What if I miss the registration deadline?\" → Explains immediate disqualification.",
-            "⏰ \"What if I go at 10 AM?\" → Triggers peak-hour congestion warnings & suggests alternatives.",
-            "🪪 \"What if I lost my EPIC card?\" → Highlights alternative verification paths without resetting progress."
-          ]
-        },
-        "excerpt": "VoterOS is an interactive, AI-powered system designed to demystify the electoral process. It shifts civic engagement from reactive searching to proactive orchestration.",
-        "truncated": false,
-        "demoLinks": [],
-        "summary": "VoterOS is an interactive, AI-powered system designed to demystify the electoral process. It shifts civic engagement from reactive searching to proactive orchestration.",
-        "summaryFrom": "🎯 The Vision",
-        "tagline": "The Civic Journey Engine",
-        "images": [
-          "https://via.placeholder.com/1200x300/0E1117/00FFFF?text=VoterOS:+The+Civic+Journey+Engine"
-        ]
-      },
-      "nameHistory": []
-    },
-    {
-      "id": 1068386786,
-      "slug": "task-manager",
-      "name": "Task_Manager",
-      "displayName": "Task Manager",
-      "fullName": "Soham-o/Task_Manager",
-      "owner": "Soham-o",
-      "url": "https://github.com/Soham-o/Task_Manager",
-      "description": "Turn your to-do list into a command center with My Tasks.  After a quick sign-up, your personal dashboard is ready for you to add, edit, and organize your tasks. The magic is in the perspective: get a clean summary with the List View, or map out your strategy on the visual Board View. Switch between them anytime to match your workflow.",
-      "summary": "A task-management web app with list and board views for adding, editing, and organizing tasks.",
-      "summaryText": "A task-management web app with list and board views for adding, editing, and organizing tasks.",
-      "summarySource": "override",
-      "category": "Productivity Tool",
-      "featured": false,
-      "curated": false,
-      "autonomous": false,
-      "order": null,
-      "topics": [],
-      "language": "HTML",
-      "languages": [
-        {
-          "name": "HTML",
-          "bytes": 22411,
-          "pct": 41.7
-        },
-        {
-          "name": "JavaScript",
-          "bytes": 17511,
-          "pct": 32.5
-        },
-        {
-          "name": "CSS",
-          "bytes": 13883,
-          "pct": 25.8
-        }
-      ],
-      "tech": [
-        {
-          "name": "HTML",
-          "source": "language"
-        },
-        {
-          "name": "JavaScript",
-          "source": "language"
-        },
-        {
-          "name": "CSS",
-          "source": "language"
-        }
-      ],
-      "license": null,
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "hasIssues": true,
-      "archived": false,
-      "isTemplate": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "createdAt": "2025-10-02T09:59:58Z",
-      "updatedAt": "2026-02-15T13:54:54Z",
-      "pushedAt": "2026-02-15T13:54:51Z",
-      "homepage": "",
-      "demo": null,
-      "image": {
-        "url": "Image-Doc/p1.png",
-        "source": "override"
-      },
-      "releases": [],
-      "latestRelease": null,
-      "readmeStatus": "ok",
-      "readme": {
-        "path": "README.md",
-        "htmlUrl": "https://github.com/Soham-o/Task_Manager/blob/main/README.md",
-        "overviewHtml": "<div align=\"center\">\n\n  <h1>\n    M Y _ T A S K S\n  </h1>\n\n  <p>\n    <em>A privacy-first, zero-latency task manager that lives entirely in your browser.</em>\n  </p>\n\n  <p>\n    <img src=\"https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n    <img src=\"https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n    <img src=\"https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n    <img src=\"https://img.shields.io/badge/Storage-Local_Only-lightgrey?style=for-the-badge&amp;logo=database&amp;logoColor=black\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </p>\n\n  <br />\n\n<p>  <a href=\"#readme--quick-start\"><strong>⚡ Quick Start</strong></a>\n  <span>  •  </span>\n  <a href=\"#readme--features\"><strong>✨ Features</strong></a>\n  <span>  •  </span>\n  <a href=\"#readme--under-the-hood\"><strong>🔧 Under the Hood</strong></a></p>\n</div>\n\n<br />",
-        "sections": [
-          {
-            "id": "readme--features",
-            "title": "✨ Features",
-            "kind": "features",
-            "html": "<h2 id=\"readme--features\">✨ Features</h2>\n<p>We stripped away the bloat. No servers. No cloud syncing lag. Just you and your productivity.</p>\n<table>\n<thead>\n<tr>\n<th align=\"left\">Feature</th>\n<th align=\"left\">Description</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"left\"><strong>🎨 Dual Views</strong></td>\n<td align=\"left\">Switch instantly between a standard <strong>List View</strong> and a Kanban-style <strong>Board View</strong> (Todo / Doing / Done).</td>\n</tr>\n<tr>\n<td align=\"left\"><strong>🔐 Local Auth</strong></td>\n<td align=\"left\">A simulated authentication system that keeps user data compartmentalized in <code>localStorage</code>.</td>\n</tr>\n<tr>\n<td align=\"left\"><strong>💾 Data Sovereignty</strong></td>\n<td align=\"left\">Your data never leaves your device. Export your tasks to <strong>CSV</strong> for backup, or Import them back in seconds.</td>\n</tr>\n<tr>\n<td align=\"left\"><strong>⚡ Zero Latency</strong></td>\n<td align=\"left\">Built with Vanilla JS. No frameworks, no loading spinners, no API wait times.</td>\n</tr>\n</tbody></table>\n<hr />"
-          },
-          {
-            "id": "readme--under-the-hood",
-            "title": "🔧 Under the Hood",
-            "kind": "architecture",
-            "html": "<h2 id=\"readme--under-the-hood\">🔧 Under the Hood</h2>\n<p>This project is a masterclass in <strong>Vanilla JavaScript</strong> state management.</p>\n<h3 id=\"readme-1-the-serverless-database\">1. The \"Serverless\" Database</h3>\n<p>Instead of a backend database, we utilize the browser's <code>localStorage</code> as a persistent data store.</p>\n<ul>\n<li><strong>User Data:</strong> Stored as JSON strings keyed by user email (e.g., <code>tasks_user@example.com</code>).</li>\n<li><strong>Session Management:</strong> The app checks for a <code>currentUser</code> object on load. If missing, it guards the route and redirects to <code>auth_page.html</code>.</li>\n</ul>\n<h3 id=\"readme-2-csv-importexport-engine\">2. CSV Import/Export Engine</h3>\n<p>The application includes a custom parser to handle data portability.</p>\n<pre><code class=\"language-javascript\">// From script.js\nescapeCSV(text) {\n    return text.replace(/\"/g, '\"\"'); // Handles escaped quotes automatically\n}\n</code></pre>\n<p>Quick Start\nSince this is a client-side only application, deployment is instant.</p>\n<p>Clone the Repo</p>\n<p>Bash\ngit clone <a href=\"https://github.com/Soham-o/Task_Manager/blob/main/%5Bhttps%3A//github.com/yourusername/my-tasks.git%5D(https%3A//github.com/Soham-o/Task_Manager.git)\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://github.com/yourusername/my-tasks.git</a>\nLaunch\nSimply double-click index.html to open it in your browser.</p>\n<p>Note: The app will automatically redirect you to auth_page.html if you aren't logged in.</p>\n<p>Create an Account</p>\n<p>Use any email/password (Data is stored locally on your machine).</p>\n<p>Start adding tasks!</p>\n<p>📂 Project Structure</p>\n<p>Plaintext\n.\n├── auth_page.html      # Login &amp; Signup interface</p>\n<p>├── index.html          # Main Task Dashboard (List &amp; Board views)</p>\n<p>├── script.js           # Core logic (Auth guard, CRUD operations, CSV handling)</p>\n<p>└── styles.css          # Custom styling (Protest Guerrilla font, Responsive grid)</p>\n<div align=\"center\">\n<sub>Built with Vanilla JS • No Frameworks Required</sub>\n</div>"
-          }
-        ],
-        "highlights": {
-          "overview": "We stripped away the bloat. No servers. No cloud syncing lag. Just you and your productivity.",
-          "problem": "",
-          "features": []
-        },
-        "excerpt": "We stripped away the bloat. No servers. No cloud syncing lag. Just you and your productivity.",
-        "truncated": false,
-        "demoLinks": [],
-        "summary": "We stripped away the bloat. No servers. No cloud syncing lag. Just you and your productivity.",
-        "summaryFrom": "✨ Features",
-        "tagline": "A privacy-first, zero-latency task manager that lives entirely in your browser.",
-        "images": []
-      },
-      "nameHistory": []
-    },
-    {
-      "id": 1031344132,
-      "slug": "spotify-songs-genre-segmentation",
-      "name": "Spotify_Songs_Genre_Segmentation",
-      "displayName": "Spotify Songs Genre Segmentation",
-      "fullName": "Soham-o/Spotify_Songs_Genre_Segmentation",
-      "owner": "Soham-o",
-      "url": "https://github.com/Soham-o/Spotify_Songs_Genre_Segmentation",
-      "description": "The project blends music and data science, offering an engaging way to apply machine learning in a real-world context. It’s perfect for data enthusiasts who want to work with tangible and relatable data while also exploring how algorithms interpret patterns in music.  Using Python Pandas, NumPy, Matplotlib, Seaborn ,Scikit-learn in Jupyter Notebook",
-      "summary": "A data-science notebook that explores audio features of Spotify tracks and groups songs using machine-learning techniques.",
-      "summaryText": "A data-science notebook that explores audio features of Spotify tracks and groups songs using machine-learning techniques.",
-      "summarySource": "override",
-      "category": "",
-      "featured": false,
-      "curated": false,
-      "autonomous": false,
-      "order": null,
-      "topics": [],
-      "language": "Jupyter Notebook",
-      "languages": [
-        {
-          "name": "Jupyter Notebook",
-          "bytes": 755349,
-          "pct": 100
-        }
-      ],
-      "tech": [
-        {
-          "name": "Jupyter Notebook",
-          "source": "language"
-        }
-      ],
-      "license": null,
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "hasIssues": true,
-      "archived": false,
-      "isTemplate": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "createdAt": "2025-08-03T14:45:54Z",
-      "updatedAt": "2026-02-15T13:40:45Z",
-      "pushedAt": "2026-02-15T13:40:41Z",
-      "homepage": "",
-      "demo": null,
-      "image": {
-        "url": "https://storage.googleapis.com/pr-newsroom-wp/1/2018/11/Spotify_Logo_RGB_Green.png",
-        "source": "readme"
-      },
-      "releases": [],
-      "latestRelease": null,
-      "readmeStatus": "ok",
-      "readme": {
-        "path": "README.md",
-        "htmlUrl": "https://github.com/Soham-o/Spotify_Songs_Genre_Segmentation/blob/main/README.md",
-        "overviewHtml": "<div align=\"center\">\n\n  <img src=\"https://storage.googleapis.com/pr-newsroom-wp/1/2018/11/Spotify_Logo_RGB_Green.png\" alt=\"logo\" width=\"200\" height=\"auto\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <h1>Spotify Genre Segmentation &amp; Recommendation</h1>\n  \n  <p>\n    An Unsupervised Machine Learning project that clusters songs based on audio features and builds a recommendation engine.\n  </p>\n  \n  \n<p>\n  <a href=\"https://www.python.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n    <img src=\"https://img.shields.io/badge/Python-3.8+-blue.svg?style=for-the-badge&amp;logo=python&amp;logoColor=white\" alt=\"Python\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </a>\n  <a href=\"https://scikit-learn.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n    <img src=\"https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&amp;logo=scikit-learn&amp;logoColor=white\" alt=\"Scikit Learn\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </a>\n  <a href=\"https://seaborn.pydata.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n    <img src=\"https://img.shields.io/badge/Seaborn-Stats-blue?style=for-the-badge&amp;logo=pandas&amp;logoColor=white\" alt=\"Seaborn\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </a>\n</p>\n\n<h4>\n    <a href=\"#readme--system-architecture\">View Architecture</a>\n  <span> · </span>\n    <a href=\"#readme--installation\">Installation</a>\n  <span> · </span>\n    <a href=\"#readme--results\">View Results</a>\n</h4>\n\n</div>\n\n<br />\n\n<ul>\n<li><a href=\"#readme--overview\">📍 Overview</a></li>\n<li><a href=\"#readme--methodology\">🧠 Methodology</a></li>\n<li><a href=\"#readme--system-architecture\">📐 System Architecture</a></li>\n<li><a href=\"#readme--project-structure\">📂 Project Structure</a></li>\n<li><a href=\"#readme--installation--usage\">🚀 Installation &amp; Usage</a></li>\n<li><a href=\"#readme--visualizations\">📊 Visualizations</a></li>\n</ul>\n<hr />",
-        "sections": [
-          {
-            "id": "readme--overview",
-            "title": "📍 Overview",
-            "kind": "about",
-            "html": "<h2 id=\"readme--overview\">📍 Overview</h2>\n<p>This project analyzes a dataset of Spotify tracks to identify distinct clusters of songs based on their audio characteristics (e.g., danceability, energy, acousticness). </p>\n<p>By applying <strong>Principal Component Analysis (PCA)</strong> for dimensionality reduction and <strong>K-Means Clustering</strong>, we segment songs into groups. These clusters are then used to power a <strong>Content-Based Recommendation System</strong> that suggests songs mathematically similar to a user's input.</p>\n<h4 id=\"readme-key-features\">Key Features</h4>\n<table>\n<thead>\n<tr>\n<th align=\"left\">🔍 Exploratory Analysis</th>\n<th align=\"left\">🤖 Machine Learning</th>\n<th align=\"left\">🎵 Recommendation</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"left\"><strong>Correlation Heatmaps:</strong> <br />Identify relationships between audio features.</td>\n<td align=\"left\"><strong>PCA:</strong> <br />Reduces high-dimensional data for visualization.</td>\n<td align=\"left\"><strong>Cluster Matching:</strong> <br />Finds songs within the same geometric cluster.</td>\n</tr>\n<tr>\n<td align=\"left\"><strong>Distribution Plots:</strong> <br />Analyze the spread of genres and audio attributes.</td>\n<td align=\"left\"><strong>K-Means:</strong> <br />Segments songs into 5 distinct genre/style clusters.</td>\n<td align=\"left\"><strong>Similarity Check:</strong> <br />Filters recommendations based on feature proximity.</td>\n</tr>\n</tbody></table>\n<hr />"
-          },
-          {
-            "id": "readme--methodology",
-            "title": "🧠 Methodology",
-            "kind": "other",
-            "html": "<h2 id=\"readme--methodology\">🧠 Methodology</h2>\n<p>The project follows a standard Data Science pipeline:</p>\n<ol>\n<li><strong>Data Preprocessing:</strong> * Removal of duplicates and missing values.<ul>\n<li>Dropping non-numeric identifiers (<code>track_id</code>, <code>track_uri</code>, etc.).</li>\n</ul>\n</li>\n<li><strong>Feature Standardization:</strong> * Uses <code>StandardScaler</code> to normalize features (Mean=0, Std=1) so that high-magnitude features (like Loudness) don't dominate the distance calculations.</li>\n<li><strong>Dimensionality Reduction:</strong><ul>\n<li><strong>PCA (Principal Component Analysis)</strong> is applied to compress the 9 audio features into 2 primary components for visualization purposes.</li>\n</ul>\n</li>\n<li><strong>Clustering:</strong><ul>\n<li><strong>K-Means Algorithm</strong> groups the data into 5 clusters (<code>k=5</code>).</li>\n<li>$$\\text{Minimize } \\sum_{i=1}^{k} \\sum_{x \\in S_i} || x - \\mu_i ||^2$$</li>\n</ul>\n</li>\n</ol>\n<hr />"
-          },
-          {
-            "id": "readme--system-architecture",
-            "title": "📐 System Architecture",
-            "kind": "architecture",
-            "html": "<h2 id=\"readme--system-architecture\">📐 System Architecture</h2>\n<pre><code class=\"language-mermaid\">flowchart LR\n    subgraph Input\n    A[Raw Dataset] --&gt; B(Data Cleaning)\n    end\n\n    subgraph Feature Engineering\n    B --&gt; C[Feature Selection]\n    C --&gt;|Danceability, Energy, etc.| D[StandardScaler]\n    end\n\n    subgraph Modeling\n    D --&gt; E[PCA Reduction]\n    D --&gt; F[K-Means Clustering]\n    E --&gt; G[2D Visualization]\n    F --&gt; H[Cluster Labels]\n    end\n\n    subgraph Output\n    H --&gt; I{Recommendation Engine}\n    I --&gt;|Input Song| J[Output Top 5 Similar Songs]\n    end\n</code></pre>\n<p>Project Structure\nPlaintext</p>\n<p>├── spotify_analysis.ipynb      # Main Jupyter Notebook (or .py script) containing all logic</p>\n<p>├── spotify dataset.csv         # Source data (ensure this is in root)</p>\n<p>├── requirements.txt            # Python dependencies</p>\n<p>└── README.md                   # Project documentation</p>\n<p>Installation &amp; Usage</p>\n<ol>\n<li>Clone the Repository\nBash\ngit clone <a href=\"https://github.com/Soham-o/Spotify_Songs_Genre_Segmentation/blob/main/%5Bhttps%3A//github.com/your-username/spotify-genre-segmentation.git%5D(https%3A//github.com/Soham-o/Spotify_Songs_Genre_Segmentation.git)\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://github.com/your-username/spotify-genre-segmentation.git</a>\ncd spotify-genre-segmentation</li>\n<li>Install Dependencies\nBash\npip install -r requirements.txt</li>\n<li>Run the Analysis\nIf using the Python script:</li>\n</ol>\n<p>Bash\npython spotify_analysis.py\n4. Get Recommendations\nTo use the recommendation function inside the script/notebook:</p>\n<p>Python</p>"
-          },
-          {
-            "id": "readme-example-usage",
-            "title": "Example Usage",
-            "kind": "usage",
-            "html": "<h2 id=\"readme-example-usage\">Example Usage</h2>\n<p>rec = recommend_songs('Shape of You', df_final)\nprint(rec)\n📊 Visualizations\nThe script generates several key insights:</p>\n<p>Feature Distributions: Histograms showing the spread of Audio Features.</p>\n<p>Correlation Matrix: A heatmap displaying how features like Energy and Loudness are positively correlated, while Acousticness and Energy are negatively correlated.</p>\n<p>PCA Cluster Plot: A scatter plot visualizing how the K-Means algorithm has grouped the songs in 2D space.</p>\n<div align=\"center\">\n<p>\nBuilt with ❤️ using Python, Scikit-Learn, and Pandas\n</p>\n</div>"
-          }
-        ],
-        "highlights": {
-          "overview": "An Unsupervised Machine Learning project that clusters songs based on audio features and builds a recommendation engine.",
-          "problem": "",
-          "features": []
-        },
-        "excerpt": "An Unsupervised Machine Learning project that clusters songs based on audio features and builds a recommendation engine.",
-        "truncated": false,
-        "demoLinks": [],
-        "summary": "An Unsupervised Machine Learning project that clusters songs based on audio features and builds a recommendation engine.",
-        "summaryFrom": "overview",
-        "tagline": "",
-        "images": [
-          "https://storage.googleapis.com/pr-newsroom-wp/1/2018/11/Spotify_Logo_RGB_Green.png"
-        ]
-      },
-      "nameHistory": []
-    },
-    {
-      "id": 1026537848,
-      "slug": "movie-recommender-system",
-      "name": "Movie_Recommender_System",
-      "displayName": "Movie Recommender System",
-      "fullName": "Soham-o/Movie_Recommender_System",
-      "owner": "Soham-o",
-      "url": "https://github.com/Soham-o/Movie_Recommender_System",
-      "description": "A movie recommendation system built using Python and Streamlit library.",
-      "summary": "A content-based movie recommender using bag-of-words features and cosine similarity, with a Streamlit interface and the TMDB 5000 dataset.",
-      "summaryText": "A content-based movie recommender using bag-of-words features and cosine similarity, with a Streamlit interface and the TMDB 5000 dataset.",
-      "summarySource": "override",
-      "category": "ML · Recommender System",
-      "featured": false,
-      "curated": false,
-      "autonomous": false,
-      "order": null,
-      "topics": [],
-      "language": "Jupyter Notebook",
-      "languages": [
-        {
-          "name": "Jupyter Notebook",
-          "bytes": 930646,
-          "pct": 99.8
-        },
-        {
-          "name": "Python",
-          "bytes": 1924,
-          "pct": 0.2
-        }
-      ],
-      "tech": [
-        {
-          "name": "Jupyter Notebook",
-          "source": "language"
-        }
-      ],
-      "license": null,
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "hasIssues": true,
-      "archived": false,
-      "isTemplate": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "createdAt": "2025-07-26T05:00:34Z",
-      "updatedAt": "2026-02-15T05:16:34Z",
-      "pushedAt": "2026-02-15T05:16:31Z",
-      "homepage": "",
-      "demo": null,
-      "image": {
-        "url": "Image-Doc/p4.png",
-        "source": "override"
-      },
-      "releases": [],
-      "latestRelease": null,
-      "readmeStatus": "ok",
-      "readme": {
-        "path": "README.md",
-        "htmlUrl": "https://github.com/Soham-o/Movie_Recommender_System/blob/main/README.md",
-        "overviewHtml": "<div align=\"center\">\n\n  <img src=\"https://cdn-icons-png.flaticon.com/512/2503/2503508.png\" alt=\"logo\" width=\"100\" height=\"auto\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  <h1>Movie Recommendation Engine</h1>\n  \n  <p>\n    A Content-Based Machine Learning System that recommends movies similar to your favorites.\n  </p>\n  \n  \n<p>\n  <a href=\"https://www.python.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n    <img src=\"https://img.shields.io/badge/Python-3.8+-blue.svg?style=for-the-badge&amp;logo=python&amp;logoColor=white\" alt=\"Python\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </a>\n  <a href=\"https://streamlit.io/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n    <img src=\"https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white\" alt=\"Streamlit\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </a>\n  <a href=\"https://scikit-learn.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n    <img src=\"https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&amp;logo=scikit-learn&amp;logoColor=white\" alt=\"Scikit Learn\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </a>\n  <a href=\"https://pandas.pydata.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n    <img src=\"https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white\" alt=\"Pandas\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n  </a>\n</p>\n\n<h4>\n    <a href=\"#readme--system-architecture\">View Architecture</a>\n  <span> · </span>\n    <a href=\"#readme--installation\">Installation</a>\n  <span> · </span>\n    <a href=\"#readme--demo\">View Demo</a>\n</h4>\n\n</div>\n\n<br />\n\n<hr />",
-        "sections": [
-          {
-            "id": "readme--overview",
-            "title": "📍 Overview",
-            "kind": "about",
-            "html": "<h2 id=\"readme--overview\">📍 Overview</h2>\n<p>This project is a <strong>Content-Based Recommendation System</strong> built using Python and Streamlit. It solves the problem of \"choice paralysis\" by analyzing metadata from the <strong>TMDB 5000 Movie Dataset</strong> to suggest movies that share narrative, thematic, or production similarities with a user's selection.</p>\n<h4 id=\"readme-key-features\">Key Features</h4>\n<table>\n<thead>\n<tr>\n<th align=\"left\">🚀 Performance</th>\n<th align=\"left\">🎨 UX/UI</th>\n<th align=\"left\">🔧 Engineering</th>\n</tr>\n</thead>\n<tbody><tr>\n<td align=\"left\"><strong>Instant Results:</strong> <br />Generates 5 recommendations in milliseconds using pre-computed similarity matrices.</td>\n<td align=\"left\"><strong>Visual Posters:</strong> <br />Fetches high-res movie posters dynamically via the TMDB API.</td>\n<td align=\"left\"><strong>Vectorization:</strong> <br />Uses <code>CountVectorizer</code> to convert text data into numerical vectors.</td>\n</tr>\n<tr>\n<td align=\"left\"><strong>Smart Filtering:</strong> <br />Filters based on a combined logic of Cast, Crew, Keywords, and Genres.</td>\n<td align=\"left\"><strong>Responsive Design:</strong> <br />Clean, mobile-friendly interface powered by Streamlit.</td>\n<td align=\"left\"><strong>Cosine Similarity:</strong> <br />Computes the geometric distance between movie vectors to find matches.</td>\n</tr>\n</tbody></table>\n<hr />"
-          },
-          {
-            "id": "readme--how-it-works",
-            "title": "🧠 How It Works",
-            "kind": "architecture",
-            "html": "<h2 id=\"readme--how-it-works\">🧠 How It Works</h2>\n<p>The engine uses <strong>Cosine Similarity</strong> to measure the distance between movies in a multi-dimensional space.</p>\n<ol>\n<li><strong>Data Cleaning:</strong> We merge the <code>Credits</code> and <code>Movies</code> datasets.</li>\n<li><strong>Feature Engineering:</strong> We create a unified <code>tags</code> column by concatenating:<ul>\n<li>Movie Overview</li>\n<li>Genres</li>\n<li>Keywords</li>\n<li>Top 3 Cast Members</li>\n<li>Director</li>\n</ul>\n</li>\n<li><strong>Vectorization:</strong> We remove stop words and apply stemming, then convert the text tags into 5000-dimensional vectors.</li>\n<li><strong>Similarity Metric:</strong> We calculate the cosine of the angle between vectors. A smaller angle implies higher similarity.</li>\n</ol>\n<p>$$\\text{Cosine Similarity}(A, B) = \\frac{A \\cdot B}{|A| |B|}$$</p>\n<hr />"
-          },
-          {
-            "id": "readme--system-architecture",
-            "title": "📐 System Architecture",
-            "kind": "architecture",
-            "html": "<h2 id=\"readme--system-architecture\">📐 System Architecture</h2>\n<p>Below is the high-level data flow pipeline, from raw CSV ingestion to frontend display.</p>\n<pre><code class=\"language-mermaid\">flowchart LR\n    subgraph Data Processing\n    A[Raw CSVs] --&gt;|Pandas| B(Data Cleaning)\n    B --&gt;|Feature Extraction| C{Tags Creation}\n    end\n\n    subgraph Model Building\n    C --&gt;|CountVectorizer| D[Vector Space]\n    D --&gt;|Cosine Similarity| E[Similarity Matrix]\n    E --&gt;|Pickle Dump| F[(Model Files)]\n    end\n\n    subgraph Frontend\n    G[User Input] --&gt;|Select Movie| H[Streamlit App]\n    H --&gt;|Load .pkl| F\n    H --&gt;|API Call| I[TMDB API]\n    I --&gt;|Return Poster| H\n    H --&gt;|Display| J[Recommendations]\n    end\n</code></pre>\n<p>├── movies_recommendation_system.ipynb  # Jupyter notebook for data training</p>\n<p>├── movies_rs.py                        # Main Streamlit application</p>\n<p>├── tmdb_5000_credits.csv               # Dataset 1: Credits</p>\n<p>├── tmdb_5000_movies.csv                # Dataset 2: Movies metadata</p>\n<p>├── movies.pkl                          # Processed dataframe (generated)</p>\n<p>├── similarity.pkl                      # Similarity matrix (generated)</p>\n<p>├── requirements.txt                    # List of dependencies</p>\n<p>└── README.md                           # Project documentation</p>\n<p>Installation &amp; Setup\nFollow these steps to set up the project locally.</p>\n<ol>\n<li>Clone the Repository\nBash\ngit clone <a href=\"https://github.com/Soham-o/Movie_Recommender_System.git\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://github.com/Soham-o/Movie_Recommender_System.git</a>.</li>\n</ol>\n<p>cd movie-recommender</p>\n<ol start=\"2\">\n<li><p>Install Dependencies\nBash\npip install -r requirements.txt</p>\n</li>\n<li><p>Generate the Models\nNote: Due to file size limits, the model files are not included in the repo. You must generate them.</p>\n</li>\n</ol>\n<p>Open movies_recommendation_system.ipynb in Jupyter Notebook.</p>\n<p>Run all cells.</p>\n<p>This will generate movies.pkl and similarity.pkl in your directory.</p>\n<ol start=\"4\">\n<li>Run the App\nBash\nstreamlit run movies_rs.py</li>\n</ol>\n<div align=\"center\">\n<p>\nBuilt with ❤️ using Python and Streamlit\n</p>\n<p>\n<a href=\"https://www.themoviedb.org/documentation/api\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">TMDB API</a> •\n<a href=\"https://streamlit.io/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Streamlit Docs</a>\n</p>\n</div>\n\n\n<h4 id=\"readme-how-to-use-this\">How to use this:</h4>\n<ol>\n<li><strong>Create a file</strong> named <code>README.md</code> in your project folder.</li>\n<li><strong>Paste</strong> the code block above into that file.</li>\n<li><strong>Customize:</strong><ul>\n<li>Replace <code>https://github.com/Soham-o/movie-recommender.git</code> with your actual repo URL.</li>\n<li>If you have screenshots of your app running, replace the <code>https://via.placeholder.com...</code> links with the actual paths to your images.</li>\n<li>Move your <code>.pkl</code> files to a <code>models/</code> folder if you want to match the structure in the readme, or update the text to match your current flat file structure.</li>\n</ul>\n</li>\n</ol>"
-          }
-        ],
-        "highlights": {
-          "overview": "A Content-Based Machine Learning System that recommends movies similar to your favorites.",
-          "problem": "",
-          "features": []
-        },
-        "excerpt": "A Content-Based Machine Learning System that recommends movies similar to your favorites.",
-        "truncated": false,
-        "demoLinks": [],
-        "summary": "A Content-Based Machine Learning System that recommends movies similar to your favorites.",
-        "summaryFrom": "overview",
-        "tagline": "",
-        "images": [
-          "https://cdn-icons-png.flaticon.com/512/2503/2503508.png"
-        ]
-      },
-      "nameHistory": []
-    },
-    {
-      "id": 1157662701,
-      "slug": "fake-news-detection",
-      "name": "Fake-News-Detection-",
-      "displayName": "Fake-News-Detection",
-      "fullName": "Soham-o/Fake-News-Detection-",
-      "owner": "Soham-o",
-      "url": "https://github.com/Soham-o/Fake-News-Detection-",
-      "description": "",
-      "summary": "A scikit-learn notebook that uses TF-IDF text features and Logistic Regression for fake-news classification.",
-      "summaryText": "A scikit-learn notebook that uses TF-IDF text features and Logistic Regression for fake-news classification.",
-      "summarySource": "override",
-      "category": "",
-      "featured": false,
-      "curated": false,
-      "autonomous": false,
-      "order": null,
-      "topics": [],
-      "language": "Jupyter Notebook",
-      "languages": [
-        {
-          "name": "Jupyter Notebook",
-          "bytes": 86623,
-          "pct": 100
-        }
-      ],
-      "tech": [
-        {
-          "name": "Jupyter Notebook",
-          "source": "language"
-        }
-      ],
-      "license": null,
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "hasIssues": true,
-      "archived": false,
-      "isTemplate": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "createdAt": "2026-02-14T05:18:58Z",
-      "updatedAt": "2026-02-14T05:33:54Z",
-      "pushedAt": "2026-02-14T05:33:51Z",
-      "homepage": "",
-      "demo": null,
-      "image": {
-        "url": "https://opengraph.githubassets.com/52c7d12b67b69fd5/Soham-o/Fake-News-Detection-",
-        "source": "social"
-      },
-      "releases": [],
-      "latestRelease": null,
-      "readmeStatus": "ok",
-      "readme": {
-        "path": "README.md",
-        "htmlUrl": "https://github.com/Soham-o/Fake-News-Detection-/blob/main/README.md",
-        "overviewHtml": "<p>A lightweight Machine Learning project to detect fake news articles using Scikit-Learn. This system uses <strong>TF-IDF (Term Frequency-Inverse Document Frequency)</strong> for feature extraction and <strong>Logistic Regression</strong> for classification, offering high accuracy with minimal computational cost.</p>",
-        "sections": [
-          {
-            "id": "readme--project-overview",
-            "title": "🚀 Project Overview",
-            "kind": "about",
-            "html": "<h2 id=\"readme--project-overview\">🚀 Project Overview</h2>\n<p>Misinformation is a growing problem in the digital age. This project builds a binary classifier to distinguish between:</p>\n<ul>\n<li><strong>Real News:</strong> Verified articles from legitimate sources.</li>\n<li><strong>Fake News:</strong> Fabricated stories intended to deceive.</li>\n</ul>"
-          },
-          {
-            "id": "readme--tech-stack",
-            "title": "🛠️ Tech Stack",
-            "kind": "stack",
-            "html": "<h2 id=\"readme--tech-stack\">🛠️ Tech Stack</h2>\n<ul>\n<li><strong>Python 3.x</strong></li>\n<li><strong>Pandas &amp; NumPy:</strong> For efficient data manipulation.</li>\n<li><strong>Scikit-Learn:</strong><ul>\n<li><code>TfidfVectorizer</code>: Converts text into numerical vectors based on word importance.</li>\n<li><code>LogisticRegression</code>: A robust linear model for binary classification.</li>\n<li><code>Pipeline</code>: Streamlines the training process.</li>\n</ul>\n</li>\n</ul>"
-          },
-          {
-            "id": "readme--dataset-structure",
-            "title": "📂 Dataset Structure",
-            "kind": "other",
-            "html": "<h2 id=\"readme--dataset-structure\">📂 Dataset Structure</h2>\n<p>The project expects two CSV files in the root directory:\n<a href=\"https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset</a></p>\n<p><em>Note: The dataset is typically sourced from the ISOT Fake News Dataset or Kaggle.</em></p>"
-          },
-          {
-            "id": "readme--installation",
-            "title": "⚙️ Installation",
-            "kind": "setup",
-            "html": "<h2 id=\"readme--installation\">⚙️ Installation</h2>\n<ol>\n<li><p><strong>Clone the repository</strong></p>\n<pre><code class=\"language-bash\">[git clone [https://github.com/Soham-o/fake-news-detection.git](https://github.com/Soham-o/fake-news-detection.git)\ncd fake-news-detection](https://github.com/Soham-o/Fake-News-Detection-.git)\n</code></pre>\n</li>\n<li><p><strong>Install Dependencies</strong>\nYou can install the required libraries using pip:</p>\n<pre><code class=\"language-bash\">pip install pandas numpy scikit-learn\n</code></pre>\n</li>\n</ol>"
-          },
-          {
-            "id": "readme--how-it-works",
-            "title": "🧠 How It Works",
-            "kind": "architecture",
-            "html": "<h2 id=\"readme--how-it-works\">🧠 How It Works</h2>\n<p>The code follows a clean 4-step pipeline:</p>\n<ol>\n<li><strong>Data Loading &amp; Cleaning:</strong><ul>\n<li>Loads the raw CSV files.</li>\n<li>Assigns labels (1 for True, 0 for Fake).</li>\n<li>Combines, shuffles, and removes duplicate entries to prevent data leakage.</li>\n</ul>\n</li>\n<li><strong>Preprocessing (TF-IDF):</strong><ul>\n<li>Converts raw text into a matrix of TF-IDF features.</li>\n<li>This statistically measures how important a word is to a document in the corpus.</li>\n</ul>\n</li>\n<li><strong>Model Training:</strong><ul>\n<li>The processed vectors are fed into a <strong>Logistic Regression</strong> classifier.</li>\n</ul>\n</li>\n<li><strong>Evaluation:</strong><ul>\n<li>Outputs the accuracy score and a detailed classification report (Precision, Recall, F1-Score).</li>\n</ul>\n</li>\n</ol>"
-          },
-          {
-            "id": "readme--usage",
-            "title": "🏃‍♂️ Usage",
-            "kind": "usage",
-            "html": "<h2 id=\"readme--usage\">🏃‍♂️ Usage</h2>\n<p>To run the project, simply execute the python script:</p>\n<pre><code class=\"language-bash\">python main.ipynb\n</code></pre>"
-          }
-        ],
-        "highlights": {
-          "overview": "A lightweight Machine Learning project to detect fake news articles using Scikit-Learn. This system uses TF-IDF (Term Frequency-Inverse Document Frequency) for feature extraction and Logistic Regression for classification, offering high accuracy with minimal computational cost.",
-          "problem": "",
-          "features": []
-        },
-        "excerpt": "A lightweight Machine Learning project to detect fake news articles using Scikit-Learn. This system uses TF-IDF (Term Frequency-Inverse Document Frequency) for feature extraction and Logistic Regression for…",
-        "truncated": false,
-        "demoLinks": [],
-        "summary": "A lightweight Machine Learning project to detect fake news articles using Scikit-Learn. This system uses TF-IDF (Term Frequency-Inverse Document Frequency) for feature extraction and Logistic Regression for classification, offering high accuracy with minimal computational cost.",
-        "summaryFrom": "overview",
-        "tagline": "",
-        "images": []
-      },
-      "nameHistory": []
-    },
-    {
-      "id": 1147679907,
-      "slug": "mlmini-projects",
-      "name": "MLmini_Projects",
-      "displayName": "MLmini Projects",
-      "fullName": "Soham-o/MLmini_Projects",
-      "owner": "Soham-o",
-      "url": "https://github.com/Soham-o/MLmini_Projects",
-      "description": "",
-      "summary": "A collection of introductory machine-learning notebooks, including a California housing-price prediction exercise. See the README for the current project list.",
-      "summaryText": "A collection of introductory machine-learning notebooks, including a California housing-price prediction exercise. See the README for the current project list.",
-      "summarySource": "override",
-      "category": "",
-      "featured": false,
-      "curated": false,
-      "autonomous": false,
-      "order": null,
-      "topics": [],
-      "language": "Jupyter Notebook",
-      "languages": [
-        {
-          "name": "Jupyter Notebook",
-          "bytes": 13398,
-          "pct": 100
-        }
-      ],
-      "tech": [
-        {
-          "name": "Jupyter Notebook",
-          "source": "language"
-        }
-      ],
-      "license": null,
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "hasIssues": true,
-      "archived": false,
-      "isTemplate": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "createdAt": "2026-02-02T04:35:16Z",
-      "updatedAt": "2026-02-02T04:55:29Z",
-      "pushedAt": "2026-02-02T04:55:25Z",
-      "homepage": "",
-      "demo": null,
-      "image": {
-        "url": "https://opengraph.githubassets.com/cada0620687c60fc/Soham-o/MLmini_Projects",
-        "source": "social"
-      },
-      "releases": [],
-      "latestRelease": null,
-      "readmeStatus": "ok",
-      "readme": {
-        "path": "README.md",
-        "htmlUrl": "https://github.com/Soham-o/MLmini_Projects/blob/main/README.md",
-        "overviewHtml": "<p>🏠 Project 1: California Housing Price Predictor (hpd.ipynb)\nA linear regression model designed to predict the median house value based on various geographical and demographic features. This project demonstrates how to handle mixed data types (numerical and categorical) within a single processing pipeline.</p>\n<p>🛠️ Key Technical Features\nData Handling: Implements a HousingModel class structure for modularity.</p>\n<p>Advanced Preprocessing: Uses ColumnTransformer to apply different transformations to specific subsets of features:</p>\n<p>Numerical Data: Median imputation for missing values followed by Standard Scaling.</p>\n<p>Categorical Data: One-Hot Encoding (with handle_unknown='ignore') for the ocean_proximity feature.</p>\n<p>Model: Linear Regression.</p>\n<p>📊 Performance\nThe model was evaluated on a 20% test split: | Metric | Value | | :--- | :--- | | RMSE | ~$70,059 | | R² Score | 0.6254 |</p>\n<p>📧 Project 2: Spam Mail Classifier (smd.ipynb)\nA Natural Language Processing (NLP) classifier capable of distinguishing between \"Spam\" and \"Ham\" (legitimate) emails. This project moves beyond simple structured data into text mining and probability-based classification.</p>\n<p>🛠️ Key Technical Features\nText Cleaning: Custom Regex implementation to remove non-alphabetic characters.</p>\n<p>NLP Pipeline:</p>\n<p>Tokenization &amp; Lowercasing.</p>\n<p>Stopword Removal: Utilizing NLTK's corpus to remove noise words.</p>\n<p>Stemming: Applied PorterStemmer to reduce words to their root form.</p>\n<p>Vectorization: transformed text data using TfidfVectorizer (Term Frequency-Inverse Document Frequency).</p>\n<p>Model: Multinomial Naive Bayes (MultinomialNB), chosen for its efficiency in high-dimensional text data.</p>\n<p>Stratification: Utilized stratified splitting to maintain class balance in the test set.</p>\n<p>📊 Performance\nThe model achieved high accuracy on the test dataset: | Metric | Value | | :--- | :--- | | Accuracy | 98.12% | | Precision (Class 0) | 1.00 | | Recall (Class 1) | 1.00 |</p>\n<p>💻 Installation &amp; Usage\nTo run these notebooks locally, ensure you have the required dependencies installed.</p>\n<ol>\n<li>Clone the Repository\nBash\ngit clone <a href=\"https://github.com/Soham-o/MLmini_Projects.git\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://github.com/yourusername/mini-ml-projects.git</a>\ncd MLmini_Projects</li>\n<li>Install Dependencies\nYou can install the necessary libraries using pip:</li>\n</ol>\n<p>Bash\npip install pandas numpy scikit-learn nltk matplotlib\n3. Run the Projects\nLaunch Jupyter Notebook to view and run the analysis:</p>\n<p>Bash\njupyter notebook\nOpen hpd.ipynb for the Housing Regression model.</p>\n<p>Open smd.ipynb for the Spam Classification model.</p>\n<p>📂 Repository Structure\nPlaintext\n├── hpd.ipynb        # Housing Price Prediction (Source Code)\n├── smd.ipynb        # Spam Mail Detection (Source Code)\n├── house.csv        # Dataset for Housing Project (Required)\n├── es_data.csv      # Dataset for Spam Project (Required)\n└── README.md        # Project Documentation\n🚀 Future Improvements\nHousing Model: Experiment with RandomForestRegressor or XGBoost to capture non-linear relationships and improve the R² score.</p>\n<p>Spam Model: Implement Deep Learning techniques (LSTM or BERT) to improve context understanding for edge cases where Naive Bayes might fail.</p>\n<p>Deployment: Wrap the models in a Flask/FastAPI backend for real-time inference.</p>",
-        "sections": [],
-        "highlights": {
-          "overview": "🏠 Project 1: California Housing Price Predictor (hpd.ipynb) A linear regression model designed to predict the median house value based on various geographical and demographic features.",
-          "problem": "",
-          "features": []
-        },
-        "excerpt": "🏠 Project 1: California Housing Price Predictor (hpd.ipynb) A linear regression model designed to predict the median house value based on various geographical and demographic features.",
-        "truncated": false,
-        "demoLinks": [],
-        "summary": "🏠 Project 1: California Housing Price Predictor (hpd.ipynb) A linear regression model designed to predict the median house value based on various geographical and demographic features.",
-        "summaryFrom": "overview",
-        "tagline": "",
-        "images": []
       },
       "nameHistory": []
     },
