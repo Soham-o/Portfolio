@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:06:35.348Z",
+  "generatedAt": "2026-12-26T10:15:22.551Z",
   "profile": {
     "login": "Soham-o",
     "name": "Soham Panda",
@@ -1553,7 +1553,7 @@
       {
         "nameWithOwner": "openclaw/openclaw",
         "url": "https://github.com/openclaw/openclaw",
-        "stars": 396813
+        "stars": 396825
       },
       {
         "nameWithOwner": "heilcheng/awesome-agent-skills",
@@ -1563,12 +1563,12 @@
       {
         "nameWithOwner": "1jehuang/jcode",
         "url": "https://github.com/1jehuang/jcode",
-        "stars": 24107
+        "stars": 24115
       },
       {
         "nameWithOwner": "everhush/LibrEd",
         "url": "https://github.com/everhush/LibrEd",
-        "stars": 17
+        "stars": 21
       },
       {
         "nameWithOwner": "hermes-labs-ai/lintlang",
