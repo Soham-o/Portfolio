@@ -1,0 +1,40 @@
+{
+  "id": 1518235958,
+  "name": "opsee-workflows",
+  "processorVersion": 5,
+  "pushedAt": "2026-12-30T16:22:15Z",
+  "updatedAt": "2026-12-30T14:54:25Z",
+  "defaultBranch": "main",
+  "fetchedAt": "2026-12-30T17:44:51.000Z",
+  "details": {
+    "readme": {
+      "path": "README.md",
+      "sha": "52bad6d9b0dd5933ad099ee8f183d6697094e423",
+      "htmlUrl": "https://github.com/Soham-o/opsee-workflows/blob/main/README.md",
+      "title": "opsee-workflows",
+      "overviewHtml": "<p>The reusable workflow that builds every OP.see demo service. OP.see trusts builds only from here, and only from commits that were reviewed.</p>\n<table>\n<thead>\n<tr>\n<th>Job</th>\n<th align=\"center\">Can write</th>\n<th>Does</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Check request</td>\n<td align=\"center\">No</td>\n<td>Validates the caller and inputs</td>\n</tr>\n<tr>\n<td>Lint, types and tests</td>\n<td align=\"center\">No</td>\n<td>Checks that references are pinned, then tests</td>\n</tr>\n<tr>\n<td>Build and start image</td>\n<td align=\"center\">No</td>\n<td>Builds once, starts it read-only and without root, saves it</td>\n</tr>\n<tr>\n<td>Publish by digest</td>\n<td align=\"center\">Packages</td>\n<td>On the default branch only: checks the hash, then pushes that same image</td>\n</tr>\n<tr>\n<td>Vulnerability report</td>\n<td align=\"center\">No</td>\n<td><strong>Temporary.</strong> Scans the published digest and its base image. Reports only, never blocks</td>\n</tr>\n</tbody></table>\n<p><strong>Calling it.</strong> Use the full commit SHA, never a tag or branch:</p>\n<pre><code class=\"language-yaml\">uses: Soham-o/opsee-workflows/.github/workflows/release-build.yml@&lt;40-character commit&gt;\n</code></pre>\n<p>Anyone can call a public reusable workflow. OP.see therefore also checks which repository was built and which commit of this workflow signed the result.</p>\n<p><strong>Not here yet:</strong> enforced scanning, SBOM and signed attestations. They are Phase 2. The vulnerability report above does not approve an image; Phase 2 replaces it with a policy that blocks critical vulnerabilities.</p>",
+      "sections": [],
+      "images": [],
+      "firstImage": null,
+      "demoLinks": [],
+      "highlights": {
+        "overview": "The reusable workflow that builds every OP.see demo service. OP.see trusts builds only from here, and only from commits that were reviewed.",
+        "problem": "",
+        "features": []
+      },
+      "excerpt": "The reusable workflow that builds every OP.see demo service. OP.see trusts builds only from here, and only from commits that were reviewed.",
+      "summary": "The reusable workflow that builds every OP.see demo service. OP.see trusts builds only from here, and only from commits that were reviewed.",
+      "summaryFrom": "overview",
+      "tagline": "",
+      "truncated": false
+    },
+    "languages": {},
+    "tech": [
+      {
+        "name": "GitHub Actions",
+        "source": "file"
+      }
+    ]
+  },
+  "releases": []
+}

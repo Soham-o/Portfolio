@@ -1,0 +1,83 @@
+{
+  "id": 1518237338,
+  "name": "opsee-demo-orders",
+  "processorVersion": 5,
+  "pushedAt": "2026-12-30T16:22:30Z",
+  "updatedAt": "2026-12-30T14:58:46Z",
+  "defaultBranch": "main",
+  "fetchedAt": "2026-12-30T17:44:51.000Z",
+  "details": {
+    "readme": {
+      "path": "README.md",
+      "sha": "c64a476b49815992f0a4eb01e1f9e8876c8c8695",
+      "htmlUrl": "https://github.com/Soham-o/opsee-demo-orders/blob/main/README.md",
+      "title": "opsee-demo-orders",
+      "overviewHtml": "<p>A small demo service that OP.see releases, deploys and rolls back. It handles <strong>synthetic data only</strong> and has no sign-in, so it must not face the internet.</p>\n<table>\n<thead>\n<tr>\n<th>Endpoint</th>\n<th>Purpose</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><code>POST /orders</code></td>\n<td>Create an order and ask <code>payments</code> to pay for it</td>\n</tr>\n<tr>\n<td><code>GET /orders/{id}</code></td>\n<td>Read an order</td>\n</tr>\n<tr>\n<td><code>POST /orders/{id}/payment</code></td>\n<td>Finish an order whose payment result is unknown</td>\n</tr>\n</tbody></table>\n<p><strong>When <code>payments</code> does not answer clearly,</strong> the order is saved as <code>payment_unknown</code> and the caller gets <code>503</code>. It is not reported as failed, because the payment may have happened. Retrying uses the same idempotency key, so it cannot pay twice while <code>payments</code> runs as one replica (see Limits there).</p>\n<p>Synthetic orders: <code>python tools/generate_orders.py --seed 7 --count 3</code></p>\n<p>Every service also has <code>/healthz</code>, <code>/readyz</code>, <code>/version</code> and <code>/metrics</code>.</p>",
+      "sections": [
+        {
+          "id": "readme-settings",
+          "title": "Settings",
+          "kind": "other",
+          "html": "<h2 id=\"readme-settings\">Settings</h2>\n<table>\n<thead>\n<tr>\n<th>Variable</th>\n<th>Default</th>\n<th>Meaning</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><code>PAYMENTS_URL</code></td>\n<td><code>http://localhost:8081</code></td>\n<td>Where <code>payments</code> is</td>\n</tr>\n<tr>\n<td><code>PAYMENTS_TIMEOUT_SECONDS</code></td>\n<td><code>2</code></td>\n<td>Limit for the whole call</td>\n</tr>\n<tr>\n<td><code>PORT</code></td>\n<td><code>8080</code></td>\n<td>Listening port</td>\n</tr>\n<tr>\n<td><code>HOST</code></td>\n<td><code>127.0.0.1</code></td>\n<td>Listening address; the image sets <code>0.0.0.0</code></td>\n</tr>\n<tr>\n<td><code>FAULT_MODE</code></td>\n<td><code>none</code></td>\n<td><strong>Test equipment.</strong> <code>errors</code>, <code>slow</code> or <code>unhealthy</code></td>\n</tr>\n<tr>\n<td><code>FAULT_DELAY_SECONDS</code></td>\n<td><code>5</code></td>\n<td>Delay for <code>slow</code></td>\n</tr>\n</tbody></table>\n<p>An active fault is announced in the log, <code>/version</code>, a metric and a response header.</p>"
+        },
+        {
+          "id": "readme-work-on-it",
+          "title": "Work on it",
+          "kind": "other",
+          "html": "<h2 id=\"readme-work-on-it\">Work on it</h2>\n<pre><code class=\"language-bash\">python3.12 -m venv .venv &amp;&amp; . .venv/bin/activate\npip install --require-hashes -r requirements-dev.txt\nruff format --check . &amp;&amp; ruff check . &amp;&amp; mypy &amp;&amp; pytest --cov\n</code></pre>\n<p><code>./lock.sh</code> rebuilds the locked dependencies and ignores releases less than seven days old.</p>"
+        },
+        {
+          "id": "readme-limits",
+          "title": "Limits",
+          "kind": "other",
+          "html": "<h2 id=\"readme-limits\">Limits</h2>\n<p>Data is held in memory. It is lost on restart and <strong>not shared between replicas</strong>. Run one replica until it has shared storage.</p>"
+        }
+      ],
+      "images": [],
+      "firstImage": null,
+      "demoLinks": [],
+      "highlights": {
+        "overview": "A small demo service that OP.see releases, deploys and rolls back. It handles synthetic data only and has no sign-in, so it must not face the internet.",
+        "problem": "",
+        "features": []
+      },
+      "excerpt": "A small demo service that OP.see releases, deploys and rolls back. It handles synthetic data only and has no sign-in, so it must not face the internet.",
+      "summary": "A small demo service that OP.see releases, deploys and rolls back. It handles synthetic data only and has no sign-in, so it must not face the internet.",
+      "summaryFrom": "overview",
+      "tagline": "",
+      "truncated": false
+    },
+    "languages": {
+      "Python": 35717,
+      "Dockerfile": 1057,
+      "Shell": 557
+    },
+    "tech": [
+      {
+        "name": "Python",
+        "source": "language"
+      },
+      {
+        "name": "Dockerfile",
+        "source": "language"
+      },
+      {
+        "name": "FastAPI",
+        "source": "manifest"
+      },
+      {
+        "name": "Uvicorn",
+        "source": "manifest"
+      },
+      {
+        "name": "Docker",
+        "source": "file"
+      },
+      {
+        "name": "GitHub Actions",
+        "source": "file"
+      }
+    ]
+  },
+  "releases": []
+}

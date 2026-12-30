@@ -1,0 +1,87 @@
+{
+  "id": 1518236724,
+  "name": "opsee-demo-payments",
+  "processorVersion": 5,
+  "pushedAt": "2026-12-30T16:22:22Z",
+  "updatedAt": "2026-12-30T14:55:56Z",
+  "defaultBranch": "main",
+  "fetchedAt": "2026-12-30T17:44:51.000Z",
+  "details": {
+    "readme": {
+      "path": "README.md",
+      "sha": "49cd5d49e6580d3a4ed768e68ae6f55fc9d2f6b6",
+      "htmlUrl": "https://github.com/Soham-o/opsee-demo-payments/blob/main/README.md",
+      "title": "opsee-demo-payments",
+      "overviewHtml": "<p>A small demo service that OP.see releases, deploys and rolls back. It handles <strong>synthetic data only</strong> and has no sign-in, so it must not face the internet.</p>\n<table>\n<thead>\n<tr>\n<th>Endpoint</th>\n<th>Purpose</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><code>POST /payments</code></td>\n<td>Create a payment. Needs an <code>Idempotency-Key</code> header; repeating a key never pays twice</td>\n</tr>\n<tr>\n<td><code>GET /payments/{id}</code></td>\n<td>Read a payment</td>\n</tr>\n</tbody></table>\n<p>Payments above 1,000,000 minor units are declined, so that both outcomes can be shown.</p>\n<p>Every service also has <code>/healthz</code>, <code>/readyz</code>, <code>/version</code> and <code>/metrics</code>.</p>",
+      "sections": [
+        {
+          "id": "readme-settings",
+          "title": "Settings",
+          "kind": "other",
+          "html": "<h2 id=\"readme-settings\">Settings</h2>\n<table>\n<thead>\n<tr>\n<th>Variable</th>\n<th>Default</th>\n<th>Meaning</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><code>PORT</code></td>\n<td><code>8080</code></td>\n<td>Listening port</td>\n</tr>\n<tr>\n<td><code>HOST</code></td>\n<td><code>127.0.0.1</code></td>\n<td>Listening address; the image sets <code>0.0.0.0</code></td>\n</tr>\n<tr>\n<td><code>FAULT_MODE</code></td>\n<td><code>none</code></td>\n<td><strong>Test equipment.</strong> <code>errors</code>, <code>slow</code> or <code>unhealthy</code></td>\n</tr>\n<tr>\n<td><code>FAULT_DELAY_SECONDS</code></td>\n<td><code>5</code></td>\n<td>Delay for <code>slow</code></td>\n</tr>\n</tbody></table>\n<p>An active fault is announced in the log, <code>/version</code>, a metric and a response header.</p>"
+        },
+        {
+          "id": "readme-work-on-it",
+          "title": "Work on it",
+          "kind": "other",
+          "html": "<h2 id=\"readme-work-on-it\">Work on it</h2>\n<pre><code class=\"language-bash\">python3.12 -m venv .venv &amp;&amp; . .venv/bin/activate\npip install --require-hashes -r requirements-dev.txt\nruff format --check . &amp;&amp; ruff check . &amp;&amp; mypy &amp;&amp; pytest --cov\n</code></pre>\n<p><code>./lock.sh</code> rebuilds the locked dependencies and ignores releases less than seven days old.</p>\n<p>After changing the interface, run <code>PYTHONPATH=src python tools/export_openapi.py</code> and copy <code>openapi.json</code> to <code>contracts/payments-openapi.json</code> in the orders repository.</p>"
+        },
+        {
+          "id": "readme-limits",
+          "title": "Limits",
+          "kind": "other",
+          "html": "<h2 id=\"readme-limits\">Limits</h2>\n<p>Data is held in memory. It is lost on restart and <strong>not shared between replicas</strong>, and that includes idempotency keys. Run one replica until it has shared storage.</p>"
+        }
+      ],
+      "images": [],
+      "firstImage": null,
+      "demoLinks": [],
+      "highlights": {
+        "overview": "A small demo service that OP.see releases, deploys and rolls back. It handles synthetic data only and has no sign-in, so it must not face the internet.",
+        "problem": "",
+        "features": []
+      },
+      "excerpt": "A small demo service that OP.see releases, deploys and rolls back. It handles synthetic data only and has no sign-in, so it must not face the internet.",
+      "summary": "A small demo service that OP.see releases, deploys and rolls back. It handles synthetic data only and has no sign-in, so it must not face the internet.",
+      "summaryFrom": "overview",
+      "tagline": "",
+      "truncated": false
+    },
+    "languages": {
+      "Python": 24065,
+      "Dockerfile": 1063,
+      "Shell": 557
+    },
+    "tech": [
+      {
+        "name": "Python",
+        "source": "language"
+      },
+      {
+        "name": "Dockerfile",
+        "source": "language"
+      },
+      {
+        "name": "Shell",
+        "source": "language"
+      },
+      {
+        "name": "FastAPI",
+        "source": "manifest"
+      },
+      {
+        "name": "Uvicorn",
+        "source": "manifest"
+      },
+      {
+        "name": "Docker",
+        "source": "file"
+      },
+      {
+        "name": "GitHub Actions",
+        "source": "file"
+      }
+    ]
+  },
+  "releases": []
+}
