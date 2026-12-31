@@ -2,10 +2,10 @@
   "id": 1518237338,
   "name": "opsee-demo-orders",
   "processorVersion": 5,
-  "pushedAt": "2026-12-30T16:22:30Z",
+  "pushedAt": "2026-12-31T06:21:18Z",
   "updatedAt": "2026-12-30T14:58:46Z",
   "defaultBranch": "main",
-  "fetchedAt": "2026-12-30T17:44:51.000Z",
+  "fetchedAt": "2026-12-31T06:44:33.819Z",
   "details": {
     "readme": {
       "path": "README.md",
@@ -48,8 +48,8 @@
       "truncated": false
     },
     "languages": {
-      "Python": 35717,
-      "Dockerfile": 1057,
+      "Python": 36093,
+      "Dockerfile": 1339,
       "Shell": 557
     },
     "tech": [

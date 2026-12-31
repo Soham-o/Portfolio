@@ -1,7 +1,296 @@
 {
-  "generatedAt": "2026-12-30T23:44:07.187Z",
+  "generatedAt": "2026-12-31T06:44:33.819Z",
   "username": "Soham-o",
   "projects": [
+    {
+      "id": 1519031786,
+      "slug": "opsee",
+      "name": "opsee",
+      "displayName": "Opsee",
+      "fullName": "Soham-o/opsee",
+      "owner": "Soham-o",
+      "url": "https://github.com/Soham-o/opsee",
+      "description": "Decides whether a build may reach production, and keeps the proof.",
+      "summary": "",
+      "summaryText": "Decides whether a build may reach production, and keeps the proof.",
+      "summarySource": "description",
+      "category": "",
+      "featured": false,
+      "curated": false,
+      "autonomous": false,
+      "order": null,
+      "topics": [],
+      "language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 613462,
+          "pct": 85.7
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 37481,
+          "pct": 5.2
+        },
+        {
+          "name": "PLpgSQL",
+          "bytes": 34559,
+          "pct": 4.8
+        },
+        {
+          "name": "HCL",
+          "bytes": 10058,
+          "pct": 1.4
+        },
+        {
+          "name": "Shell",
+          "bytes": 5735,
+          "pct": 0.8
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 5218,
+          "pct": 0.7
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 4984,
+          "pct": 0.7
+        },
+        {
+          "name": "Makefile",
+          "bytes": 2068,
+          "pct": 0.3
+        },
+        {
+          "name": "CSS",
+          "bytes": 1683,
+          "pct": 0.2
+        },
+        {
+          "name": "HTML",
+          "bytes": 353,
+          "pct": 0
+        }
+      ],
+      "tech": [
+        {
+          "name": "Python",
+          "source": "language"
+        },
+        {
+          "name": "TypeScript",
+          "source": "language"
+        },
+        {
+          "name": "PLpgSQL",
+          "source": "language"
+        },
+        {
+          "name": "FastAPI",
+          "source": "manifest"
+        },
+        {
+          "name": "Requests",
+          "source": "manifest"
+        },
+        {
+          "name": "Uvicorn",
+          "source": "manifest"
+        },
+        {
+          "name": "Docker",
+          "source": "file"
+        },
+        {
+          "name": "GitHub Actions",
+          "source": "file"
+        }
+      ],
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License"
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "hasIssues": true,
+      "archived": false,
+      "isTemplate": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "createdAt": "2026-12-31T05:14:49Z",
+      "updatedAt": "2026-12-31T06:00:58Z",
+      "pushedAt": "2026-12-31T06:35:05Z",
+      "homepage": "",
+      "demo": null,
+      "image": {
+        "url": "https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/dashboard/eligible.png",
+        "source": "readme"
+      },
+      "releases": [],
+      "latestRelease": null,
+      "readmeStatus": "ok",
+      "readme": {
+        "path": "README.md",
+        "htmlUrl": "https://github.com/Soham-o/opsee/blob/main/README.md",
+        "overviewHtml": "<p><strong>OP.see decides whether a build may reach production, and keeps the proof.</strong> It takes a build from GitHub Actions, checks the signatures that show who really built it, applies a written policy, asks a person when the policy says so, deploys through Git, watches the new version, and goes back if it is bad. Every step ends up in an audit trail that shows if somebody changes it later.</p>\n<p><a href=\"https://github.com/Soham-o/opsee/actions/workflows/ci.yml\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img src=\"https://github.com/Soham-o/opsee/actions/workflows/ci.yml/badge.svg\" alt=\"CI\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></a> · Python, FastAPI, PostgreSQL · React, TypeScript · Sigstore, Trivy, Argo CD, Prometheus, n8n · MIT</p>\n<p><em>A portfolio project. It runs on one computer with synthetic data, and \"production\" is a namespace called <code>prod-sim</code>.</em></p>\n<p><img src=\"https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/dashboard/eligible.png\" alt=\"An eligible release: six of six kinds of evidence verified, nine of nine policy rules passed\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" />\n<em>The real <code>payments</code> image, judged by OP.see: 6 of 6 kinds of evidence verified, 9 of 9 rules passed.</em></p>",
+        "sections": [
+          {
+            "id": "readme-repository-map",
+            "title": "Repository map",
+            "kind": "other",
+            "html": "<h2 id=\"readme-repository-map\">Repository map</h2>\n<table>\n<thead>\n<tr>\n<th>Repository</th>\n<th>Role</th>\n<th>Who may write to <code>main</code></th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>opsee</strong> (you are here)</td>\n<td>The control plane: policy, approvals, audit trail, dashboard</td>\n<td>Pull request</td>\n</tr>\n<tr>\n<td><a href=\"https://github.com/Soham-o/opsee-workflows\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">opsee-workflows</a></td>\n<td>The one trusted build: test, scan, publish, sign</td>\n<td>Pull request</td>\n</tr>\n<tr>\n<td><a href=\"https://github.com/Soham-o/opsee-demo-payments\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">opsee-demo-payments</a></td>\n<td>Demo service: payments</td>\n<td>Pull request</td>\n</tr>\n<tr>\n<td><a href=\"https://github.com/Soham-o/opsee-demo-orders\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">opsee-demo-orders</a></td>\n<td>Demo service: orders, calls payments</td>\n<td>Pull request</td>\n</tr>\n<tr>\n<td><a href=\"https://github.com/Soham-o/opsee-gitops\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">opsee-gitops</a></td>\n<td>What should run in each environment</td>\n<td>Pull request, and the App <code>opsee-deployer</code> for image digests</td>\n</tr>\n</tbody></table>\n<p><strong>Why five and not one?</strong> GitHub gives Apps their permissions per repository.</p>\n<ul>\n<li><strong>The key that deploys cannot touch code.</strong> <code>opsee-deployer</code> can write to <code>opsee-gitops</code> and nowhere else.</li>\n<li><strong>The key that reads cannot deploy.</strong> <code>opsee-reader</code> can only read, and only the two demo services.</li>\n<li><strong>A service cannot change how it is built.</strong> It calls <code>opsee-workflows</code> at one reviewed commit, and OP.see refuses every other commit.</li>\n<li><strong>No loops.</strong> A deployment is a commit in <code>opsee-gitops</code>, so it never starts a new build.</li>\n</ul>"
+          },
+          {
+            "id": "readme-how-it-fits-together",
+            "title": "How it fits together",
+            "kind": "other",
+            "html": "<h2 id=\"readme-how-it-fits-together\">How it fits together</h2>\n<pre><code class=\"language-mermaid\">flowchart TB\n    subgraph github[\"GitHub\"]\n        services[\"opsee-demo-payments&lt;br/&gt;opsee-demo-orders\"]\n        workflow[\"opsee-workflows&lt;br/&gt;test, scan, sign\"]\n        registry[\"GHCR images&lt;br/&gt;and public signatures\"]\n        gitops[\"opsee-gitops\"]\n        services -- \"call at a pinned commit\" --&gt; workflow\n        workflow -- \"OIDC, no stored keys\" --&gt; registry\n    end\n    subgraph local[\"One computer\"]\n        api[\"API and dashboard&lt;br/&gt;holds no App key\"]\n        db[(\"PostgreSQL&lt;br/&gt;state, jobs, audit\")]\n        worker[\"Worker&lt;br/&gt;holds both App keys\"]\n        n8n[\"n8n: messages&lt;br/&gt;can decide nothing\"]\n        api --- db --- worker\n        worker -- \"signed events\" --&gt; n8n\n    end\n    subgraph cluster[\"Kubernetes\"]\n        argo[\"Argo CD\"] --&gt; env[\"dev, staging, prod-sim\"]\n    end\n    services -- \"opsee-reader: read only\" --&gt; worker\n    registry -- \"verify and scan again\" --&gt; worker\n    worker -- \"opsee-deployer: contents of this one repository\" --&gt; gitops\n    gitops -- \"read\" --&gt; argo\n    env -- \"health and metrics\" --&gt; worker\n    person([\"Release manager\"]) -- \"GitHub sign-in\" --&gt; api\n</code></pre>"
+          },
+          {
+            "id": "readme-how-the-release-gate-works",
+            "title": "How the release gate works",
+            "kind": "other",
+            "html": "<h2 id=\"readme-how-the-release-gate-works\">How the release gate works</h2>\n<pre><code class=\"language-mermaid\">flowchart TB\n    build[\"Signed build on main\"] --&gt; collect[\"Verify six kinds of evidence\"] --&gt; gate{{\"9 rules\"}}\n    gate -- \"missing, invalid or bad\" --&gt; blocked[\"Blocked\"]\n    gate -- \"all clear, or only findings&lt;br/&gt;that need an approval\" --&gt; early[\"Eligible: dev, then staging&lt;br/&gt;rules and health checked each time\"]\n    early --&gt; approve{{\"Release manager approves&lt;br/&gt;exactly this image?\"}}\n    approve -- \"no, or too late\" --&gt; stopped[\"Stopped\"]\n    approve -- \"yes\" --&gt; again{{\"Same 9 rules again\"}}\n    again -- \"something changed\" --&gt; stopped\n    again -- \"still fine\" --&gt; prod[\"prod-sim\"] --&gt; watch{{\"Healthy?\"}}\n    watch -- \"yes\" --&gt; released[\"Released\"]\n    watch -- \"no\" --&gt; target{{\"Last good version still safe?\"}}\n    target -- \"yes\" --&gt; back[\"Rolled back\"]\n    target -- \"no\" --&gt; human[\"Critical incident:&lt;br/&gt;a person decides\"]\n</code></pre>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>The nine rules</th>\n<th>If it fails</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1–3</td>\n<td>Build provenance, test result and SBOM are signed by the trusted workflow</td>\n<td>Blocked</td>\n</tr>\n<tr>\n<td>4</td>\n<td>No secrets</td>\n<td>Blocked</td>\n</tr>\n<tr>\n<td>5</td>\n<td>No critical vulnerabilities</td>\n<td>Blocked</td>\n</tr>\n<tr>\n<td>6–8</td>\n<td>No high or unrated vulnerabilities, no high configuration findings</td>\n<td>Needs an approval</td>\n</tr>\n<tr>\n<td>9</td>\n<td>The scan is less than 24 hours old</td>\n<td>Blocked</td>\n</tr>\n</tbody></table>\n<p>A missing answer counts against the release. Approving your own work is refused, or clearly marked in a demonstration.</p>"
+          },
+          {
+            "id": "readme-what-it-looks-like",
+            "title": "What it looks like",
+            "kind": "other",
+            "html": "<h2 id=\"readme-what-it-looks-like\">What it looks like</h2>\n<p><strong>A genuine signature is not enough.</strong> Both images below are real and correctly signed. Before <code>orders</code> was checked, the commit of the build workflow was revoked in OP.see, so its evidence no longer counts.</p>\n<p><img src=\"https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/dashboard/releases.png\" alt=\"Release list: payments is eligible, orders is blocked with the reasons\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></p>\n<details><summary><b>The blocked release in detail</b></summary>\n\n<p><img src=\"https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/dashboard/blocked.png\" alt=\"Blocked release: one of six kinds of evidence verified\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></p>\n</details>\n\n<p><em>OP.see's own code and dashboard with the genuine signatures and scan reports of our published images, in a test workspace on 2026-12-31.</em></p>\n<p><strong>Both demo services in Grafana.</strong> Live values of the published images during a test run in GitHub Actions:</p>\n<p><img src=\"https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/grafana/services.png\" alt=\"Grafana: error rate, response time, requests and memory of both services\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></p>\n<details><summary><b>OP.see's own Grafana page (sample numbers)</b></summary>\n\n<p><strong>These numbers are made up.</strong> The picture shows the layout only.</p>\n<p><img src=\"https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/grafana/control-plane.png\" alt=\"Grafana: layout of the control plane page with sample numbers\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></p>\n</details>"
+          },
+          {
+            "id": "readme-measured",
+            "title": "Measured",
+            "kind": "other",
+            "html": "<h2 id=\"readme-measured\">Measured</h2>\n<p><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/charts/speed-dark.svg\"></source><img alt=\"95th percentile: webhooks 86 ms of 1,000 allowed; slowest read 101 ms of 300 allowed\" src=\"https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/charts/speed-light.svg\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></picture></p>\n<p><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/charts/recovery-dark.svg\"></source><img alt=\"Recovery: 196 seconds after the worker was killed during a commit, 11 to 24 seconds for all other parts, 600 allowed\" src=\"https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/charts/recovery-light.svg\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" /></picture></p>\n<p>From one run in a cloud workspace, not from real use. Drawn by <a href=\"https://github.com/Soham-o/opsee/blob/main/verification/phase-8/charts.py\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">a script</a> from the stored <a href=\"https://github.com/Soham-o/opsee/blob/main/verification/phase-8/load-results.json\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">load</a> and <a href=\"https://github.com/Soham-o/opsee/blob/main/verification/e2e/results/cluster.txt\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">cluster</a> results. More in the <a href=\"https://github.com/Soham-o/opsee/blob/main/docs/PHASE_8_REPORT.md\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">test report</a>.</p>"
+          },
+          {
+            "id": "readme-what-is-proven-and-what-is-still-open",
+            "title": "What is proven, and what is still open",
+            "kind": "about",
+            "html": "<h2 id=\"readme-what-is-proven-and-what-is-still-open\">What is proven, and what is still open</h2>\n<table>\n<thead>\n<tr>\n<th></th>\n<th></th>\n</tr>\n</thead>\n<tbody><tr>\n<td>✅ <strong>With the real GitHub</strong></td>\n<td>Signed images of both services. OP.see signed in, found six real builds, called four signed ones eligible and blocked two unsigned ones</td>\n</tr>\n<tr>\n<td>✅ <strong>Tested on a disposable cluster,</strong> with stand-ins for GitHub</td>\n<td>Approval, deployment, bad version and way back, somebody else's change, a crash of the worker and the database: 30 of 30 tests</td>\n</tr>\n<tr>\n<td>⬜ <strong>Still open</strong></td>\n<td>A deployment with the real accounts. A message through n8n to a real chat. A security review by somebody independent</td>\n</tr>\n</tbody></table>\n<p>One person built this with an AI assistant. No AI takes part in any decision OP.see makes. All details: <a href=\"https://github.com/Soham-o/opsee/blob/main/docs/PROGRESS.md\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">progress</a>.</p>"
+          },
+          {
+            "id": "readme-start",
+            "title": "Start",
+            "kind": "other",
+            "html": "<h2 id=\"readme-start\">Start</h2>\n<table>\n<thead>\n<tr>\n<th>I want to</th>\n<th>Read</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Try OP.see alone, without a cluster</td>\n<td><a href=\"https://github.com/Soham-o/opsee/blob/main/docs/runbooks/first-test.md\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">First test</a></td>\n</tr>\n<tr>\n<td>Set up everything</td>\n<td><a href=\"https://github.com/Soham-o/opsee/blob/main/docs/runbooks/setup.md\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Setup</a></td>\n</tr>\n<tr>\n<td>Fix a problem</td>\n<td><a href=\"https://github.com/Soham-o/opsee/blob/main/docs/runbooks/operations.md\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">When something is wrong</a> · <a href=\"https://github.com/Soham-o/opsee/blob/main/docs/runbooks/backup.md\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Backup</a></td>\n</tr>\n<tr>\n<td>Understand the design</td>\n<td><a href=\"https://github.com/Soham-o/opsee/blob/main/docs/SYSTEM_ARCHITECTURE.md\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Architecture</a> · <a href=\"https://github.com/Soham-o/opsee/blob/main/docs/SECURITY_AND_THREAT_MODEL.md\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Security</a> · <a href=\"https://github.com/Soham-o/opsee/blob/main/docs/TECHNOLOGY_DECISIONS.md\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Decisions</a></td>\n</tr>\n</tbody></table>\n<p><code>make help</code> lists all commands.</p>\n<details><summary><b>Folders</b></summary>\n\n<table>\n<thead>\n<tr>\n<th>Part</th>\n<th>Folder</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Control plane</td>\n<td><code>src/opsee</code></td>\n</tr>\n<tr>\n<td>Dashboard</td>\n<td><code>dashboard</code></td>\n</tr>\n<tr>\n<td>n8n workflows</td>\n<td><code>automation/n8n</code></td>\n</tr>\n<tr>\n<td>Prometheus, Grafana, Jaeger</td>\n<td><code>observability</code></td>\n</tr>\n<tr>\n<td>GitHub settings as code, local cluster</td>\n<td><code>infra</code></td>\n</tr>\n<tr>\n<td>Copies of the other four repositories, for tests</td>\n<td><code>repos</code></td>\n</tr>\n<tr>\n<td>Cluster, failure and load tests</td>\n<td><code>verification</code></td>\n</tr>\n</tbody></table>\n</details>\n\n<p>MIT licence.</p>"
+          }
+        ],
+        "highlights": {
+          "overview": "OP.see decides whether a build may reach production, and keeps the proof. It takes a build from GitHub Actions, checks the signatures that show who really built it, applies a written policy, asks a person when the policy says so, deploys through Git, watches the new version, and goes back if it is bad.",
+          "problem": "",
+          "features": []
+        },
+        "excerpt": "OP.see decides whether a build may reach production, and keeps the proof. It takes a build from GitHub Actions, checks the signatures that show who really built it, applies a written policy, asks a person when the…",
+        "truncated": false,
+        "demoLinks": [],
+        "summary": "OP.see decides whether a build may reach production, and keeps the proof. It takes a build from GitHub Actions, checks the signatures that show who really built it, applies a written policy, asks a person when the policy says so, deploys through Git, watches the new version, and goes back if it is bad.",
+        "summaryFrom": "overview",
+        "tagline": "",
+        "images": [
+          "https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/dashboard/eligible.png",
+          "https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/dashboard/releases.png",
+          "https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/dashboard/blocked.png",
+          "https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/grafana/services.png",
+          "https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/grafana/control-plane.png",
+          "https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/charts/speed-light.svg",
+          "https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/charts/recovery-light.svg"
+        ]
+      },
+      "nameHistory": []
+    },
+    {
+      "id": 1518900204,
+      "slug": "opsee-gitops",
+      "name": "opsee-gitops",
+      "displayName": "Opsee Gitops",
+      "fullName": "Soham-o/opsee-gitops",
+      "owner": "Soham-o",
+      "url": "https://github.com/Soham-o/opsee-gitops",
+      "description": "",
+      "summary": "",
+      "summaryText": "An empty digest means that nothing runs. A digest that OP.see did not write opens an incident there.",
+      "summarySource": "readme",
+      "category": "",
+      "featured": false,
+      "curated": false,
+      "autonomous": false,
+      "order": null,
+      "topics": [],
+      "language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 2390,
+          "pct": 100
+        }
+      ],
+      "tech": [
+        {
+          "name": "Python",
+          "source": "language"
+        },
+        {
+          "name": "GitHub Actions",
+          "source": "file"
+        }
+      ],
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License"
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 1,
+      "hasIssues": true,
+      "archived": false,
+      "isTemplate": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "createdAt": "2026-12-31T02:27:48Z",
+      "updatedAt": "2026-12-31T02:52:42Z",
+      "pushedAt": "2026-12-31T06:21:22Z",
+      "homepage": "",
+      "demo": null,
+      "image": {
+        "url": "https://opengraph.githubassets.com/c2a170febdac011b/Soham-o/opsee-gitops",
+        "source": "social"
+      },
+      "releases": [],
+      "latestRelease": null,
+      "readmeStatus": "ok",
+      "readme": {
+        "path": "README.md",
+        "htmlUrl": "https://github.com/Soham-o/opsee-gitops/blob/main/README.md",
+        "overviewHtml": "<p>What should run in each environment. <a href=\"https://argo-cd.readthedocs.io/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Argo CD</a> makes the cluster equal to this repository.</p>\n<table>\n<thead>\n<tr>\n<th>Folder</th>\n<th>Content</th>\n<th>Who changes it</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><code>apps/</code></td>\n<td>One file per service and environment, with the image digest</td>\n<td>OP.see changes the digest. A pull request changes the rest</td>\n</tr>\n<tr>\n<td><code>charts/service/</code></td>\n<td>The Helm chart for both services</td>\n<td>Pull request</td>\n</tr>\n<tr>\n<td><code>argocd/</code></td>\n<td>One Argo CD project per environment, and the applications</td>\n<td>Pull request</td>\n</tr>\n<tr>\n<td><code>cluster/</code></td>\n<td>Namespaces, quotas, default-deny network, and the image rule</td>\n<td>Pull request</td>\n</tr>\n</tbody></table>\n<p>An empty digest means that nothing runs. A digest that OP.see did not write opens an incident there.</p>\n<p><strong>Nothing here is a secret.</strong> The demo services need none.</p>",
+        "sections": [
+          {
+            "id": "readme-check-a-change",
+            "title": "Check a change",
+            "kind": "other",
+            "html": "<h2 id=\"readme-check-a-change\">Check a change</h2>\n<p><code>python3 tests/check.py</code> renders everything. It needs Helm.</p>"
+          }
+        ],
+        "highlights": {
+          "overview": "An empty digest means that nothing runs. A digest that OP.see did not write opens an incident there.",
+          "problem": "",
+          "features": []
+        },
+        "excerpt": "An empty digest means that nothing runs. A digest that OP.see did not write opens an incident there.",
+        "truncated": false,
+        "demoLinks": [],
+        "summary": "An empty digest means that nothing runs. A digest that OP.see did not write opens an incident there.",
+        "summaryFrom": "overview",
+        "tagline": "",
+        "images": []
+      },
+      "nameHistory": []
+    },
     {
       "id": 1518237338,
       "slug": "opsee-demo-orders",
@@ -24,13 +313,13 @@
       "languages": [
         {
           "name": "Python",
-          "bytes": 35717,
-          "pct": 95.7
+          "bytes": 36093,
+          "pct": 95
         },
         {
           "name": "Dockerfile",
-          "bytes": 1057,
-          "pct": 2.8
+          "bytes": 1339,
+          "pct": 3.5
         },
         {
           "name": "Shell",
@@ -71,7 +360,7 @@
       "stars": 0,
       "forks": 0,
       "watchers": 0,
-      "openIssues": 2,
+      "openIssues": 1,
       "hasIssues": true,
       "archived": false,
       "isTemplate": false,
@@ -79,11 +368,11 @@
       "defaultBranch": "main",
       "createdAt": "2026-12-30T14:55:28Z",
       "updatedAt": "2026-12-30T14:58:46Z",
-      "pushedAt": "2026-12-30T16:22:30Z",
+      "pushedAt": "2026-12-31T06:21:18Z",
       "homepage": "",
       "demo": null,
       "image": {
-        "url": "https://opengraph.githubassets.com/d6bc920f35875a0e/Soham-o/opsee-demo-orders",
+        "url": "https://opengraph.githubassets.com/678ba3b88c9e95fd/Soham-o/opsee-demo-orders",
         "source": "social"
       },
       "releases": [],
@@ -150,18 +439,18 @@
       "languages": [
         {
           "name": "Python",
-          "bytes": 24065,
-          "pct": 93.7
+          "bytes": 24441,
+          "pct": 92.8
         },
         {
           "name": "Dockerfile",
-          "bytes": 1063,
-          "pct": 4.1
+          "bytes": 1345,
+          "pct": 5.1
         },
         {
           "name": "Shell",
           "bytes": 557,
-          "pct": 2.2
+          "pct": 2.1
         }
       ],
       "tech": [
@@ -209,11 +498,11 @@
       "defaultBranch": "main",
       "createdAt": "2026-12-30T14:54:59Z",
       "updatedAt": "2026-12-30T14:55:56Z",
-      "pushedAt": "2026-12-30T16:22:22Z",
+      "pushedAt": "2026-12-31T06:21:15Z",
       "homepage": "",
       "demo": null,
       "image": {
-        "url": "https://opengraph.githubassets.com/0e9075e3e72d3d4b/Soham-o/opsee-demo-payments",
+        "url": "https://opengraph.githubassets.com/f903bac56cdcd606/Soham-o/opsee-demo-payments",
         "source": "social"
       },
       "releases": [],
@@ -276,9 +565,24 @@
       "autonomous": false,
       "order": null,
       "topics": [],
-      "language": null,
-      "languages": [],
+      "language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 27901,
+          "pct": 98.5
+        },
+        {
+          "name": "Shell",
+          "bytes": 418,
+          "pct": 1.5
+        }
+      ],
       "tech": [
+        {
+          "name": "Python",
+          "source": "language"
+        },
         {
           "name": "GitHub Actions",
           "source": "file"
@@ -298,12 +602,12 @@
       "fork": false,
       "defaultBranch": "main",
       "createdAt": "2026-12-30T14:54:23Z",
-      "updatedAt": "2026-12-30T14:54:25Z",
-      "pushedAt": "2026-12-30T16:22:15Z",
+      "updatedAt": "2026-12-31T01:21:00Z",
+      "pushedAt": "2026-12-31T06:21:11Z",
       "homepage": "",
       "demo": null,
       "image": {
-        "url": "https://opengraph.githubassets.com/559c41d1f92b67b6/Soham-o/opsee-workflows",
+        "url": "https://opengraph.githubassets.com/a11551e4580abc86/Soham-o/opsee-workflows",
         "source": "social"
       },
       "releases": [],
@@ -312,8 +616,33 @@
       "readme": {
         "path": "README.md",
         "htmlUrl": "https://github.com/Soham-o/opsee-workflows/blob/main/README.md",
-        "overviewHtml": "<p>The reusable workflow that builds every OP.see demo service. OP.see trusts builds only from here, and only from commits that were reviewed.</p>\n<table>\n<thead>\n<tr>\n<th>Job</th>\n<th align=\"center\">Can write</th>\n<th>Does</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Check request</td>\n<td align=\"center\">No</td>\n<td>Validates the caller and inputs</td>\n</tr>\n<tr>\n<td>Lint, types and tests</td>\n<td align=\"center\">No</td>\n<td>Checks that references are pinned, then tests</td>\n</tr>\n<tr>\n<td>Build and start image</td>\n<td align=\"center\">No</td>\n<td>Builds once, starts it read-only and without root, saves it</td>\n</tr>\n<tr>\n<td>Publish by digest</td>\n<td align=\"center\">Packages</td>\n<td>On the default branch only: checks the hash, then pushes that same image</td>\n</tr>\n<tr>\n<td>Vulnerability report</td>\n<td align=\"center\">No</td>\n<td><strong>Temporary.</strong> Scans the published digest and its base image. Reports only, never blocks</td>\n</tr>\n</tbody></table>\n<p><strong>Calling it.</strong> Use the full commit SHA, never a tag or branch:</p>\n<pre><code class=\"language-yaml\">uses: Soham-o/opsee-workflows/.github/workflows/release-build.yml@&lt;40-character commit&gt;\n</code></pre>\n<p>Anyone can call a public reusable workflow. OP.see therefore also checks which repository was built and which commit of this workflow signed the result.</p>\n<p><strong>Not here yet:</strong> enforced scanning, SBOM and signed attestations. They are Phase 2. The vulnerability report above does not approve an image; Phase 2 replaces it with a policy that blocks critical vulnerabilities.</p>",
-        "sections": [],
+        "overviewHtml": "<p>The reusable workflow that builds every OP.see demo service. OP.see trusts builds only from here, and only from commits that were reviewed.</p>\n<table>\n<thead>\n<tr>\n<th>Job</th>\n<th align=\"center\">Can write</th>\n<th>Does</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Check request</td>\n<td align=\"center\">No</td>\n<td>Validates the caller and inputs</td>\n</tr>\n<tr>\n<td>Lint, types and tests</td>\n<td align=\"center\">No</td>\n<td>Checks that references are pinned, then tests</td>\n</tr>\n<tr>\n<td>Build and start image</td>\n<td align=\"center\">No</td>\n<td>Builds once, starts it read-only and without root, saves it</td>\n</tr>\n<tr>\n<td>Scan and policy</td>\n<td align=\"center\">No</td>\n<td>Scans the image and the source with Trivy and the Python interpreter with Grype, writes the SBOM, applies the policy. <strong>A blocked build ends here</strong></td>\n</tr>\n<tr>\n<td>Publish by digest</td>\n<td align=\"center\">Packages</td>\n<td>On the default branch only: checks the hash, then pushes that same image</td>\n</tr>\n<tr>\n<td>Sign evidence</td>\n<td align=\"center\">Signatures</td>\n<td>Runs no application code. Signs provenance, SBOM, test result and scan result for the published digest</td>\n</tr>\n</tbody></table>",
+        "sections": [
+          {
+            "id": "readme-scan-policy",
+            "title": "Scan policy",
+            "kind": "other",
+            "html": "<h2 id=\"readme-scan-policy\">Scan policy</h2>\n<table>\n<thead>\n<tr>\n<th>Finding</th>\n<th>Decision</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Critical vulnerability, or a secret</td>\n<td><strong>Blocked.</strong> Not published</td>\n</tr>\n<tr>\n<td>High or unrated vulnerability, or a high configuration finding</td>\n<td><strong>Needs approval.</strong> Published and marked; OP.see asks for the approval</td>\n</tr>\n<tr>\n<td>Anything else</td>\n<td>Clear</td>\n</tr>\n</tbody></table>\n<p>\"Needs approval\" is not an approval. An empty or unreadable report fails the build. Trivy covers packages; Grype covers the Python interpreter compiled into the base image. The build fails if Grype cannot find it.</p>"
+          },
+          {
+            "id": "readme-calling-it",
+            "title": "Calling it",
+            "kind": "other",
+            "html": "<h2 id=\"readme-calling-it\">Calling it</h2>\n<p>Use the full commit SHA, never a tag or branch:</p>\n<pre><code class=\"language-yaml\">jobs:\n  release-build:\n    uses: Soham-o/opsee-workflows/.github/workflows/release-build.yml@&lt;40-character commit&gt;\n    permissions:\n      contents: read\n      packages: write # used only by \"Publish by digest\"\n      id-token: write # used only by \"Sign evidence\"\n      attestations: write # used only by \"Sign evidence\"\n</code></pre>\n<p>Anyone can call a public reusable workflow. A valid signature therefore does not make an image ours.</p>"
+          },
+          {
+            "id": "readme-checking-the-evidence",
+            "title": "Checking the evidence",
+            "kind": "other",
+            "html": "<h2 id=\"readme-checking-the-evidence\">Checking the evidence</h2>\n<p><code>tools/verify_evidence.py</code> accepts an image only if all four signed statements come from this workflow, at a reviewed commit, on a GitHub-hosted runner, for the registered repository, branch, commit and digest. The workflow <strong>Verify evidence</strong> runs it with read access only and shows that each changed value is refused.</p>\n<p><strong>Signatures are public and permanent.</strong> They are written to Sigstore's transparency log and name the repository, workflow and commit.</p>"
+          },
+          {
+            "id": "readme-work-on-it",
+            "title": "Work on it",
+            "kind": "other",
+            "html": "<h2 id=\"readme-work-on-it\">Work on it</h2>\n<pre><code class=\"language-bash\">python3.12 -m venv .venv &amp;&amp; . .venv/bin/activate\npip install --require-hashes -r requirements-dev.txt\nruff format --check . &amp;&amp; ruff check . &amp;&amp; mypy &amp;&amp; pytest\n</code></pre>\n<p><code>tests/selftest.py</code> needs Docker and runs in CI: it builds a deliberately vulnerable image, plants a secret, and checks a stranger's genuine signature. All three must be refused. Nothing it builds is published.</p>"
+          }
+        ],
         "highlights": {
           "overview": "The reusable workflow that builds every OP.see demo service. OP.see trusts builds only from here, and only from commits that were reviewed.",
           "problem": "",

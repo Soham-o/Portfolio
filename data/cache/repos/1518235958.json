@@ -2,18 +2,43 @@
   "id": 1518235958,
   "name": "opsee-workflows",
   "processorVersion": 5,
-  "pushedAt": "2026-12-30T16:22:15Z",
-  "updatedAt": "2026-12-30T14:54:25Z",
+  "pushedAt": "2026-12-31T06:21:11Z",
+  "updatedAt": "2026-12-31T01:21:00Z",
   "defaultBranch": "main",
-  "fetchedAt": "2026-12-30T17:44:51.000Z",
+  "fetchedAt": "2026-12-31T06:44:33.819Z",
   "details": {
     "readme": {
       "path": "README.md",
-      "sha": "52bad6d9b0dd5933ad099ee8f183d6697094e423",
+      "sha": "26c5ac16c821014c1ae4387655d026f629c9468d",
       "htmlUrl": "https://github.com/Soham-o/opsee-workflows/blob/main/README.md",
       "title": "opsee-workflows",
-      "overviewHtml": "<p>The reusable workflow that builds every OP.see demo service. OP.see trusts builds only from here, and only from commits that were reviewed.</p>\n<table>\n<thead>\n<tr>\n<th>Job</th>\n<th align=\"center\">Can write</th>\n<th>Does</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Check request</td>\n<td align=\"center\">No</td>\n<td>Validates the caller and inputs</td>\n</tr>\n<tr>\n<td>Lint, types and tests</td>\n<td align=\"center\">No</td>\n<td>Checks that references are pinned, then tests</td>\n</tr>\n<tr>\n<td>Build and start image</td>\n<td align=\"center\">No</td>\n<td>Builds once, starts it read-only and without root, saves it</td>\n</tr>\n<tr>\n<td>Publish by digest</td>\n<td align=\"center\">Packages</td>\n<td>On the default branch only: checks the hash, then pushes that same image</td>\n</tr>\n<tr>\n<td>Vulnerability report</td>\n<td align=\"center\">No</td>\n<td><strong>Temporary.</strong> Scans the published digest and its base image. Reports only, never blocks</td>\n</tr>\n</tbody></table>\n<p><strong>Calling it.</strong> Use the full commit SHA, never a tag or branch:</p>\n<pre><code class=\"language-yaml\">uses: Soham-o/opsee-workflows/.github/workflows/release-build.yml@&lt;40-character commit&gt;\n</code></pre>\n<p>Anyone can call a public reusable workflow. OP.see therefore also checks which repository was built and which commit of this workflow signed the result.</p>\n<p><strong>Not here yet:</strong> enforced scanning, SBOM and signed attestations. They are Phase 2. The vulnerability report above does not approve an image; Phase 2 replaces it with a policy that blocks critical vulnerabilities.</p>",
-      "sections": [],
+      "overviewHtml": "<p>The reusable workflow that builds every OP.see demo service. OP.see trusts builds only from here, and only from commits that were reviewed.</p>\n<table>\n<thead>\n<tr>\n<th>Job</th>\n<th align=\"center\">Can write</th>\n<th>Does</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Check request</td>\n<td align=\"center\">No</td>\n<td>Validates the caller and inputs</td>\n</tr>\n<tr>\n<td>Lint, types and tests</td>\n<td align=\"center\">No</td>\n<td>Checks that references are pinned, then tests</td>\n</tr>\n<tr>\n<td>Build and start image</td>\n<td align=\"center\">No</td>\n<td>Builds once, starts it read-only and without root, saves it</td>\n</tr>\n<tr>\n<td>Scan and policy</td>\n<td align=\"center\">No</td>\n<td>Scans the image and the source with Trivy and the Python interpreter with Grype, writes the SBOM, applies the policy. <strong>A blocked build ends here</strong></td>\n</tr>\n<tr>\n<td>Publish by digest</td>\n<td align=\"center\">Packages</td>\n<td>On the default branch only: checks the hash, then pushes that same image</td>\n</tr>\n<tr>\n<td>Sign evidence</td>\n<td align=\"center\">Signatures</td>\n<td>Runs no application code. Signs provenance, SBOM, test result and scan result for the published digest</td>\n</tr>\n</tbody></table>",
+      "sections": [
+        {
+          "id": "readme-scan-policy",
+          "title": "Scan policy",
+          "kind": "other",
+          "html": "<h2 id=\"readme-scan-policy\">Scan policy</h2>\n<table>\n<thead>\n<tr>\n<th>Finding</th>\n<th>Decision</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Critical vulnerability, or a secret</td>\n<td><strong>Blocked.</strong> Not published</td>\n</tr>\n<tr>\n<td>High or unrated vulnerability, or a high configuration finding</td>\n<td><strong>Needs approval.</strong> Published and marked; OP.see asks for the approval</td>\n</tr>\n<tr>\n<td>Anything else</td>\n<td>Clear</td>\n</tr>\n</tbody></table>\n<p>\"Needs approval\" is not an approval. An empty or unreadable report fails the build. Trivy covers packages; Grype covers the Python interpreter compiled into the base image. The build fails if Grype cannot find it.</p>"
+        },
+        {
+          "id": "readme-calling-it",
+          "title": "Calling it",
+          "kind": "other",
+          "html": "<h2 id=\"readme-calling-it\">Calling it</h2>\n<p>Use the full commit SHA, never a tag or branch:</p>\n<pre><code class=\"language-yaml\">jobs:\n  release-build:\n    uses: Soham-o/opsee-workflows/.github/workflows/release-build.yml@&lt;40-character commit&gt;\n    permissions:\n      contents: read\n      packages: write # used only by \"Publish by digest\"\n      id-token: write # used only by \"Sign evidence\"\n      attestations: write # used only by \"Sign evidence\"\n</code></pre>\n<p>Anyone can call a public reusable workflow. A valid signature therefore does not make an image ours.</p>"
+        },
+        {
+          "id": "readme-checking-the-evidence",
+          "title": "Checking the evidence",
+          "kind": "other",
+          "html": "<h2 id=\"readme-checking-the-evidence\">Checking the evidence</h2>\n<p><code>tools/verify_evidence.py</code> accepts an image only if all four signed statements come from this workflow, at a reviewed commit, on a GitHub-hosted runner, for the registered repository, branch, commit and digest. The workflow <strong>Verify evidence</strong> runs it with read access only and shows that each changed value is refused.</p>\n<p><strong>Signatures are public and permanent.</strong> They are written to Sigstore's transparency log and name the repository, workflow and commit.</p>"
+        },
+        {
+          "id": "readme-work-on-it",
+          "title": "Work on it",
+          "kind": "other",
+          "html": "<h2 id=\"readme-work-on-it\">Work on it</h2>\n<pre><code class=\"language-bash\">python3.12 -m venv .venv &amp;&amp; . .venv/bin/activate\npip install --require-hashes -r requirements-dev.txt\nruff format --check . &amp;&amp; ruff check . &amp;&amp; mypy &amp;&amp; pytest\n</code></pre>\n<p><code>tests/selftest.py</code> needs Docker and runs in CI: it builds a deliberately vulnerable image, plants a secret, and checks a stranger's genuine signature. All three must be refused. Nothing it builds is published.</p>"
+        }
+      ],
       "images": [],
       "firstImage": null,
       "demoLinks": [],
@@ -28,8 +53,15 @@
       "tagline": "",
       "truncated": false
     },
-    "languages": {},
+    "languages": {
+      "Python": 27901,
+      "Shell": 418
+    },
     "tech": [
+      {
+        "name": "Python",
+        "source": "language"
+      },
       {
         "name": "GitHub Actions",
         "source": "file"

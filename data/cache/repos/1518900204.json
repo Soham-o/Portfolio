@@ -1,0 +1,53 @@
+{
+  "id": 1518900204,
+  "name": "opsee-gitops",
+  "processorVersion": 5,
+  "pushedAt": "2026-12-31T06:21:22Z",
+  "updatedAt": "2026-12-31T02:52:42Z",
+  "defaultBranch": "main",
+  "fetchedAt": "2026-12-31T06:44:33.819Z",
+  "details": {
+    "readme": {
+      "path": "README.md",
+      "sha": "99ea1578858276e394607136c591b8127665d073",
+      "htmlUrl": "https://github.com/Soham-o/opsee-gitops/blob/main/README.md",
+      "title": "opsee-gitops",
+      "overviewHtml": "<p>What should run in each environment. <a href=\"https://argo-cd.readthedocs.io/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Argo CD</a> makes the cluster equal to this repository.</p>\n<table>\n<thead>\n<tr>\n<th>Folder</th>\n<th>Content</th>\n<th>Who changes it</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><code>apps/</code></td>\n<td>One file per service and environment, with the image digest</td>\n<td>OP.see changes the digest. A pull request changes the rest</td>\n</tr>\n<tr>\n<td><code>charts/service/</code></td>\n<td>The Helm chart for both services</td>\n<td>Pull request</td>\n</tr>\n<tr>\n<td><code>argocd/</code></td>\n<td>One Argo CD project per environment, and the applications</td>\n<td>Pull request</td>\n</tr>\n<tr>\n<td><code>cluster/</code></td>\n<td>Namespaces, quotas, default-deny network, and the image rule</td>\n<td>Pull request</td>\n</tr>\n</tbody></table>\n<p>An empty digest means that nothing runs. A digest that OP.see did not write opens an incident there.</p>\n<p><strong>Nothing here is a secret.</strong> The demo services need none.</p>",
+      "sections": [
+        {
+          "id": "readme-check-a-change",
+          "title": "Check a change",
+          "kind": "other",
+          "html": "<h2 id=\"readme-check-a-change\">Check a change</h2>\n<p><code>python3 tests/check.py</code> renders everything. It needs Helm.</p>"
+        }
+      ],
+      "images": [],
+      "firstImage": null,
+      "demoLinks": [],
+      "highlights": {
+        "overview": "An empty digest means that nothing runs. A digest that OP.see did not write opens an incident there.",
+        "problem": "",
+        "features": []
+      },
+      "excerpt": "An empty digest means that nothing runs. A digest that OP.see did not write opens an incident there.",
+      "summary": "An empty digest means that nothing runs. A digest that OP.see did not write opens an incident there.",
+      "summaryFrom": "overview",
+      "tagline": "",
+      "truncated": false
+    },
+    "languages": {
+      "Python": 2390
+    },
+    "tech": [
+      {
+        "name": "Python",
+        "source": "language"
+      },
+      {
+        "name": "GitHub Actions",
+        "source": "file"
+      }
+    ]
+  },
+  "releases": []
+}

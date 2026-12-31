@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:44:07.187Z",
+  "generatedAt": "2026-12-31T06:44:33.819Z",
   "profile": {
     "login": "Soham-o",
     "name": "Soham Panda",
@@ -12,45 +12,53 @@
     "twitter": "",
     "followers": 48,
     "following": 31,
-    "publicRepos": 26,
+    "publicRepos": 28,
     "publicGists": 0,
     "createdAt": "2024-05-03T06:28:22Z"
   },
   "stats": {
-    "projects": 17,
+    "projects": 19,
     "stars": 1,
     "forks": 0,
     "releases": 0,
     "followers": 48,
-    "contributionsLastYear": 372,
+    "contributionsLastYear": 439,
     "languages": [
       {
-        "name": "Jupyter Notebook",
-        "pct": 49.8
+        "name": "Python",
+        "pct": 47.5
       },
       {
-        "name": "Python",
-        "pct": 39.4
+        "name": "Jupyter Notebook",
+        "pct": 41.2
       },
       {
         "name": "JavaScript",
-        "pct": 5.7
+        "pct": 4.8
       },
       {
         "name": "TypeScript",
-        "pct": 2.2
+        "pct": 2.7
       },
       {
         "name": "CSS",
-        "pct": 1.7
+        "pct": 1.4
       },
       {
         "name": "HTML",
-        "pct": 1.1
+        "pct": 0.9
+      },
+      {
+        "name": "PLpgSQL",
+        "pct": 0.8
+      },
+      {
+        "name": "Other",
+        "pct": 0.6
       }
     ],
     "primaryLanguages": {
-      "Python": 9,
+      "Python": 12,
       "JavaScript": 1,
       "Jupyter Notebook": 5,
       "HTML": 1
@@ -58,11 +66,11 @@
   },
   "contributions": {
     "available": true,
-    "total": 372,
-    "commits": 169,
-    "pullRequests": 43,
+    "total": 439,
+    "commits": 225,
+    "pullRequests": 51,
     "issues": 0,
-    "reviews": 0,
+    "reviews": 1,
     "days": [
       {
         "date": "2025-12-28",
@@ -1534,24 +1542,28 @@
       },
       {
         "date": "2026-12-30",
-        "count": 16
+        "count": 49
+      },
+      {
+        "date": "2026-12-31",
+        "count": 34
       }
     ],
     "contributedTo": [
       {
         "nameWithOwner": "openclaw/openclaw",
         "url": "https://github.com/openclaw/openclaw",
-        "stars": 397139
+        "stars": 397162
       },
       {
         "nameWithOwner": "heilcheng/awesome-agent-skills",
         "url": "https://github.com/heilcheng/awesome-agent-skills",
-        "stars": 6545
+        "stars": 6547
       },
       {
         "nameWithOwner": "1jehuang/jcode",
         "url": "https://github.com/1jehuang/jcode",
-        "stars": 24297
+        "stars": 24301
       },
       {
         "nameWithOwner": "everhush/LibrEd",
