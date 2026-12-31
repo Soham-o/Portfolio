@@ -13,7 +13,7 @@
     <meta property="og:url" content="https://soham-o.github.io/Portfolio/projects/opsee.html">
     <meta property="og:image" content="https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/dashboard/eligible.png">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Opsee","description":"Decides whether a build may reach production, and keeps the proof.","codeRepository":"https://github.com/Soham-o/opsee","programmingLanguage":"Python","dateCreated":"2026-12-31T05:14:49Z","dateModified":"2026-12-31T06:35:05Z","license":"https://spdx.org/licenses/MIT.html","author":{"@type":"Person","name":"Soham Panda","url":"https://github.com/Soham-o"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Opsee","description":"Decides whether a build may reach production, and keeps the proof.","codeRepository":"https://github.com/Soham-o/opsee","programmingLanguage":"Python","dateCreated":"2026-12-31T05:14:49Z","dateModified":"2026-12-31T10:47:18Z","license":"https://spdx.org/licenses/MIT.html","author":{"@type":"Person","name":"Soham Panda","url":"https://github.com/Soham-o"}}</script>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../style.css">
@@ -104,7 +104,7 @@
                     </div>
                 </div>
                 <div class="tech-tags"><span class="tech-tag">Python</span><span class="tech-tag">TypeScript</span><span class="tech-tag">PLpgSQL</span><span class="tech-tag">FastAPI</span><span class="tech-tag">Requests</span><span class="tech-tag">Uvicorn</span><span class="tech-tag">Docker</span><span class="tech-tag">GitHub Actions</span></div>
-                <ul class="sync-langs sync-langs-compact"><li class="sync-lang"><span class="sync-lang-name">Python</span><span class="sync-lang-bar"><span style="width:85.7%"></span></span><span class="sync-lang-pct">85.7%</span></li><li class="sync-lang"><span class="sync-lang-name">TypeScript</span><span class="sync-lang-bar"><span style="width:5.2%"></span></span><span class="sync-lang-pct">5.2%</span></li><li class="sync-lang"><span class="sync-lang-name">PLpgSQL</span><span class="sync-lang-bar"><span style="width:4.8%"></span></span><span class="sync-lang-pct">4.8%</span></li><li class="sync-lang"><span class="sync-lang-name">HCL</span><span class="sync-lang-bar"><span style="width:1.4%"></span></span><span class="sync-lang-pct">1.4%</span></li><li class="sync-lang"><span class="sync-lang-name">Shell</span><span class="sync-lang-bar"><span style="width:1%"></span></span><span class="sync-lang-pct">0.8%</span></li><li class="sync-lang"><span class="sync-lang-name">JavaScript</span><span class="sync-lang-bar"><span style="width:1%"></span></span><span class="sync-lang-pct">0.7%</span></li></ul>
+                <ul class="sync-langs sync-langs-compact"><li class="sync-lang"><span class="sync-lang-name">Python</span><span class="sync-lang-bar"><span style="width:85.8%"></span></span><span class="sync-lang-pct">85.8%</span></li><li class="sync-lang"><span class="sync-lang-name">TypeScript</span><span class="sync-lang-bar"><span style="width:5.2%"></span></span><span class="sync-lang-pct">5.2%</span></li><li class="sync-lang"><span class="sync-lang-name">PLpgSQL</span><span class="sync-lang-bar"><span style="width:4.8%"></span></span><span class="sync-lang-pct">4.8%</span></li><li class="sync-lang"><span class="sync-lang-name">HCL</span><span class="sync-lang-bar"><span style="width:1.4%"></span></span><span class="sync-lang-pct">1.4%</span></li><li class="sync-lang"><span class="sync-lang-name">Shell</span><span class="sync-lang-bar"><span style="width:1%"></span></span><span class="sync-lang-pct">0.8%</span></li><li class="sync-lang"><span class="sync-lang-name">JavaScript</span><span class="sync-lang-bar"><span style="width:1%"></span></span><span class="sync-lang-pct">0.7%</span></li></ul>
                 <div class="fp-links">
                         <a href="https://github.com/Soham-o/opsee" target="_blank" rel="noopener" aria-label="Repository on GitHub"><i class="fab fa-github"></i></a>
                         <a href="https://github.com/Soham-o/opsee" target="_blank" rel="noopener" class="btn-visit">View on GitHub</a>
@@ -120,6 +120,7 @@
                 <span class="skills-cat-label">On this page</span>
                 <ol>
                     <li><a href="#readme-repository-map">Repository map</a></li>
+                    <li><a href="#readme-key-engineering-highlights">Key engineering highlights</a></li>
                     <li><a href="#readme-how-it-fits-together">How it fits together</a></li>
                     <li><a href="#readme-how-the-release-gate-works">How the release gate works</a></li>
                     <li><a href="#readme-what-it-looks-like">What it looks like</a></li>
@@ -131,7 +132,9 @@
             </nav>
             <div class="readme-body">
                 <p class="sync-caption sync-caption-left">From <a href="https://github.com/Soham-o/opsee/blob/main/README.md" target="_blank" rel="noopener">README.md</a> in the repository.</p>
-                <p><strong>OP.see decides whether a build may reach production, and keeps the proof.</strong> It takes a build from GitHub Actions, checks the signatures that show who really built it, applies a written policy, asks a person when the policy says so, deploys through Git, watches the new version, and goes back if it is bad. Every step ends up in an audit trail that shows if somebody changes it later.</p>
+                <p><strong>OP.see decides whether a build may reach production, and keeps the proof.</strong></p>
+<p><strong>The problem:</strong> a green pipeline does not say who really built an image, whether it is still safe today, or who allowed it. Those answers are usually spread over logs and chats, and they are missing when something goes wrong.</p>
+<p><strong>What OP.see does:</strong> it checks the signatures of every build from GitHub Actions, applies a written policy, asks a person when the policy says so, deploys through Git, watches the new version, and goes back if it is bad. Every step ends up in an audit trail that shows if somebody changes it later.</p>
 <p><a href="https://github.com/Soham-o/opsee/actions/workflows/ci.yml" target="_blank" rel="noopener noreferrer nofollow"><img src="https://github.com/Soham-o/opsee/actions/workflows/ci.yml/badge.svg" alt="CI" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></a> · Python, FastAPI, PostgreSQL · React, TypeScript · Sigstore, Trivy, Argo CD, Prometheus, n8n · MIT</p>
 <p><em>A portfolio project. It runs on one computer with synthetic data, and "production" is a namespace called <code>prod-sim</code>.</em></p>
 <p><img src="https://raw.githubusercontent.com/Soham-o/opsee/main/docs/images/dashboard/eligible.png" alt="An eligible release: six of six kinds of evidence verified, nine of nine policy rules passed" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
@@ -143,35 +146,36 @@
 <tr>
 <th>Repository</th>
 <th>Role</th>
-<th>Who may write to <code>main</code></th>
+<th>Trust boundary</th>
 </tr>
 </thead>
 <tbody><tr>
 <td><strong>opsee</strong> (you are here)</td>
 <td>The control plane: policy, approvals, audit trail, dashboard</td>
-<td>Pull request</td>
+<td>Decides. Its API never holds a key that can deploy</td>
 </tr>
 <tr>
 <td><a href="https://github.com/Soham-o/opsee-workflows" target="_blank" rel="noopener noreferrer nofollow">opsee-workflows</a></td>
 <td>The one trusted build: test, scan, publish, sign</td>
-<td>Pull request</td>
+<td>The only place whose signatures count, and only at a reviewed commit</td>
 </tr>
 <tr>
 <td><a href="https://github.com/Soham-o/opsee-demo-payments" target="_blank" rel="noopener noreferrer nofollow">opsee-demo-payments</a></td>
 <td>Demo service: payments</td>
-<td>Pull request</td>
+<td>Read only for OP.see. Cannot change how it is built</td>
 </tr>
 <tr>
 <td><a href="https://github.com/Soham-o/opsee-demo-orders" target="_blank" rel="noopener noreferrer nofollow">opsee-demo-orders</a></td>
 <td>Demo service: orders, calls payments</td>
-<td>Pull request</td>
+<td>The same</td>
 </tr>
 <tr>
 <td><a href="https://github.com/Soham-o/opsee-gitops" target="_blank" rel="noopener noreferrer nofollow">opsee-gitops</a></td>
 <td>What should run in each environment</td>
-<td>Pull request, and the App <code>opsee-deployer</code> for image digests</td>
+<td>The only place <code>opsee-deployer</code> can write to</td>
 </tr>
 </tbody></table>
+<p><code>main</code> is protected in all five: changes need a pull request and green checks.</p>
 <p><strong>Why five and not one?</strong> GitHub gives Apps their permissions per repository.</p>
 <ul>
 <li><strong>The key that deploys cannot touch code.</strong> <code>opsee-deployer</code> can write to <code>opsee-gitops</code> and nowhere else.</li>
@@ -179,6 +183,46 @@
 <li><strong>A service cannot change how it is built.</strong> It calls <code>opsee-workflows</code> at one reviewed commit, and OP.see refuses every other commit.</li>
 <li><strong>No loops.</strong> A deployment is a commit in <code>opsee-gitops</code>, so it never starts a new build.</li>
 </ul>
+                </section>
+                <section class="readme-section" data-kind="features">
+<h2 id="readme-key-engineering-highlights">Key engineering highlights</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Verified result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Least privilege</strong></td>
+<td>Two GitHub Apps: one can only read two repositories, the other can only write to one. Permissions read back from GitHub</td>
+</tr>
+<tr>
+<td><strong>Evidence, not trust</strong></td>
+<td>6 kinds of evidence per image. When one trusted value is changed, the genuine evidence is refused: 7 of 7 variants</td>
+</tr>
+<tr>
+<td><strong>Policy as code</strong></td>
+<td>9 rules decide before any environment. The policy engine and state machines have 100% branch coverage</td>
+</tr>
+<tr>
+<td><strong>Tests</strong></td>
+<td>196 component tests on a real PostgreSQL; 30 acceptance and failure tests on a real, disposable cluster</td>
+</tr>
+<tr>
+<td><strong>Speed</strong></td>
+<td>334 webhooks per second, 95% answered within 86 ms</td>
+</tr>
+<tr>
+<td><strong>Recovery</strong></td>
+<td>9 injected failures, each finished its release within the limit of 10 minutes</td>
+</tr>
+<tr>
+<td><strong>Known vulnerabilities</strong></td>
+<td>None in OP.see's own Python and npm packages (<code>pip-audit</code>, <code>npm audit</code>). Trivy finds none in both demo images; Grype finds 11 medium and 4 low in their Python interpreter</td>
+</tr>
+</tbody></table>
+<p>Where the numbers come from: <a href="https://github.com/Soham-o/opsee/blob/main/docs/PHASE_8_REPORT.md" target="_blank" rel="noopener noreferrer nofollow">test report</a>, <a href="https://github.com/Soham-o/opsee/blob/main/docs/PHASE_2_REPORT.md" target="_blank" rel="noopener noreferrer nofollow">Phase 2</a>, <a href="https://github.com/Soham-o/opsee/blob/main/docs/PHASE_3_REPORT.md" target="_blank" rel="noopener noreferrer nofollow">Phase 3</a>.</p>
                 </section>
                 <section class="readme-section" data-kind="other">
 <h2 id="readme-how-it-fits-together">How it fits together</h2>
@@ -300,7 +344,7 @@
 <td>Signed images of both services. OP.see signed in, found six real builds, called four signed ones eligible and blocked two unsigned ones</td>
 </tr>
 <tr>
-<td>✅ <strong>Tested on a disposable cluster,</strong> with stand-ins for GitHub</td>
+<td>✅ <strong>Tested end to end on a disposable cluster,</strong> with stand-ins for GitHub</td>
 <td>Approval, deployment, bad version and way back, somebody else's change, a crash of the worker and the database: 30 of 30 tests</td>
 </tr>
 <tr>
@@ -393,7 +437,7 @@
             </div>
         </section>
 
-        <p class="sync-status is-centered" data-sync-status data-synced-at="2026-12-31T06:44:33.819Z" data-stale-after="36"><span class="sync-dot" aria-hidden="true"></span><span class="sync-status-text">GitHub data synced 31 Dec 2026</span></p>
+        <p class="sync-status is-centered" data-sync-status data-synced-at="2026-12-31T15:25:30.762Z" data-stale-after="36"><span class="sync-dot" aria-hidden="true"></span><span class="sync-status-text">GitHub data synced 31 Dec 2026</span></p>
     </main>
 
     <footer class="footer">
