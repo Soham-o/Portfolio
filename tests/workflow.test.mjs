@@ -93,3 +93,12 @@ test('workflow: static.yml skips cleanly without Pages and publishes only the as
   assert.equal(steps.find((s) => s.name === 'Upload artifact').with.path, '_site');
   assert.ok('workflow_call' in wf.on);
 });
+
+test('workflow: a failed Pages deployment is retried once', async () => {
+  const { steps } = (await load('static.yml')).jobs.deploy;
+  const deploys = steps.filter((s) => String(s.uses).startsWith('actions/deploy-pages'));
+  assert.equal(deploys.length, 2);
+  assert.equal(deploys[0]['continue-on-error'], true);
+  assert.equal(deploys[1].if, "steps.deployment.outcome == 'failure'");
+  assert.ok(!deploys[1]['continue-on-error'], 'the second failure still fails the job');
+});

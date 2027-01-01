@@ -26,16 +26,22 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(() => loader.classList.remove('transition-active'), 1500);
     }
 
-    document.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', (e) => {
-            const href   = link.getAttribute('href');
-            const target = link.getAttribute('target');
-            if (loader && href && !href.startsWith('#') && target !== '_blank' && !href.includes('mailto')) {
-                e.preventDefault();
-                loader.classList.add('transition-exit');
-                setTimeout(() => { window.location.href = href; }, 600);
-            }
-        });
+    // Delegated, so links added later (e.g. by the console) get the transition too
+    document.addEventListener('click', (e) => {
+        const link = e.target.closest('a[href]');
+        if (!link || !loader || e.defaultPrevented) return;
+        // Leave "open in new tab / window / download" clicks to the browser
+        if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        const href = link.getAttribute('href');
+        if (href.startsWith('#') || link.target === '_blank' || href.includes('mailto')) return;
+        e.preventDefault();
+        loader.classList.add('transition-exit');
+        setTimeout(() => { window.location.href = href; }, 600);
+    });
+
+    // Back button: browsers may restore the page with the exit cover still showing
+    window.addEventListener('pageshow', (e) => {
+        if (e.persisted && loader) loader.classList.remove('transition-exit', 'transition-active');
     });
 
     // ── 3. TIMELINE SCROLL ───────────────────────────────────
@@ -50,7 +56,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (!container || !lineProgress) return;
 
-        window.addEventListener('scroll', () => {
+        const update = () => {
             const rect       = container.getBoundingClientRect();
             const startPoint = window.innerHeight * 0.8;
             let pct = ((startPoint - rect.top) / (rect.height * 1.2)) * 100;
@@ -64,7 +70,9 @@ document.addEventListener('DOMContentLoaded', () => {
                     item.classList.remove('active');
                 }
             });
-        });
+        };
+        window.addEventListener('scroll', update, { passive: true });
+        update(); // items already on screen shouldn't wait for the first scroll
     }
 
     setupTimeline('experience');

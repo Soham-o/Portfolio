@@ -215,8 +215,8 @@ test('assemble-site: only public website files are deployed', async () => {
   const res = spawnSync('bash', [path.join(REPO_ROOT, 'tools/assemble-site.sh'), out], { cwd: REPO_ROOT, encoding: 'utf8' });
   assert.equal(res.status, 0, res.stderr);
   const files = Object.keys(await snapshotTree(out));
-  const allowed = /^(index|about|projects|journey)\.html$|^(style\.css|script\.js|github-sync\.js|sitemap\.xml)$|^Image-Doc\/[^/]+$|^projects\/[a-z0-9-]+\.html$/;
+  const allowed = /^(index|about|projects|journey)\.html$|^(style\.css|script\.js|github-sync\.js|agent-swarm\.js|ask-console\.js|knowledge-base\.json|github-data\.json|favicon\.svg|sitemap\.xml)$|^Image-Doc\/[^/]+$|^projects\/[a-z0-9-]+\.html$/;
   for (const f of files) assert.match(f, allowed, `unexpected file in deploy: ${f}`);
-  for (const must of ['index.html', 'projects.html', 'journey.html', 'style.css', 'Image-Doc/resume.pdf']) assert.ok(files.includes(must), must);
+  for (const must of ['index.html', 'projects.html', 'journey.html', 'style.css', 'Image-Doc/resume.pdf', 'agent-swarm.js', 'ask-console.js', 'knowledge-base.json', 'github-data.json', 'favicon.svg']) assert.ok(files.includes(must), must);
   for (const f of files) assert.doesNotMatch(f, /^(data|tools|tests|content|docs|relay|templates|node_modules|\.github)\/|package/, f);
 });

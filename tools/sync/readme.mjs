@@ -157,6 +157,7 @@ export function sanitizeReadmeHtml(html, resolve) {
         const out = { ...attribs, loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' };
         const src = resolve(attribs.src, 'image');
         if (src) out.src = src; else delete out.src;
+        if (out.alt === undefined) out.alt = ''; // otherwise screen readers announce the file name
         return { tagName, attribs: out };
       },
       source: (tagName, attribs) => {
@@ -478,4 +479,21 @@ export function resanitize(html) {
     return null;
   };
   return sanitizeReadmeHtml(String(html ?? ''), resolve);
+}
+
+/**
+ * READMEs often link to headings that were renamed or never written. Point those links at the one
+ * heading that clearly matches, and turn the rest into plain text so no link leads nowhere.
+ */
+export function repairAnchors(html) {
+  const key = (id) => id.replace(/^readme-/, '').replace(/[^\p{L}\p{N}]/gu, '');
+  const ids = [...html.matchAll(/\sid="(readme-[^"]*)"/g)].map((m) => m[1]);
+  return html.replace(/<a href="#(readme-[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g, (link, id, attrs, text) => {
+    if (ids.includes(id)) return link;
+    const k = key(id);
+    const same = ids.filter((x) => key(x) === k);
+    const near = k.length < 5 ? [] : ids.filter((x) => key(x).startsWith(k));
+    const target = k && (same[0] || (near.length === 1 ? near[0] : null));
+    return target ? `<a href="#${target}"${attrs}>${text}</a>` : text;
+  });
 }
