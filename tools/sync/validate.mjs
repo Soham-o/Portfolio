@@ -21,7 +21,7 @@ export function isGeneratedPath(rel) {
   return GENERATED_PATTERNS.some((re) => re.test(rel));
 }
 
-const ALLOWED_SCRIPT = /<script(?![^>]*(?:src="(?:\.\.\/)?(?:script|github-sync)\.js"|type="application\/ld\+json"))[^>]*>/i;
+const ALLOWED_SCRIPT = /<script(?![^>]*(?:src="(?:\.\.\/)?(?:script|github-sync|agent-swarm)\.js"|type="application\/ld\+json"))[^>]*>/i;
 
 export function validateHtml(name, content) {
   const problems = [];

@@ -2075,3 +2075,224 @@ button.sync-filter {
     .sync-filters { margin-bottom: 2.5rem; }
 }
 .sync-card .case-grid { width: 100%; text-align: left; }
+
+
+/* ════════════════════════════════════════════════════════════
+   FIXES — responsive navigation and small-screen text
+   ════════════════════════════════════════════════════════════ */
+/* Hovered pills kept the page colour as text: dark on dark, light on light */
+.skill-item:hover { color: var(--text-color); }
+/* The menu was hidden between 769px and 1024px with nothing in its place */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .nav-links { display: block; }
+    .nav-links a { margin-right: 1.25rem; }
+}
+@media (max-width: 480px) {
+    /* Two columns: three didn't fit, so "Python" and "Web" overlapped */
+    .hero-stats-strip { display: grid; grid-template-columns: 1fr 1fr; padding: 1rem 1.5rem; }
+    .hstat-num { font-size: 1.8rem; }
+    /* "Themselves." ran off the right edge */
+    .title-section h1 { font-size: clamp(1.9rem, 11vw, 3rem); }
+}
+
+
+/* ════════════════════════════════════════════════════════════
+   ASK ABOUT ME — console + contact form (index.html, ask-console.js)
+   Same card, pill, field and button styles as the projects page.
+   ════════════════════════════════════════════════════════════ */
+.ask-section {
+    max-width: 980px;
+    margin: 0 auto 6rem;
+    padding: 0 2rem;
+    text-align: center;
+    scroll-margin-top: 7rem;
+}
+.ask-section .section-heading { margin-bottom: 0.5rem; }
+.ask-console {
+    position: relative;
+    z-index: 3;
+    margin-top: 2.5rem;
+    padding: 2.5rem;
+    text-align: left;
+    background: var(--text-color);
+    border: 3px solid var(--text-color);
+    border-radius: 2rem;
+}
+.ask-tabs { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-bottom: 1.5rem; }
+.ask-section:not(.is-ready) .ask-tabs,
+.ask-section:not(.is-ready) .ask-panel { display: none; }
+.ask-section [hidden] { display: none; }
+
+.ask-log {
+    height: 340px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 1.25rem 1.4rem;
+    border-radius: 1.2rem;
+    border: 1px solid rgba(128, 128, 128, 0.18);
+    background: rgba(128, 128, 128, 0.06);
+    color: var(--text-color);
+}
+.ask-log:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+.ask-line { max-width: 46rem; animation: askIn 0.3s ease both; }
+.ask-line + .ask-line { margin-top: 1.25rem; }
+.ask-line p { font-size: 0.95rem; font-weight: 500; line-height: 1.65; overflow-wrap: anywhere; }
+.ask-who,
+.ask-prompt {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+.ask-who { display: block; margin-bottom: 0.25rem; }
+.ask-line-you .ask-who { color: var(--text-color); opacity: 0.6; }
+.ask-line-you p { font-weight: 700; }
+.ask-line.is-pending p { animation: twinkle 1s infinite ease-in-out; transform-origin: left; }
+@keyframes askIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: none; }
+}
+.ask-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1.2rem; margin-top: 0.6rem; }
+.ask-link {
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--primary);
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    text-decoration: none;
+}
+.ask-link:hover { text-decoration: underline; }
+.ask-link:focus-visible,
+.ask-console .btn-primary:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+
+.ask-chips { display: flex; flex-wrap: wrap; gap: 0.55rem; margin: 1.25rem 0; min-height: 2.2rem; }
+.ask-chip { font-family: inherit; cursor: pointer; text-align: left; }
+.ask-form { display: flex; align-items: center; gap: 0.75rem; }
+.ask-prompt { font-size: 1.1rem; }
+.ask-console .sync-search,
+.ask-console .sync-select { font-size: 1rem; }
+.ask-form .sync-search { flex: 1 1 auto; }
+.ask-console .btn-primary { font-family: inherit; font-size: 1rem; cursor: pointer; }
+.ask-console .btn-primary:disabled { opacity: 0.5; cursor: progress; }
+.ask-console .ask-submit { padding: 0.6rem 1.4rem; }
+
+.ask-contact { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.ask-field { display: flex; flex-direction: column; min-width: 0; }
+.ask-field-wide { grid-column: 1 / -1; }
+.ask-field label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+.ask-field .sync-search,
+.ask-field .sync-select { flex: none; width: 100%; }
+.ask-field textarea.sync-search { border-radius: 1.2rem; resize: vertical; line-height: 1.6; }
+.ask-field [aria-invalid="true"] { border-color: #e5534b; }
+.ask-error { font-size: 0.8rem; font-weight: 600; color: var(--text-color); margin-top: 0.35rem; }
+.ask-error:empty { display: none; }
+.ask-error::before { content: '! '; color: #e5534b; font-weight: 800; }
+.ask-trap { display: none; }
+.ask-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
+.ask-status { flex: 1 1 220px; font-size: 0.9rem; font-weight: 600; line-height: 1.5; color: var(--text-color); }
+.ask-sent { text-align: center; padding: 3rem 1rem; color: var(--text-color); }
+.ask-sent i { font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem; }
+.ask-sent h3 { font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem; }
+.ask-sent p { font-weight: 500; margin-bottom: 1.5rem; overflow-wrap: anywhere; }
+.ask-noscript { color: var(--text-color); font-weight: 600; }
+.ask-noscript a { color: var(--primary); }
+
+@media (min-width: 1025px) {
+    /* Leave room for the fixed "Hire Me" badge in the corner */
+    .ask-section { max-width: min(880px, calc(100vw - 440px)); padding: 0; }
+}
+@media (max-width: 768px) {
+    .ask-section { padding: 0 1.5rem; margin-bottom: 4rem; }
+    .ask-console { padding: 1.5rem 1.25rem; border-radius: 1.5rem; }
+    .ask-console .card-bg { border-radius: 1.5rem; }
+    .ask-contact { grid-template-columns: 1fr; }
+    .ask-log { padding: 1rem; }
+    .ask-form { gap: 0.5rem; }
+    .ask-console .btn-primary { width: auto; }
+    .ask-contact .btn-primary { width: 100%; }
+}
+
+
+/* ════════════════════════════════════════════════════════════
+   AGENT SWARM — decorative cursors + navbar toggle (agent-swarm.js)
+   ════════════════════════════════════════════════════════════ */
+.swarm-layer {
+    position: fixed;
+    inset: 0;
+    z-index: 60;              /* above the page, below the navbar (100) */
+    overflow: hidden;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+.swarm-layer.is-quiet { opacity: 0.2; }
+.swarm-agent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    opacity: 0.7;
+    will-change: transform;
+    transition: opacity 0.3s ease;
+}
+.swarm-agent.is-near { opacity: 0.25; }
+.swarm-tag { transition: opacity 0.4s ease; }
+.swarm-agent.is-moving .swarm-tag { opacity: 0.3; } /* faint while passing over content */
+.swarm-agent svg { fill: var(--primary); stroke: var(--bg-color); stroke-width: 1.2; }
+.swarm-agent.is-alt svg { fill: var(--text-color); }
+.swarm-tag,
+.swarm-note {
+    margin-left: 13px;
+    padding: 0.18rem 0.6rem;
+    border-radius: 20px;
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+}
+.swarm-tag { background: var(--primary); color: #1b1b1b; }
+body:not(.dark-mode) .swarm-agent:not(.is-alt) .swarm-tag { color: #fff; }
+.swarm-agent.is-alt .swarm-tag { background: var(--text-color); color: var(--bg-color); }
+.swarm-note {
+    margin-top: 3px;
+    font-weight: 600;
+    color: var(--text-color);
+    background: var(--bg-color);
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+.swarm-agent.is-noting .swarm-note { opacity: 1; }
+.swarm-toggle {
+    font: inherit;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--text-color);
+    padding: 0.35rem 0.8rem;
+    border-radius: 30px;
+    border: 1.5px solid rgba(128, 128, 128, 0.35);
+    background: rgba(128, 128, 128, 0.05);
+    white-space: nowrap;
+    cursor: pointer;
+    transition: border-color 0.22s ease, background 0.22s ease;
+}
+.swarm-toggle:hover,
+.swarm-toggle[aria-pressed="true"] { border-color: var(--primary); }
+.swarm-toggle:focus-visible,
+.theme-btn:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+    .ask-line,
+    .ask-line.is-pending p { animation: none; }
+}

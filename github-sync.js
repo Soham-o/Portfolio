@@ -4,6 +4,32 @@
 (function () {
     'use strict';
 
+    // ── GitHub data for other scripts (ask-console.js) ───────
+    // github-data.json is built at each deploy, so visitors never touch GitHub's
+    // rate-limited API. Cached for an hour; an old copy is used if a refresh fails.
+    var TTL = 3600000;
+    window.PortfolioGitHub = {
+        load: function (opts) {
+            var now = opts && opts.now ? opts.now() : Date.now();
+            var cached = null;
+            try {
+                cached = JSON.parse(localStorage.getItem('github-data'));
+                if (!cached || !cached.data || !Array.isArray(cached.data.projects)) cached = null;
+            } catch (e) { cached = null; }
+            if (cached && now >= cached.at && now - cached.at < TTL) return Promise.resolve({ data: cached.data, source: 'cache' });
+            return fetch('github-data.json').then(function (r) {
+                if (!r.ok) throw new Error(String(r.status));
+                return r.json();
+            }).then(function (data) {
+                if (!data || !Array.isArray(data.projects)) throw new Error('unexpected data');
+                try { localStorage.setItem('github-data', JSON.stringify({ at: now, data: data })); } catch (e) { /* storage unavailable */ }
+                return { data: data, source: 'network' };
+            }).catch(function () {
+                return cached ? { data: cached.data, source: 'stale' } : { data: null, source: 'none' };
+            });
+        }
+    };
+
     // ── Sync health indicator ────────────────────────────────
     function relative(ms) {
         var mins = Math.round(ms / 60000);

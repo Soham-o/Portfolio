@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Soham Panda – AI Automation Engineer who builds autonomous pipelines, LLM-powered agents, and workflow systems that run without human intervention.">
     <title>Soham Panda | AI Automation Engineer</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
@@ -29,9 +30,9 @@
                 <div class="logo-circle">SP</div>
             </div>
             <div class="nav-socials">
-                <a href="https://github.com/Soham-o" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/soham-panda-a90720336/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                <button id="theme-switcher" class="theme-btn">
+                <a href="https://github.com/Soham-o" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/soham-panda-a90720336/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <button id="theme-switcher" class="theme-btn" aria-label="Switch between light and dark theme">
                     <div class="sun-container">
                         <div class="sun-core"></div>
                         <div class="sun-rays"></div>
@@ -66,7 +67,7 @@
             <div class="spinning-text">
                 <svg viewBox="0 0 100 100" width="100" height="100">
                     <defs><path id="circle" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" /></defs>
-                    <text font-size="10"><textPath xlink:href="#circle">Computer Science • AI & Automation • Web Development •</textPath></text>
+                    <text font-size="9"><textPath xlink:href="#circle" textLength="229" lengthAdjust="spacingAndGlyphs">Computer Science • AI & Automation • Web Development •</textPath></text>
                 </svg>
             </div>
             <a href="mailto:sohampanda95599@gmail.com" class="hire-me-btn">Hire Me</a>
@@ -86,14 +87,88 @@
         <div class="hstat"><span class="hstat-num">GitHub</span><span class="hstat-label">Public Project Index</span></div>
     </section>
 
+    <!-- ── ASK ABOUT ME: answers live in knowledge-base.json, settings at the top of ask-console.js ── -->
+    <section class="ask-section" id="ask" aria-labelledby="ask-title">
+        <h2 class="section-heading" id="ask-title">Ask About Me</h2>
+        <p class="projects-subtitle">Skip the scrolling. Ask the console about my work, or ping me directly.</p>
+
+        <div class="ask-console">
+            <div class="card-bg"></div>
+            <div class="ask-tabs" role="tablist" aria-label="Ask or contact">
+                <button type="button" class="skill-item sync-filter is-active" role="tab" id="ask-tab-console" aria-controls="ask-panel-console" aria-selected="true">Console</button>
+                <button type="button" class="skill-item sync-filter" role="tab" id="ask-tab-contact" aria-controls="ask-panel-contact" aria-selected="false" tabindex="-1">Ping Me Directly</button>
+            </div>
+
+            <div class="ask-panel" id="ask-panel-console" role="tabpanel" aria-labelledby="ask-tab-console">
+                <div class="ask-log" role="log" aria-live="polite" aria-label="Conversation" tabindex="0"></div>
+                <div class="ask-chips" aria-label="Suggested questions"></div>
+                <form class="ask-form" autocomplete="off">
+                    <span class="ask-prompt" aria-hidden="true">&gt;</span>
+                    <label class="visually-hidden" for="ask-input">Ask a question</label>
+                    <input class="sync-search" id="ask-input" type="text" maxlength="300" placeholder="Ask anything about my work...">
+                    <button type="submit" class="btn-primary ask-submit">Ask</button>
+                </form>
+            </div>
+
+            <div class="ask-panel" id="ask-panel-contact" role="tabpanel" aria-labelledby="ask-tab-contact" hidden>
+                <form class="ask-contact" novalidate>
+                    <div class="ask-field">
+                        <label for="ask-name">Name</label>
+                        <input class="sync-search" id="ask-name" name="name" type="text" maxlength="80" autocomplete="name" required aria-describedby="ask-name-error">
+                        <span class="ask-error" id="ask-name-error"></span>
+                    </div>
+                    <div class="ask-field">
+                        <label for="ask-from">Email or handle</label>
+                        <input class="sync-search" id="ask-from" name="from" type="text" maxlength="120" autocomplete="email" required aria-describedby="ask-from-error">
+                        <span class="ask-error" id="ask-from-error"></span>
+                    </div>
+                    <div class="ask-field ask-field-wide">
+                        <label for="ask-topic">Topic</label>
+                        <select class="sync-select" id="ask-topic" name="topic" required aria-describedby="ask-topic-error">
+                            <option value="">Choose one...</option>
+                            <option>Internship</option>
+                            <option>Freelance project</option>
+                            <option>Collaboration</option>
+                            <option>Feedback</option>
+                            <option>Just saying hi</option>
+                        </select>
+                        <span class="ask-error" id="ask-topic-error"></span>
+                    </div>
+                    <div class="ask-field ask-field-wide">
+                        <label for="ask-message">Message</label>
+                        <textarea class="sync-search" id="ask-message" name="message" rows="5" maxlength="3000" required aria-describedby="ask-message-error"></textarea>
+                        <span class="ask-error" id="ask-message-error"></span>
+                    </div>
+                    <!-- Spam trap: hidden from people, ticked by bots -->
+                    <input type="checkbox" name="botcheck" class="ask-trap" tabindex="-1" aria-hidden="true" autocomplete="off">
+                    <div class="ask-field-wide ask-actions">
+                        <button type="submit" class="btn-primary">Send Message</button>
+                        <p class="ask-status" role="status"></p>
+                    </div>
+                </form>
+                <div class="ask-sent" role="status" hidden>
+                    <i class="fas fa-circle-check" aria-hidden="true"></i>
+                    <h3>Message delivered.</h3>
+                    <p>Thanks, <span class="ask-sent-name"></span>. It's on its way to Soham.</p>
+                    <button type="button" class="skill-item sync-filter ask-again">Send another</button>
+                </div>
+            </div>
+
+            <noscript><p class="ask-noscript">The console needs JavaScript. You can always <a href="mailto:sohampanda95599@gmail.com">email me</a> instead.</p></noscript>
+        </div>
+    </section>
+
     <footer class="footer">
         <div class="footer-content">
-            <span><span id="footer-year"></span> &copy; All Rights Reserved.copy; All Rights Reserved.</span>
-            <div class="built-by">Built with <span class="heart">♡</span> by <a href="#">Soham Panda</a></div>
+            <span><span id="footer-year"></span> &copy; All Rights Reserved.</span>
+            <div class="built-by">Built with <span class="heart">♡</span> by <a href="index.html">Soham Panda</a></div>
             <a href="mailto:sohampanda95599@gmail.com">Say Hello</a>
         </div>
     </footer>
 
     <script src="script.js"></script>
+    <script src="github-sync.js"></script>
+    <script src="ask-console.js"></script>
+    <script src="agent-swarm.js"></script>
 </body>
 </html>

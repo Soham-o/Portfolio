@@ -282,3 +282,25 @@ Edit the look of project pages in `templates/project.html` and the appended sect
 | A repo is missing | Is it public, not a fork, not archived-excluded, not in `excludeRepos`, no `portfolio-hide` topic, not `hidden`? Run the workflow manually and read the summary. |
 | A README image is broken | Images load from `raw.githubusercontent.com`; broken ones are hidden automatically. Use repo-relative paths in the README. |
 | Wrong canonical URLs | Detected from Pages automatically; otherwise set `site.url` in the config. |
+
+## 12. Console, contact form and agent swarm
+
+| File | What it does |
+|---|---|
+| `knowledge-base.json` | Everything the *Ask About Me* console can say. Edit answers, chips and hand-written projects here. Public repos are added automatically. |
+| `ask-console.js` | Question matching, contact form and the `ASK_CONFIG` block (first lines of the file). |
+| `agent-swarm.js` | The roaming cursors and the navbar toggle. Delete its `<script>` line from the four main pages to remove it. |
+| `github-data.json` | Small public copy of `data/projects.json`, built by `tools/build-github-data.mjs` at each deploy. Not committed. Browsers cache it for an hour (`localStorage`) and fall back to the old copy, then to the knowledge base. |
+
+**Connect the contact form** (edit `ASK_CONFIG` in `ask-console.js`, commit to `main`):
+
+- **Web3Forms:** create a free key at <https://web3forms.com>, paste it in `web3formsKey`. The key is designed to be public.
+- **Webhook (n8n):** use the *production* URL of a Webhook node (method POST, allowed origin
+  `https://soham-o.github.io`) in `webhookUrl`. The JSON has `name`, `contact`, `topic`, `message`, `text` and `source`.
+  For Telegram, add a Telegram node that sends `{{ $json.body.text }}`; the bot token stays in n8n.
+- **Discord:** a webhook URL works directly, but it is a credential: anyone who reads the file can post to
+  it or delete it. Prefer routing it through n8n.
+
+Until one is set, the form offers the visitor a pre-filled email instead and never claims a message was sent.
+
+To preview locally: `bash tools/assemble-site.sh _site && python3 -m http.server -d _site`.

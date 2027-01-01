@@ -1,0 +1,201 @@
+{
+  "$comment": "Everything the 'Ask About Me' console on index.html knows. Edit freely: no code changes needed. Only put PUBLIC information here; the whole file is published with the site.",
+  "$fields": {
+    "greeting": "first line shown in the console",
+    "chips": "quick-prompt buttons; 'intent' must match an intent id below",
+    "intents[].keywords": "single words that hint at this intent (small typos are tolerated)",
+    "intents[].phrases": "word sequences that strongly indicate it",
+    "intents[].answers": "one or more variants; the console rotates through them. Use \\n for a new paragraph",
+    "intents[].live": "optional variant used when GitHub data is available. Placeholders: {latest} {count} {python}",
+    "intents[].action": "'contact' opens the contact form",
+    "projects": "projects without a public repo. Public repos come from github-data.json automatically",
+    "aliases": "extra names for any project, keyed by its id (slug)"
+  },
+  "greeting": "Hi, I'm Soham's console. I run on a small file of facts about his work, not a language model, so I'm quick and I don't make things up. Ask me something, or pick a prompt below.",
+  "chips": [
+    { "text": "What are you building right now?", "intent": "now" },
+    { "text": "Show your AI & hardware projects", "intent": "ai-projects" },
+    { "text": "Tech stack?", "intent": "stack" },
+    { "text": "Available for internships/freelance?", "intent": "availability" },
+    { "text": "Who is Soham?", "intent": "about" }
+  ],
+  "intents": [
+    {
+      "id": "greeting",
+      "keywords": ["hi", "hello", "hey", "yo", "namaste", "hola", "sup"],
+      "phrases": ["good morning", "good evening", "good afternoon"],
+      "answers": [
+        "Hey! Pull up a chair. I can talk projects, tech, experience or availability.",
+        "Hello! Ask away. Projects are my favourite subject, for obvious reasons."
+      ],
+      "followups": ["What are you building right now?", "Tech stack?"]
+    },
+    {
+      "id": "about",
+      "keywords": ["soham", "yourself", "bio", "biography", "introduce", "background"],
+      "phrases": ["who are you", "who is soham", "about you", "about yourself", "about soham", "what do you do", "your story"],
+      "answers": [
+        "Soham Panda is a B.Tech Computer Science (AI & ML) student who builds AI automations and then tests them properly. He likes taking a chore people repeat every day and turning it into something that runs on its own.\nHe keeps a list of repetitive things that should be automated. It is always longer than his project backlog."
+      ],
+      "links": [{ "label": "More about Soham", "href": "about.html" }, { "label": "The journey so far", "href": "journey.html" }],
+      "followups": ["What's your work experience?", "What are you building right now?"]
+    },
+    {
+      "id": "now",
+      "keywords": ["building", "currently", "nowadays", "latest", "recent", "newest"],
+      "phrases": ["building right now", "working on", "right now", "these days", "building now", "up to"],
+      "live": [
+        "Straight from GitHub, the freshest work is {latest}.\nThe one that never sleeps is The Neural Times, an AI-news site whose scheduled jobs collect, deduplicate and score stories around the clock."
+      ],
+      "answers": [
+        "The main one is The Neural Times, an AI-news site whose scheduled jobs collect, deduplicate and score stories around the clock. Career Agent, a job-matching pipeline, is right behind it.\nI couldn't reach the live GitHub list just now, but the projects page has everything."
+      ],
+      "links": [{ "label": "The Neural Times, live", "href": "https://neural-times.sohamisonline56.workers.dev" }, { "label": "All projects", "href": "projects.html" }],
+      "followups": ["What is The Neural Times?", "What is Career Agent?"]
+    },
+    {
+      "id": "ai-projects",
+      "keywords": ["ai", "ml", "hardware", "robotics", "robot", "electronics", "iot", "arduino", "agents", "llm", "automation", "portfolio", "projects", "project", "systems"],
+      "phrases": ["machine learning", "ai projects", "hardware projects", "show your projects", "best project", "what have you built", "favourite project", "favorite project"],
+      "answers": [
+        "The AI shelf, top picks:\n• The Neural Times: an automated AI-news pipeline with search and an MCP server\n• Career Agent: finds jobs, flags likely scams, ranks the rest\n• PULSE: an offline diagnosis-support research prototype, not a medical device\n• Cursor Bite: an AI menu that opens at your cursor on Windows\nHardware: nothing public to show yet. The closest is the Autonomous Driving System, which drives in simulation only. No real cars were harmed."
+      ],
+      "links": [{ "label": "See all projects", "href": "projects.html" }, { "label": "Cursor Bite", "href": "projects/cursor-bite.html" }, { "label": "Autonomous Driving System", "href": "projects/autonomous-driving-system.html" }],
+      "followups": ["What is The Neural Times?", "What is PULSE?", "Tech stack?"]
+    },
+    {
+      "id": "stack",
+      "keywords": ["stack", "tech", "technology", "technologies", "tools", "languages", "language", "skills", "skill", "frameworks", "framework", "python", "javascript", "typescript", "react", "fastapi", "docker", "sql", "databases"],
+      "phrases": ["tech stack", "what tech", "programming languages", "which languages", "what languages", "what tools"],
+      "answers": [
+        "Languages: Python, TypeScript, JavaScript, SQL\nAI: LLM APIs (Gemini, Groq), agents, MCP, embeddings, Ollama, scikit-learn\nBackend and automation: FastAPI, Node.js, Celery, webhooks, cron jobs, GitHub Actions\nData and UI: PostgreSQL, Docker, Next.js, React, Streamlit\nIf it has an API and a free tier, he has probably scheduled it."
+      ],
+      "links": [{ "label": "Skills on the About page", "href": "about.html" }],
+      "followups": ["Show your AI & hardware projects", "What's your work experience?"]
+    },
+    {
+      "id": "availability",
+      "keywords": ["available", "availability", "internship", "internships", "intern", "freelance", "freelancing", "freelancer", "job", "role", "opportunity", "opportunities", "contract", "remote", "joining"],
+      "phrases": ["open to work", "open to", "looking for", "part time", "full time", "notice period"],
+      "answers": [
+        "Yes to internships: Soham is looking for an AI or automation internship, in Delhi NCR or remote.\nFor freelance work, send the details and he'll tell you honestly whether it's a fit."
+      ],
+      "links": [{ "label": "Resume (PDF)", "href": "Image-Doc/resume.pdf" }],
+      "offer": "contact",
+      "followups": ["What's your work experience?", "Tech stack?"]
+    },
+    {
+      "id": "experience",
+      "keywords": ["experience", "worked", "internships", "company", "companies", "employment", "career"],
+      "phrases": ["work experience", "past internships", "where have you worked", "previous roles"],
+      "answers": [
+        "Four internships so far:\n• AI for Autonomous Systems, Tamizhan Skills (Jun 2026)\n• Emerging Technologies, Microsoft Elevate with AICTE (Jan to Feb 2026)\n• Frontend Developer, Edunet Foundation (Aug to Oct 2025)\n• Data Analyst, Unified Mentor (May to Jul 2025)"
+      ],
+      "links": [{ "label": "Experience timeline", "href": "about.html#experience" }, { "label": "Resume (PDF)", "href": "Image-Doc/resume.pdf" }],
+      "followups": ["Available for internships/freelance?", "Have you contributed to open source?"]
+    },
+    {
+      "id": "education",
+      "keywords": ["study", "studying", "education", "college", "university", "degree", "btech", "school", "student", "sgtu", "graduate", "graduating", "semester"],
+      "phrases": ["where do you study", "what do you study", "when do you graduate"],
+      "answers": [
+        "B.Tech in Computer Science and Engineering (AI & ML) at SGT University, Gurugram, from 2024 to an expected finish in 2028."
+      ],
+      "links": [{ "label": "Education", "href": "about.html#education" }],
+      "followups": ["Available for internships/freelance?", "Tech stack?"]
+    },
+    {
+      "id": "resume",
+      "keywords": ["resume", "cv", "curriculum"],
+      "phrases": ["download resume", "see your resume"],
+      "answers": ["One page, no fluff. Here it is."],
+      "links": [{ "label": "Open resume (PDF)", "href": "Image-Doc/resume.pdf" }],
+      "followups": ["Available for internships/freelance?"]
+    },
+    {
+      "id": "opensource",
+      "keywords": ["opensource", "contribute", "contributed", "contributions", "contribution", "github", "pr", "prs", "repos", "repositories"],
+      "phrases": ["open source", "pull requests", "merged prs"],
+      "live": [
+        "There are {count} public repos synced to this site, {python} of them using Python.\nSoham also has pull requests merged into other people's projects, including jcode (Rust) and lintlang (Python)."
+      ],
+      "answers": [
+        "Soham has pull requests merged into other people's projects, including jcode (Rust) and lintlang (Python), and his own public repos are listed on the projects page."
+      ],
+      "links": [{ "label": "GitHub profile", "href": "https://github.com/Soham-o" }, { "label": "Built in Public", "href": "journey.html#journey-github" }],
+      "followups": ["What are you building right now?"]
+    },
+    {
+      "id": "location",
+      "keywords": ["location", "based", "live", "city", "country", "delhi", "india", "timezone", "relocate"],
+      "phrases": ["where are you", "where do you live", "based in", "time zone"],
+      "answers": ["New Delhi, India (IST, UTC+5:30). Remote-friendly by design."],
+      "followups": ["Available for internships/freelance?"]
+    },
+    {
+      "id": "philosophy",
+      "keywords": ["philosophy", "approach", "principles", "why", "motivation", "believe", "workflow", "method"],
+      "phrases": ["how do you work", "why automation", "what drives you", "how you work"],
+      "answers": [
+        "Prototype fast, then engineer it properly. README first: if he can't explain it, he doesn't fully understand it. Reliability beats features, and a failed experiment counts as research."
+      ],
+      "links": [{ "label": "What guides the work", "href": "journey.html" }],
+      "followups": ["What are you building right now?"]
+    },
+    {
+      "id": "site",
+      "keywords": ["website", "site", "swarm", "cursors", "cursor", "console", "bot", "chatbot", "chatgpt"],
+      "phrases": ["how does this work", "are you ai", "are you a bot", "are you real", "how was this built", "this website", "this site", "agent swarm"],
+      "answers": [
+        "Plain HTML, CSS and JavaScript on GitHub Pages. A GitHub Action syncs the projects, and I match your question against a small JSON file right in your browser. Nothing you type here leaves the page unless you send the contact form.\nThe roaming cursors are decoration. You can switch them off in the navbar."
+      ],
+      "links": [{ "label": "Source code", "href": "https://github.com/Soham-o/Portfolio" }],
+      "followups": ["Who is Soham?", "Tech stack?"]
+    },
+    {
+      "id": "thanks",
+      "keywords": ["thanks", "thank", "thx", "cheers", "awesome", "cool", "nice", "bye", "goodbye"],
+      "phrases": ["thank you", "see you"],
+      "answers": ["Any time. If you liked what you saw, Soham would love to hear it from you directly."],
+      "offer": "contact",
+      "followups": ["What are you building right now?"]
+    },
+    {
+      "id": "contact",
+      "keywords": ["contact", "hire", "hiring", "email", "mail", "ping", "reach", "message", "dm", "connect", "linkedin", "talk"],
+      "phrases": ["get in touch", "reach out", "hire you", "contact you", "email you", "talk to soham", "ping me"],
+      "answers": ["Good call. Opening a direct line to Soham now."],
+      "action": "contact",
+      "followups": []
+    }
+  ],
+  "fallback": {
+    "answers": [
+      "That one isn't in my notes, and I'd rather say so than guess. Try one of these, or ask Soham directly.",
+      "I don't know that one. I only cover Soham's work, so here is what I'm good at."
+    ],
+    "offer": "contact",
+    "followups": ["Who is Soham?", "Show your AI & hardware projects", "Tech stack?"]
+  },
+  "projects": [
+    { "id": "the-neural-times", "title": "The Neural Times", "aliases": ["neural times", "news site"], "summary": "An AI-news site styled like a printed broadsheet. Scheduled jobs collect stories from arXiv, Hacker News, GitHub and RSS, then deduplicate, cluster and score them. It has full-text search and an MCP server for querying the archive.", "tech": ["Next.js", "TypeScript", "Cloudflare Workers", "PostgreSQL", "MCP"], "links": [{ "label": "Live site", "href": "https://neural-times.sohamisonline56.workers.dev" }] },
+    { "id": "career-agent", "title": "Career Agent", "aliases": ["job agent"], "summary": "Collects listings from several job boards, scores each for likely scams, ranks the rest against a profile and sends a daily digest. Resumes are tailored only for roles a person has approved.", "tech": ["Python", "FastAPI", "Next.js", "Celery", "PostgreSQL"], "links": [{ "label": "Projects page", "href": "projects.html" }] },
+    { "id": "internpilot-ai", "title": "InternPilot AI", "aliases": ["internpilot", "intern pilot"], "summary": "An internship-discovery workflow: collect listings, remove duplicates, rank them and deliver a Telegram digest.", "tech": ["Python", "GitHub Actions", "Groq LLM", "Telegram API"], "links": [{ "label": "Projects page", "href": "projects.html" }] },
+    { "id": "pvca", "title": "PVCA 1.0", "aliases": ["pvca", "voice assistant", "voice call assistant", "missed call"], "summary": "A missed-call workflow: a voice agent takes the caller's message and a Telegram summary follows.", "tech": ["Twilio", "Flask", "Groq", "Telegram API"], "links": [{ "label": "Projects page", "href": "projects.html" }] },
+    { "id": "newsletter-digest", "title": "AI Newsletter Digest System", "aliases": ["newsletter digest", "newsletter"], "summary": "Collects newsletters through RSS or IMAP, summarises them with an LLM and delivers one briefing on Telegram.", "tech": ["Python", "GitHub Actions", "IMAP / RSS"], "links": [{ "label": "Projects page", "href": "projects.html" }] },
+    { "id": "akos", "title": "AKOS, an AI Knowledge OS", "aliases": ["akos", "knowledge os"], "summary": "A knowledge system on top of an Obsidian vault: it builds a knowledge graph from notes, adds hybrid search and re-indexes when files change.", "tech": ["Python", "FastAPI", "RAG", "Next.js"], "links": [{ "label": "Projects page", "href": "projects.html" }] },
+    { "id": "pulse", "title": "PULSE", "aliases": ["pulse", "diagnosis assistant"], "summary": "A research prototype for low-connectivity clinics. It runs a Gemma model locally and grounds answers in WHO guidelines. It is not a medical device and has not been clinically validated.", "tech": ["Python", "Ollama / Gemma", "RAG", "ChromaDB", "React"], "links": [{ "label": "Projects page", "href": "projects.html" }] },
+    { "id": "ai-os-vscode", "title": "AI OS for VS Code", "aliases": ["ai os", "vscode extension", "vs code extension"], "summary": "A VS Code extension that sends coding jobs to a self-hosted AI orchestrator and shows proposed fixes in the diff view, with approval prompts.", "tech": ["TypeScript", "VS Code API", "Agents"], "links": [{ "label": "Projects page", "href": "projects.html" }] },
+    { "id": "mybuddy", "title": "Mybuddy", "aliases": ["my buddy"], "summary": "A personal assistant project exploring conversational AI and custom system prompts.", "tech": ["LLM"], "links": [{ "label": "Projects page", "href": "projects.html" }] }
+  ],
+  "aliases": {
+    "autonomous-driving-system": ["autonomous driving", "self driving"],
+    "movie-recommender-system": ["movie recommender"],
+    "fake-news-detection": ["fake news"],
+    "spotify-songs-genre-segmentation": ["spotify"],
+    "airtwin-x": ["airtwin"],
+    "kinesis-prototype": ["kinesis"],
+    "mlmini-projects": ["mini projects"],
+    "opsee": ["op see"]
+  }
+}

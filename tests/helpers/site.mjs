@@ -10,7 +10,7 @@ export const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url
 
 export async function makeSite({ withData = false } = {}) {
   const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'portfolio-sync-'));
-  for (const f of ['projects.html', 'journey.html', 'index.html', 'about.html', 'style.css', 'script.js', 'github-sync.js']) {
+  for (const f of ['projects.html', 'journey.html', 'index.html', 'about.html', 'style.css', 'script.js', 'github-sync.js', 'agent-swarm.js', 'ask-console.js', 'knowledge-base.json', 'favicon.svg']) {
     await fs.copyFile(path.join(REPO_ROOT, f), path.join(dir, f));
   }
   await fs.cp(path.join(REPO_ROOT, 'Image-Doc'), path.join(dir, 'Image-Doc'), { recursive: true });

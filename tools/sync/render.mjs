@@ -5,7 +5,7 @@ import { promises as fs } from 'node:fs';
 import { esc, safeUrl, fmtMonth, fmtDate, truncate, formatCount, readText } from './util.mjs';
 import { replaceMarker, listMarkers } from './markers.mjs';
 import { longestStreak } from './achievements.mjs';
-import { resanitize } from './readme.mjs';
+import { resanitize, repairAnchors } from './readme.mjs';
 
 const GENERATOR_META = '<meta name="generator" content="github-sync">';
 
@@ -538,7 +538,7 @@ ${hero}
 
 ${glanceHtml}
 
-${body}
+${repairAnchors(body)}
 ${releases}
 
         <section class="sync-resources" aria-label="Links">
