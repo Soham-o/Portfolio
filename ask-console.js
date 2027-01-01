@@ -16,7 +16,7 @@
                    if that matters. Telegram bot URLs are refused on purpose.
    With neither set, the form offers a pre-filled email instead.          */
 var ASK_CONFIG = {
-    web3formsKey: '',
+    web3formsKey: '4b6048a9-b14e-47d3-bd09-d8f832420d8d',
     webhookUrl: '',
     fallbackEmail: 'sohampanda95599@gmail.com',
     cooldownSeconds: 60,
